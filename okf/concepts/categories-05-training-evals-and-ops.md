@@ -3,10 +3,10 @@ type: concept
 title: "Training, Evals, and Ops"
 source: "https://sami-uysal.github.io/awesome-open-ai-developer-tools/categories/05-training-evals-and-ops/"
 path: /categories/05-training-evals-and-ops/
-updated: 2026-11-27
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-27T19:32:25.842Z"
+  generated_at: "2026-11-29T19:50:35.340Z"
 ---
 # Training, Evals, and Ops
 

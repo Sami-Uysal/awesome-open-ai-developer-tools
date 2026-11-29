@@ -3,10 +3,10 @@ type: concept
 title: Contributing
 source: "https://sami-uysal.github.io/awesome-open-ai-developer-tools/community/contributing/"
 path: /community/contributing/
-updated: 2026-11-27
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-27T19:32:25.843Z"
+  generated_at: "2026-11-29T19:50:35.341Z"
 ---
 # Contributing
 

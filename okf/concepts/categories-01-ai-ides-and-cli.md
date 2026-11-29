@@ -3,10 +3,10 @@ type: concept
 title: "AI IDEs and CLI"
 source: "https://sami-uysal.github.io/awesome-open-ai-developer-tools/categories/01-ai-ides-and-cli/"
 path: /categories/01-ai-ides-and-cli/
-updated: 2026-11-27
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-27T19:32:25.840Z"
+  generated_at: "2026-11-29T19:50:35.337Z"
 ---
 # AI IDEs and CLI
 
