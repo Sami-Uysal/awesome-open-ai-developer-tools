@@ -1425,9 +1425,9 @@ Local dashboard for the coding agents you run (Claude Code, Codex, Gemini CLI, O
 ### [TokenDefrag](https://github.com/yuseferi/token-defrag)
 `Go` · `MIT` · CLI · 🟠 experimental
 
-Estimates how much Claude Code and OpenCode could save by sending less conversation history.
+Shortens bulky tool output before Claude Code and OpenCode read it, with an opt-in live mode and offline savings estimates from past sessions.
 
-- **Edge:** Replays local session history offline and prices cached reads and writes separately. Shadow mode estimates savings on live traffic without modifying model requests or reducing the actual bill.
+- **Edge:** Prices cache reads, writes and rebuilds separately and charges every history edit, so estimates account for prompt-cache cost. Live mode is beta in Claude Code and experimental in OpenCode, keeps originals locally for recovery, and has a shadow mode that measures without rewriting. Savings are estimates, not measured bills, and task quality is unverified.
 
 ---
 
