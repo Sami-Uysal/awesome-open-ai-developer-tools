@@ -1070,6 +1070,15 @@ An AI workspace for bringing model providers, tools, and files together across f
 - **Backends:** User-configured model API providers and installed, authenticated CLI providers such as Claude Code and Codex; availability depends on setup.
 - **Edge:** The Workshop lets users compose agents, equip them with tools, and arrange reusable workflows visually, making the harness inspectable and changeable.
 
+### [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)
+`TypeScript` · `AGPL-3.0` · `macOS / Windows / Linux desktop` · 🟡 active
+
+Desktop app that runs open models on your own machine for chat, vision, image generation, voice and document Q&A, and exposes them through one local OpenAI-compatible API.
+
+- **Replaces:** ChatGPT desktop app, LM Studio
+- **Backends:** Bundled `llama.cpp`, `stable-diffusion.cpp`, `whisper.cpp` and Kokoro TTS, with GGUF models from a built-in catalog or Hugging Face
+- **Edge:** One local endpoint (`http://127.0.0.1:7878/v1`, no key) serves chat, vision, image, audio and embeddings, so scripts and other tools can use the same local models the app runs. MCP servers plug into chat as tools, and the app can run headless as just the gateway. An optional paid Pro tier is closed source; the core is AGPL-3.0.
+
 ---
 
 ## Vector Databases
@@ -1535,7 +1544,7 @@ Visual framework for building multi-agent and RAG applications.
 | Claude Design / Figma Make | [Open Design](https://github.com/nexu-io/open-design) |
 | ChatGPT desktop / Copilot assistant | [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent) |
 | Bolt.new / v0 / Lovable | [bolt.diy](https://github.com/stackblitz-labs/bolt.diy), [OpenUI](https://github.com/wandb/openui), [Dyad](https://github.com/dyad-sh/dyad) |
-| ChatGPT Plus / Claude Pro | [Open WebUI](https://github.com/open-webui/open-webui), [LibreChat](https://github.com/danny-avila/LibreChat), [Jan](https://github.com/menloresearch/jan) |
+| ChatGPT Plus / Claude Pro | [Open WebUI](https://github.com/open-webui/open-webui), [LibreChat](https://github.com/danny-avila/LibreChat), [Jan](https://github.com/menloresearch/jan), [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
 | OpenAI API (inference) | [vLLM](https://github.com/vllm-project/vllm), [Ollama](https://github.com/ollama/ollama), [LocalAI](https://github.com/mudler/LocalAI), [SGLang](https://github.com/sgl-project/sglang) |
 | OpenAI Assistants API | [Letta](https://github.com/letta-ai/letta), [Dify](https://github.com/langgenius/dify) |
 | Pinecone | [Qdrant](https://github.com/qdrant/qdrant), [pgvector](https://github.com/pgvector/pgvector), [Chroma](https://github.com/chroma-core/chroma), [MongrelDB](https://github.com/visorcraft/MongrelDB) |
