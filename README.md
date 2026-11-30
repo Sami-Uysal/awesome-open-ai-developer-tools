@@ -304,6 +304,15 @@ One self-hosted worker that routes tracker tickets across many repositories and 
 - **Edge:** Routing rules in one `workspace.toml` send Jira, Linear or GitHub Issues tickets to the right repo, each run in a disposable git worktree. An optional auto-review step has the agent critique and fix its own diff before the PR opens. The same daemon runs cron-scheduled prompts and Sentry-to-PR fixes, and turns review comments, failing CI and merge conflicts into follow-up commits without force-pushing.
 
 ---
+### [Soloknuckle](https://github.com/z99wE/soloknuckle)
+`TypeScript` · `ISC` · CLI + MCP · 🟡 active
+
+Local production-hygiene gate for AI-assisted development. Scans staged diffs for secrets, blocks destructive shell commands, scores test quality by mutation and detects flaky tests before merge.
+
+- **Replaces:** ad-hoc pre-commit checks and AGENTS.md warnings
+- **Backends:** runs locally; optional cloud LLM only for audit/pr
+- **Edge:** The same engine backs the CLI, CI gates, git hooks and MCP tools, so the agent gets machine-readable verdicts rather than advice; mutation scoring exposes "100% coverage, 4% bug detection".
+
 ## Prompt-to-App Builders
 
 Prompt in, deployed full-stack app out.
