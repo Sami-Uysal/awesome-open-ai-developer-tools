@@ -1423,7 +1423,7 @@ Local dashboard for the coding agents you run (Claude Code, Codex, Gemini CLI, O
 - **Edge:** Reads the agents' own session files on your machine instead of proxying their API traffic, so it needs no base-URL change, account or telemetry and also covers subscription plans. Keeps a per-repository record of the decisions agents made, which the next agent can query through a read-only MCP server (`caprock mcp`), and flags a session repeating the same tool call.
 
 ### [TokenDefrag](https://github.com/yuseferi/token-defrag)
-`Go` · `MIT` · CLI · 🟠 experimental
+`Go` · `MIT` · CLI · 🟡 active
 
 Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it, with an opt-in live mode and offline savings estimates.
 
