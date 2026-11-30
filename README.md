@@ -1361,6 +1361,15 @@ Runs 18 tests of AI agent behavior across 6 dimensions on your own machine, grad
 - **Backends:** OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Ollama (local, no key), or any OpenAI-compatible endpoint, as the judge
 - **Edge:** A test the sample has no evidence for is reported `NOT TESTED` and left out of the grade instead of being guessed, and no grade is issued when fewer than 13 of 18 tests found evidence. Each failed test comes with why it likely happens, which layer to change, and how to check the fix. An offline `check-code` pattern check for five fault shapes in Python and TypeScript needs no model or network, and it misses many real cases.
 
+### [Prismor](https://github.com/PrismorSec/prismor)
+`Python` · `Apache-2.0` · CLI · 🟢 stable
+
+Runtime guardrails for AI coding agents: checks each tool call against your policy before it runs.
+
+- **Replaces:** Hand-written agent hooks and blind auto-approve
+- **Backends:** Claude Code, Codex, Cursor, OpenCode, Copilot and other agents; MCP servers through its gateway
+- **Edge:** Swaps registered secrets for placeholders so real values stay out of the model's context. Observe mode only logs; enforce mode blocks
+
 ---
 
 ## Observability & LLMOps
