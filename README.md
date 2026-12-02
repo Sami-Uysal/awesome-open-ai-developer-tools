@@ -866,6 +866,14 @@ Local-first desktop video editor (Windows, macOS, Linux) with a built-in MCP ser
 - **Replaces:** CapCut-style editing for agent workflows, and prompt-to-MP4 generators whose output can't be edited afterwards
 - **Edge:** Claude Code, Codex, Cursor or any MCP client can cut silences, add captions and effects and make a 9:16 version on a declarative timeline project, then a human opens that same timeline to fix cuts or captions by hand before FFmpeg export. **Known limits:** v0.3.x preview; macOS packages are ad-hoc signed, not notarized.
 
+### [DIYPets](https://github.com/smresponsibilities/diypets)
+`Rust` · `MIT OR Apache-2.0` · Desktop mascot engine + stdio/HTTP MCP · 🟡 active
+
+Cross-platform Rust desktop pet engine with a native MCP server (react_pet, say, create_pet_from_svg, spawn_pet, drop_ball, set_follow_cursor, list_herd) and one-click Claude Code / Cursor lifecycle hooks.
+
+- **Replaces:** hard-to-install pet makers and single-agent-only mascot watchers
+- **Edge:** `cargo install diypets` then `diypets mcp` gives Claude Code, Codex, Cursor or any MCP client live control of a multi-pet desktop herd, with SVG pet creation and no API key; Windows, macOS and Linux.
+
 ---
 
 ## Local Inference Engines
