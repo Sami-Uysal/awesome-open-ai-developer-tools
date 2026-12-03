@@ -6,7 +6,7 @@ path: /categories/03-local-llm-inference/
 updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T15:14:28.970Z"
+  generated_at: "2026-12-03T15:15:08.926Z"
 ---
 # Local LLM Inference
 
