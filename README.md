@@ -711,6 +711,15 @@ Local-first configuration, Agent Skills, MCP server, and encrypted secrets manag
 - **Backends:** Claude Code, Codex, OpenCode, Antigravity CLI, and Pi (plus experimental Hermes Agent)
 - **Edge:** Per-machine `age` encryption keys in the same Git repo with no external server or daemon, `skills.lock` SHA-256 content-hash verification on sync, read-only/proposal-only `muster mcp` stdio server with allowlist-gated secret reveal, and `--format json` envelopes across CLI commands.
 
+### [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)
+`Markdown + Shell` · `MIT` · Claude Code plugin · 🟢 stable
+
+Audits a website’s crawlability, broken links and structured data, and helps plan content from the Claude Code terminal.
+
+- **Replaces:** Manual crawlability, broken link and structured data checks commonly done with separate audit tools.
+- **Backends:** Claude Code session model. Claude Code access has its own terms and pricing.
+- **Edge:** Run audit and schema skills in the same coding session where you edit the site. The plugin works with the existing Claude Code model connection.
+
 ---
 
 ## Model Context Protocol (MCP)
