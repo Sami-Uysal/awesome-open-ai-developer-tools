@@ -303,6 +303,15 @@ One self-hosted worker that routes tracker tickets across many repositories and 
 - **Backends:** Claude Code, Codex, Cursor, OpenCode
 - **Edge:** Routing rules in one `workspace.toml` send Jira, Linear or GitHub Issues tickets to the right repo, each run in a disposable git worktree. An optional auto-review step has the agent critique and fix its own diff before the PR opens. The same daemon runs cron-scheduled prompts and Sentry-to-PR fixes, and turns review comments, failing CI and merge conflicts into follow-up commits without force-pushing.
 
+### [Talos](https://github.com/juw12/talos)
+`Python` · `MIT` · CLI + local web UI · 🟡 active
+
+Terminal agent that edits files and runs commands, and ends every run that changed files with a line saying whether the change was checked.
+
+- **Replaces:** Claude Code, Codex CLI
+- **Backends:** Ollama, LM Studio, OpenAI, Anthropic, Google, OpenRouter and other OpenAI-compatible endpoints
+- **Edge:** The last line of a run is `Proof: checked`, `re-read only`, `unverified` or `check failed`, set by the program from the exit codes of the commands that ran after the last change, not by the model's summary. A model with no tool calling gets the tools as plain text, so a 2 GB local model can do file tasks. Python standard library only: nothing to install besides Python.
+
 ---
 ### [Soloknuckle](https://github.com/z99wE/soloknuckle)
 `TypeScript` · `ISC` · CLI + MCP · 🟡 active
