@@ -304,6 +304,15 @@ One self-hosted worker that routes tracker tickets across many repositories and 
 - **Edge:** Routing rules in one `workspace.toml` send Jira, Linear or GitHub Issues tickets to the right repo, each run in a disposable git worktree. An optional auto-review step has the agent critique and fix its own diff before the PR opens. The same daemon runs cron-scheduled prompts and Sentry-to-PR fixes, and turns review comments, failing CI and merge conflicts into follow-up commits without force-pushing.
 
 ---
+### [Soloknuckle](https://github.com/z99wE/soloknuckle)
+`TypeScript` · `ISC` · CLI + MCP · 🟡 active
+
+Local production-hygiene gate for AI-assisted development. Scans staged diffs for secrets, blocks destructive shell commands, scores test quality by mutation and detects flaky tests before merge.
+
+- **Replaces:** ad-hoc pre-commit checks and AGENTS.md warnings
+- **Backends:** runs locally; optional cloud LLM only for audit/pr
+- **Edge:** The same engine backs the CLI, CI gates, git hooks and MCP tools, so the agent gets machine-readable verdicts rather than advice; mutation scoring exposes "100% coverage, 4% bug detection".
+
 ## Prompt-to-App Builders
 
 Prompt in, deployed full-stack app out.
@@ -1370,6 +1379,16 @@ Runtime guardrails for AI coding agents: checks each tool call against your poli
 - **Backends:** Claude Code, Codex, Cursor, OpenCode, Copilot and other agents; MCP servers through its gateway
 - **Edge:** Swaps registered secrets for placeholders so real values stay out of the model's context. Observe mode only logs; enforce mode blocks
 
+### [Supposing](https://github.com/simulplatform-ai/supposing)
+`Python` · `Apache-2.0` · Library + CLI + MCP server · 🟡 active
+
+Ranks documents or model outputs with an LLM judge that compares them two at a time against a rubric written in plain words.
+
+- **Replaces:** Ad-hoc judge prompts that score each item alone, and manual side-by-side review
+- **Backends:** OpenRouter, Anthropic, any OpenAI-compatible endpoint (Ollama, vLLM, LM Studio), or a local Claude Code login
+- **Edge:** Swiss-round pairing with a random first position, Bradley-Terry ratings fitted to all verdicts, and a 90% range of ranks for every item, so items whose ranges overlap read as ties. Each ranking comes with judge checks (first-position win rate, split-half reliability, length correlation), `--dry-run` prints the planned calls before any are made, and a backtest compares a ranking with past human decisions.
+
+
 ---
 
 ## Observability & LLMOps
@@ -1432,11 +1451,11 @@ Local dashboard for the coding agents you run (Claude Code, Codex, Gemini CLI, O
 - **Edge:** Reads the agents' own session files on your machine instead of proxying their API traffic, so it needs no base-URL change, account or telemetry and also covers subscription plans. Keeps a per-repository record of the decisions agents made, which the next agent can query through a read-only MCP server (`caprock mcp`), and flags a session repeating the same tool call.
 
 ### [TokenDefrag](https://github.com/yuseferi/token-defrag)
-`Go` · `MIT` · CLI · 🟠 experimental
+`Go` · `MIT` · CLI · 🟡 active
 
-Estimates how much Claude Code and OpenCode could save by sending less conversation history.
+Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it, with an opt-in live mode and offline savings estimates.
 
-- **Edge:** Replays local session history offline and prices cached reads and writes separately. Shadow mode estimates savings on live traffic without modifying model requests or reducing the actual bill.
+- **Edge:** Prices cache reads, writes and rebuilds separately and charges every history edit, so estimates account for prompt-cache cost. On the author's own 30-day history, estimated savings were 26% on sessions of 200+ calls and 9.9% overall; in a hosted OpenCode test on a noisy failed build, live mode sent 28.4% fewer prompt tokens while the task still passed (one task, one pair of runs). Keeps originals locally for recovery, and has a shadow mode that measures without rewriting.
 
 ---
 
