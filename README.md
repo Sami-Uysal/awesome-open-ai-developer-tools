@@ -1561,6 +1561,22 @@ Document OCR, layout analysis, and reading-order detection in 90+ languages.
 
 ---
 
+### [AudioSmith](https://github.com/hehehai/AudioSmith)
+`AGPL-3.0` · 🟢 active · [Website](https://actnow.dev/audiosmith)
+
+Local-first macOS studio for text-to-speech, voice design, voice cloning, multi-speaker audiobooks, video dubbing, and transcription on Apple Silicon.
+
+- **Replaces:** ElevenLabs, Murf AI
+- **Edge:** Runs completely offline on Apple Silicon Macs with no cloud upload or subscription.
+
+### [VoxtMini](https://github.com/hehehai/VoxtMini)
+`Apache-2.0` · 🟢 active · [Website](https://actnow.dev/voxtmini)
+
+Local-first macOS voice dictation, translation, and rewrite in any app on Apple Silicon, with optional remote model support.
+
+- **Replaces:** Wispr Flow, Superwhisper
+- **Edge:** Speak in any focused Mac app and transcribe, translate, or rewrite text on-device.
+
 ## Low-Code / Visual Builders
 
 ### [n8n](https://github.com/n8n-io/n8n)
