@@ -6,7 +6,7 @@ path: /categories/06-multimodal-and-builders/
 updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T15:08:48.696Z"
+  generated_at: "2026-12-03T15:14:28.971Z"
 ---
 # Multimodal and Builders
 
