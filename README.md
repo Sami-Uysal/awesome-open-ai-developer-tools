@@ -1370,6 +1370,15 @@ Runs 18 tests of AI agent behavior across 6 dimensions on your own machine, grad
 - **Backends:** OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Ollama (local, no key), or any OpenAI-compatible endpoint, as the judge
 - **Edge:** A test the sample has no evidence for is reported `NOT TESTED` and left out of the grade instead of being guessed, and no grade is issued when fewer than 13 of 18 tests found evidence. Each failed test comes with why it likely happens, which layer to change, and how to check the fix. An offline `check-code` pattern check for five fault shapes in Python and TypeScript needs no model or network, and it misses many real cases.
 
+### [Prismor](https://github.com/PrismorSec/prismor)
+`Python` · `Apache-2.0` · CLI · 🟢 stable
+
+Runtime guardrails for AI coding agents: checks each tool call against your policy before it runs.
+
+- **Replaces:** Hand-written agent hooks and blind auto-approve
+- **Backends:** Claude Code, Codex, Cursor, OpenCode, Copilot and other agents; MCP servers through its gateway
+- **Edge:** Swaps registered secrets for placeholders so real values stay out of the model's context. Observe mode only logs; enforce mode blocks
+
 ### [Supposing](https://github.com/simulplatform-ai/supposing)
 `Python` · `Apache-2.0` · Library + CLI + MCP server · 🟡 active
 
@@ -1378,6 +1387,7 @@ Ranks documents or model outputs with an LLM judge that compares them two at a t
 - **Replaces:** Ad-hoc judge prompts that score each item alone, and manual side-by-side review
 - **Backends:** OpenRouter, Anthropic, any OpenAI-compatible endpoint (Ollama, vLLM, LM Studio), or a local Claude Code login
 - **Edge:** Swiss-round pairing with a random first position, Bradley-Terry ratings fitted to all verdicts, and a 90% range of ranks for every item, so items whose ranges overlap read as ties. Each ranking comes with judge checks (first-position win rate, split-half reliability, length correlation), `--dry-run` prints the planned calls before any are made, and a backtest compares a ranking with past human decisions.
+
 
 ---
 
