@@ -6,7 +6,7 @@ path: /categories/02-open-source-agents/
 updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T15:27:13.966Z"
+  generated_at: "2026-12-03T15:27:55.247Z"
 ---
 # Open-Source Agents
 

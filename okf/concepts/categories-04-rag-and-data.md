@@ -6,7 +6,7 @@ path: /categories/04-rag-and-data/
 updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T15:27:13.967Z"
+  generated_at: "2026-12-03T15:27:55.248Z"
 ---
 # RAG and Data
 
