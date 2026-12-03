@@ -3,10 +3,10 @@ type: concept
 title: "Multimodal and Builders"
 source: "https://sami-uysal.github.io/awesome-open-ai-developer-tools/categories/06-multimodal-and-builders/"
 path: /categories/06-multimodal-and-builders/
-updated: 2026-11-29
+updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-29T19:51:22.975Z"
+  generated_at: "2026-12-03T15:08:48.696Z"
 ---
 # Multimodal and Builders
 
