@@ -494,6 +494,15 @@ Windows-native agent runtime that operates the real desktop (filesystem, termina
 - **Edge:** Cognition tools (`think`/`learn`/`remember`/`trigger`/`heartbeat`) run in-process rather than as subprocess hops; a single 10-subsystem heartbeat replaces a pile of individual cron jobs; instances route work to each other peer-to-peer over an A2A mesh, with every action recorded in an outcome ledger so claims are checkable.
 
 
+### [TheoremOS](https://github.com/HuggingMath/theorem-os)
+`TypeScript` · `AGPL-3.0-only` · Self-hosted web app / Linux CLI · 🟠 experimental
+
+Runs mathematical research agents, saves their proof attempts and Lean diagnostics, and checks the integrated proof against the original Lean goals.
+
+- **Replaces:** Manual coordination of general-purpose agent sessions for Lean proofs
+- **Backends:** Compatible Responses API model credentials for new agent runs
+- **Edge:** Researchers can swap proof search and context policies separately from the final Lean check. The [Linux replay](https://github.com/HuggingMath/theorem-os/blob/main/examples/getting-started/README.md) runs that check on preset candidates without model credentials.
+
 ## Agent Sandboxes & Browser Control
 
 Where agent-generated code actually runs, and how agents touch the web.
