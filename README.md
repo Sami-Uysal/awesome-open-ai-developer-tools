@@ -903,6 +903,16 @@ Cross-platform Rust desktop pet engine with a native MCP server (react_pet, say,
 
 ---
 
+### [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
+`JavaScript` · `MIT` · Open dataset + stdio MCP server · 🟡 active
+
+Open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced, with a read-only MCP server that answers which provider is free for a given need.
+
+- **Replaces:** checking each provider's pricing and limits pages by hand
+- **Edge:** Every limit carries the date it was checked and a link to the provider's own docs, and gaps are recorded as "not stated" instead of guessed. The MCP server only reads the project's public JSON over HTTPS and never calls a provider, so it needs no API key.
+
+---
+
 ## Local Inference Engines
 
 Run models on your own hardware.
