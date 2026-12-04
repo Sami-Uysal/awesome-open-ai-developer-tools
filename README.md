@@ -738,6 +738,13 @@ Official MCP server for Transmitly, a transactional email API and SMTP relay. Re
 
 - **Edge:** Unlike send-only email MCPs, it exposes inbox and delivery state as tools, so an agent can inspect a message before replying. Local stdio via `npx -y @transmitly/mcp` with `TRANSMITLY_API_KEY`; official MCP Registry id `io.transmitly/mcp`.
 
+### [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server)
+`JavaScript` · `MIT` · Streamable HTTP MCP / CLI · 🟢 active
+
+Official zero-auth Streamable HTTP MCP server and zero-dependency 8-client CLI configurator querying 600,000+ direct-employer jobs and stated-salary benchmarks across 33,000+ companies.
+
+- **Edge:** Zero API key or login required at `https://tivrin.com/mcp/public` (Official MCP Registry id `io.github.Tivrin/tivrin-mcp-server`); pairs with `Tivrin/tivrin-claude-cursor-skills` for instant Claude Code, Cursor, Windsurf, Copilot, and Cline setup.
+
 ### [Kilobat CLI](https://github.com/seifip/kilobat-cli)
 `Swift` · `GPL-3.0-only` · macOS CLI / TUI / MCP · 🟠 experimental
 
