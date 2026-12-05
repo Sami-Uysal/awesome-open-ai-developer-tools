@@ -758,6 +758,13 @@ Local MCP bridge that lets an existing ChatGPT conversation operate the Mac wher
 
 Native macOS control panel for the Android Emulator and adb devices, with a built-in stdio MCP server that lets coding agents see and drive the device.
 
+### [YPipe](https://ypipe.com/)
+`Java` · `Proprietary (Free Community Edition)` · Desktop / Docker / MCP · 🟢 active
+
+Local-first neuro-symbolic AI platform and MCP client by iunera for running compact on-premise models (800M–32B via Ollama, llama.cpp, vLLM) with 1-click MCP Couplings (bundled Node.js, Python `uv`, and Java JBang runtimes) and scoped RAG (`KnowledgePipe Context`).
+
+- **Edge:** Ships bundled MCP runtimes so local stdio and HTTP MCP servers run without separate environment setup, plus deterministic multi-step MCP tool chaining (`ypipe Manifold Engine`) and an Apache-2.0 [INT8 ONNX extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor).
+
 - **Edge:** `screenshot` is scaled to 1 px = 1 dp and `get_ui` returns a compact UI tree with refs (about 10× smaller than raw `uiautomator` XML), so positions match layout code and the agent can tap by ref. The same 18 tools switch dark mode, font scale, locale/RTL, TalkBack and network, and read logcat, SharedPreferences and SQLite, on emulators and USB or Wi-Fi phones; the server is one native binary with no runtime dependencies and no network access. **Known limit:** macOS 26+ on Apple silicon only.
 
 ### [Screenpipe](https://github.com/screenpipe/screenpipe)
