@@ -654,6 +654,15 @@ Multi-provider API and TypeScript SDK (`@system-one-ai/core`) for building AI ag
 - **Edge:** Provider-swappable agent/LLM API surface without locking to a single vendor. Early-stage — stars≈2; listing for discoverability, not as a mature peer of LangGraph/CrewAI yet.
 
 
+### [Kunavo AI SDK Provider](https://github.com/cooldk/kunavo-ai-sdk-provider)
+`TypeScript` · `MIT` · AI SDK provider · 🟠 experimental
+
+AI SDK provider integration for text, image and video generation through Kunavo.
+
+- **Backends:** Kunavo; generation requires an API key and prepaid balance.
+- **Edge:** Adapts asynchronous image submission, polling and download to `generateImage`, with task IDs in provider metadata and an `onTaskCreated` hook; also implements the AI SDK video interface.
+
+
 ---
 
 ## Agent Skills & Package Management
