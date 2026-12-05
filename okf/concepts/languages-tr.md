@@ -3,10 +3,10 @@ type: concept
 title: "Awesome Open AI Developer Tools"
 source: "https://sami-uysal.github.io/awesome-open-ai-developer-tools/languages/tr/"
 path: /languages/tr/
-updated: 2026-12-03
+updated: 2026-12-05
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T15:27:55.252Z"
+  generated_at: "2026-12-05T11:06:10.680Z"
 ---
 # Awesome Open AI Developer Tools
 
