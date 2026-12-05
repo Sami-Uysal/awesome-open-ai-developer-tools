@@ -6,7 +6,7 @@ path: /categories/01-ai-ides-and-cli/
 updated: 2026-12-05
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-05T11:07:10.440Z"
+  generated_at: "2026-12-05T11:07:32.474Z"
 ---
 # AI IDEs and CLI
 
