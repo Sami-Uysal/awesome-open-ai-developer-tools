@@ -907,6 +907,7 @@ Audits any remote MCP server URL against Claude, ChatGPT, Gemini, and MCP Regist
 
 - **Replaces:** Ad-hoc `curl` initialize probes and manual compatibility checks across Claude, ChatGPT, and Gemini
 - **Edge:** Runs as a local CLI, a GitHub Action in CI, or a keyless remote Streamable HTTP MCP server (`https://mcp.zovo.one/stamp/mcp`) with a web checker at `https://www.mcpstamp.com/check/`. **Known limits:** Targets remote HTTP/SSE MCP endpoints rather than local stdio-only servers.
+- [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ### [AlphaSift](https://github.com/ZhuLinsen/alphasift)
 `Python` · `Apache-2.0` · CLI + local MCP server · 🟡 active
