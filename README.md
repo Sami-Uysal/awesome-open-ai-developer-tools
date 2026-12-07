@@ -1627,6 +1627,15 @@ Local-first macOS voice dictation, translation, and rewrite in any app on Apple 
 - **Replaces:** Wispr Flow, Superwhisper
 - **Edge:** Speak in any focused Mac app and transcribe, translate, or rewrite text on-device.
 
+### [Plainsay](https://github.com/conrader/plainsay)
+`Swift` · `MIT` · `macOS menu bar app` · 🟡 active · [Website](https://plainsay.app)
+
+Native Apple silicon macOS menu bar dictation app that runs WhisperKit or FluidAudio Parakeet locally and inserts transcribed text directly at the cursor.
+
+- **Replaces:** Wispr Flow, Superwhisper
+- **Backends:** WhisperKit, FluidAudio Parakeet (local on-device); optional hosted Cloud mode (US$4/month or US$40/year, VAT included)
+- **Edge:** Built natively in Swift and AppKit (~12 MB signed & notarized DMG, or `brew install --cask conrader/plainsay/plainsay`) with no Electron runtime, no account required for Local mode, and push-to-talk or tap-to-toggle insertion in any focused macOS 14+ app.
+
 ## Low-Code / Visual Builders
 
 ### [n8n](https://github.com/n8n-io/n8n)
