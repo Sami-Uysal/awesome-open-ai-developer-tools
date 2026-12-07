@@ -933,6 +933,14 @@ Cross-platform Rust desktop pet engine with a native MCP server (react_pet, say,
 - **Replaces:** hard-to-install pet makers and single-agent-only mascot watchers
 - **Edge:** `cargo install diypets` then `diypets mcp` gives Claude Code, Codex, Cursor or any MCP client live control of a multi-pet desktop herd, with SVG pet creation and no API key; Windows, macOS and Linux.
 
+### [next-vibe](https://github.com/techfreaque/next-vibe)
+`TypeScript` · `MIT + GPL-3.0` · Full-stack framework + local stdio MCP · 🟡 active
+
+Open source (MIT + GPL-3.0 for the framework core) TypeScript framework where one endpoint definition becomes a web page, CLI, MCP tool, AI tool and native screen, powering unbottled.ai.
+
+- **Replaces:** maintaining separate REST API, React UI, CLI, AI tool schema and MCP server layers
+- **Edge:** `vibe mcp` starts a local stdio MCP server that exposes every endpoint on the instance via `tool-help` (on-demand schema lookup) and `execute-tool`, keeping context usage small while covering multi-model chat, media generation, search, memory and scheduled tasks.
+
 ---
 
 ### [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
