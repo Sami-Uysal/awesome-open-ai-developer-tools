@@ -1164,6 +1164,15 @@ Desktop app that runs open models on your own machine for chat, vision, image ge
 - **Replaces:** ChatGPT desktop app, LM Studio
 - **Backends:** Bundled `llama.cpp`, `stable-diffusion.cpp`, `whisper.cpp` and Kokoro TTS, with GGUF models from a built-in catalog or Hugging Face
 - **Edge:** One local endpoint (`http://127.0.0.1:7878/v1`, no key) serves chat, vision, image, audio and embeddings, so scripts and other tools can use the same local models the app runs. MCP servers plug into chat as tools, and the app can run headless as just the gateway. An optional paid Pro tier is closed source; the core is AGPL-3.0.
+### [Knovum](https://github.com/madebyzan/knovum)
+`Rust` · `MIT` · `macOS / Windows desktop` · 🟡 active
+
+Desktop workspace that keeps notes, PDFs, webpages and recordings in one local library and answers questions from them with the source named.
+
+- **Replaces:** NotebookLM and Notion AI for material you keep on your own machine
+- **Backends:** Ollama or any OpenAI-compatible endpoint, plus OpenAI, Anthropic, Gemini and others by choice; search, transcription and OCR need no model server
+- **Edge:** Retrieval is anchored to the source rather than to a chunk, so an answer carries the page, paragraph or timestamp it came from, and Knovum re-marks that citation as stale when the underlying note or PDF is edited instead of letting the quote drift. whisper.cpp transcription with speaker diarization and PaddleOCR for scanned pages run locally over a LanceDB index on disk. AI answers need a model you connect yourself, and a cloud call sends only the context that task needs.
+
 
 ---
 
