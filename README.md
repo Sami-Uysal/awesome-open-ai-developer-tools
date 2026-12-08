@@ -953,6 +953,17 @@ Open dataset of free-tier and trial-credit LLM API providers, each entry dated a
 
 ---
 
+### [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)
+`TypeScript` · `MIT` · Hosted Streamable HTTP + stdio MCP + cross-agent `SKILL.md` · 🟡 active
+
+Official MIT MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/docs` plus Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`) enabling AI agents to issue virtual Visa/Mastercard cards, purchase 150+ country travel eSIMs, and buy ~20,000 digital gift cards from an isolated prepaid USD balance.
+
+- **Replaces:** Sharing corporate credit cards or exposing main crypto treasury wallets to autonomous agents
+- **Edge:** Zero-key docs MCP works immediately without credentials; spend MCP enforces replay-protected Ed25519 request signing, hard prepaid USD caps, and exposes zero crypto-withdrawal endpoints
+- **Known limits:** Live card/eSIM/gift-card purchases require a funded prepaid agent balance and registered Ed25519 key; docs MCP is completely keyless and free
+
+---
+
 ## Local Inference Engines
 
 Run models on your own hardware.
