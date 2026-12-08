@@ -1646,6 +1646,15 @@ Local-first macOS voice dictation, translation, and rewrite in any app on Apple 
 - **Replaces:** Wispr Flow, Superwhisper
 - **Edge:** Speak in any focused Mac app and transcribe, translate, or rewrite text on-device.
 
+
+### [HyperFrames](https://github.com/heygen-com/hyperframes)
+`TypeScript` · `Apache-2.0` · CLI / library / agent skills · 🟡 active
+
+Framework and CLI that renders HTML, CSS and JavaScript animations to MP4 video, with agent skills so Claude Code, Codex or Cursor can write the compositions.
+
+- **Replaces:** Remotion, After Effects templates for code-driven video
+- **Edge:** Each frame is captured by seeking the animation timeline in headless Chrome and encoded with FFmpeg, so a render is deterministic: the same composition gives the same MP4. Compositions are plain HTML with GSAP, Lottie or Three.js instead of a framework-specific component model.
+
 ### [Plainsay](https://github.com/conrader/plainsay)
 `Swift` · `MIT` · `macOS menu bar app` · 🟡 active · [Website](https://plainsay.app)
 
@@ -1654,6 +1663,7 @@ Native Apple silicon macOS menu bar dictation app that runs WhisperKit or FluidA
 - **Replaces:** Wispr Flow, Superwhisper
 - **Backends:** WhisperKit, FluidAudio Parakeet (local on-device); optional hosted Cloud mode (US$4/month or US$40/year, VAT included)
 - **Edge:** Built natively in Swift and AppKit (~12 MB signed & notarized DMG, or `brew install --cask conrader/plainsay/plainsay`) with no Electron runtime, no account required for Local mode, and push-to-talk or tap-to-toggle insertion in any focused macOS 14+ app.
+
 
 ## Low-Code / Visual Builders
 
