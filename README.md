@@ -729,6 +729,15 @@ Audits a website’s crawlability, broken links and structured data, and helps p
 - **Backends:** Claude Code session model. Claude Code access has its own terms and pricing.
 - **Edge:** Run audit and schema skills in the same coding session where you edit the site. The plugin works with the existing Claude Code model connection.
 
+### [SightRadar Face Recognition Skills](https://github.com/sightradar-hq/sightradar-skills)
+`Markdown + Python` · `MIT` · Agent skills + Claude Code plugin · 🟡 active
+
+Agent skills (SKILL.md) that teach coding agents to use the SightRadar face recognition API: find every photo of a person from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. The skills are MIT; the SightRadar API they call is proprietary and paid per photo, with free starting credit.
+
+- **Replaces:** Hand-writing face search, comparison and deletion calls, and porting an AWS Rekognition face integration by hand
+- **Backends:** Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot
+- **Edge:** Seven standalone skills installed with `npx skills add sightradar-hq/sightradar-skills`. The agent states the cost and asks before bulk indexing runs and permanent deletes.
+
 ---
 
 ## Model Context Protocol (MCP)
