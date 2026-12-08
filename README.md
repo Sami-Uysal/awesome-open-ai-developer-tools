@@ -729,6 +729,15 @@ Audits a website’s crawlability, broken links and structured data, and helps p
 - **Backends:** Claude Code session model. Claude Code access has its own terms and pricing.
 - **Edge:** Run audit and schema skills in the same coding session where you edit the site. The plugin works with the existing Claude Code model connection.
 
+### [SightRadar Face Recognition Skills](https://github.com/sightradar-hq/sightradar-skills)
+`Markdown + Python` · `MIT` · Agent skills + Claude Code plugin · 🟡 active
+
+Agent skills (SKILL.md) that teach coding agents to use the SightRadar face recognition API: find every photo of a person from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. The skills are MIT; the SightRadar API they call is proprietary and paid per photo, with free starting credit.
+
+- **Replaces:** Hand-writing face search, comparison and deletion calls, and porting an AWS Rekognition face integration by hand
+- **Backends:** Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot
+- **Edge:** Seven standalone skills installed with `npx skills add sightradar-hq/sightradar-skills`. The agent states the cost and asks before bulk indexing runs and permanent deletes.
+
 ---
 
 ## Model Context Protocol (MCP)
@@ -907,6 +916,7 @@ Audits any remote MCP server URL against Claude, ChatGPT, Gemini, and MCP Regist
 
 - **Replaces:** Ad-hoc `curl` initialize probes and manual compatibility checks across Claude, ChatGPT, and Gemini
 - **Edge:** Runs as a local CLI, a GitHub Action in CI, or a keyless remote Streamable HTTP MCP server (`https://mcp.zovo.one/stamp/mcp`) with a web checker at `https://www.mcpstamp.com/check/`. **Known limits:** Targets remote HTTP/SSE MCP endpoints rather than local stdio-only servers.
+- [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ### [AlphaSift](https://github.com/ZhuLinsen/alphasift)
 `Python` · `Apache-2.0` · CLI + local MCP server · 🟡 active
@@ -1163,6 +1173,15 @@ Desktop app that runs open models on your own machine for chat, vision, image ge
 - **Replaces:** ChatGPT desktop app, LM Studio
 - **Backends:** Bundled `llama.cpp`, `stable-diffusion.cpp`, `whisper.cpp` and Kokoro TTS, with GGUF models from a built-in catalog or Hugging Face
 - **Edge:** One local endpoint (`http://127.0.0.1:7878/v1`, no key) serves chat, vision, image, audio and embeddings, so scripts and other tools can use the same local models the app runs. MCP servers plug into chat as tools, and the app can run headless as just the gateway. An optional paid Pro tier is closed source; the core is AGPL-3.0.
+### [Knovum](https://github.com/madebyzan/knovum)
+`Rust` · `MIT` · `macOS / Windows desktop` · 🟡 active
+
+Desktop workspace that keeps notes, PDFs, webpages and recordings in one local library and answers questions from them with the source named.
+
+- **Replaces:** NotebookLM and Notion AI for material you keep on your own machine
+- **Backends:** Ollama or any OpenAI-compatible endpoint, plus OpenAI, Anthropic, Gemini and others by choice; search, transcription and OCR need no model server
+- **Edge:** Retrieval is anchored to the source rather than to a chunk, so an answer carries the page, paragraph or timestamp it came from, and Knovum re-marks that citation as stale when the underlying note or PDF is edited instead of letting the quote drift. whisper.cpp transcription with speaker diarization and PaddleOCR for scanned pages run locally over a LanceDB index on disk. AI answers need a model you connect yourself, and a cloud call sends only the context that task needs.
+
 
 ---
 
@@ -1627,6 +1646,7 @@ Local-first macOS voice dictation, translation, and rewrite in any app on Apple 
 - **Replaces:** Wispr Flow, Superwhisper
 - **Edge:** Speak in any focused Mac app and transcribe, translate, or rewrite text on-device.
 
+
 ### [HyperFrames](https://github.com/heygen-com/hyperframes)
 `TypeScript` · `Apache-2.0` · CLI / library / agent skills · 🟡 active
 
@@ -1634,6 +1654,16 @@ Framework and CLI that renders HTML, CSS and JavaScript animations to MP4 video,
 
 - **Replaces:** Remotion, After Effects templates for code-driven video
 - **Edge:** Each frame is captured by seeking the animation timeline in headless Chrome and encoded with FFmpeg, so a render is deterministic: the same composition gives the same MP4. Compositions are plain HTML with GSAP, Lottie or Three.js instead of a framework-specific component model.
+
+### [Plainsay](https://github.com/conrader/plainsay)
+`Swift` · `MIT` · `macOS menu bar app` · 🟡 active · [Website](https://plainsay.app)
+
+Native Apple silicon macOS menu bar dictation app that runs WhisperKit or FluidAudio Parakeet locally and inserts transcribed text directly at the cursor.
+
+- **Replaces:** Wispr Flow, Superwhisper
+- **Backends:** WhisperKit, FluidAudio Parakeet (local on-device); optional hosted Cloud mode (US$4/month or US$40/year, VAT included)
+- **Edge:** Built natively in Swift and AppKit (~12 MB signed & notarized DMG, or `brew install --cask conrader/plainsay/plainsay`) with no Electron runtime, no account required for Local mode, and push-to-talk or tap-to-toggle insertion in any focused macOS 14+ app.
+
 
 ## Low-Code / Visual Builders
 
