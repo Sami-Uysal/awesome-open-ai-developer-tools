@@ -1467,6 +1467,16 @@ Ranks documents or model outputs with an LLM judge that compares them two at a t
 
 ---
 
+### [shipvet](https://github.com/bradley0710/shipvet)
+`JavaScript` · `MIT Core + Commercial Pro` · Pre-flight security CLI + stdio MCP server · 🟡 active
+
+Zero-dependency local-first pre-flight security scanner and 10-tool read-only MCP server for AI-generated repositories, auditing 7-ecosystem slopsquatting, hardcoded secrets, BiDi/zero-width prompt injections, Terraform/Kubernetes/GitHub Actions IaC flaws, OpenAPI 3.x specs, copyleft SBOMs, and AI context token budgets offline.
+
+- **Replaces:** per-seat cloud SaaS scanners and fragmented multi-tool security scripts in local AI coding workflows
+- **Edge:** Zero npm runtime dependencies (`npx shipvet@1.4.0 scan . --no-registry`, Homebrew, Scoop, non-root GHCR container, or native Claude Code / OpenAI Codex / Google Gemini CLI plugin) with 49 deterministic rules, zero code upload, and a reproducible 25,152-file 20-OSS benchmark.
+
+---
+
 ## Observability & LLMOps
 
 ### [Langfuse](https://github.com/langfuse/langfuse)
