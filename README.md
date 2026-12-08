@@ -532,6 +532,14 @@ Sandbox runtime for AI agents with fast warm-pool starts and filesystems that pe
 - **Replaces:** E2B (when you need persistence over isolation strength)
 - **Edge:** sandboxes can pause, resume, and outlive a single session, which is what long-horizon agents actually need. Container-based rather than microVM, so treat the isolation as weaker than E2B's — fine for your own code, think twice for genuinely untrusted input.
 
+### [Cleat](https://github.com/cleatdev/cleat)
+`Bash` · `MIT` · CLI · 🟢 stable
+
+Runs Claude Code with permissions off in one Docker container per project, on your own machine.
+
+- **Replaces:** Docker Sandboxes (`sbx`), when Claude Code is the only agent you run and you want a plain container on the Docker engine you already have
+- **Edge:** each repo gets a long-lived container that keeps the packages Claude installs, while conversations live on the host and survive a rebuild. Host SSH keys, git identity, GitHub auth and the Docker socket enter only through named opt-in capabilities. **Known weakness:** a container on the shared host kernel, not a microVM, with outbound network open unless the optional host list is on, which is validated on Docker Desktop for macOS only and limits where a box connects rather than what it sends.
+
 ### [browser-use](https://github.com/browser-use/browser-use)
 `Python` · `MIT` · Library · 🟡 active
 
