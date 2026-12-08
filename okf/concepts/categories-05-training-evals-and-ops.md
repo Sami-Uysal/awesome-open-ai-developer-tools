@@ -6,7 +6,7 @@ path: /categories/05-training-evals-and-ops/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T18:15:24.508Z"
+  generated_at: "2026-12-08T18:15:40.394Z"
 ---
 # Training, Evals, and Ops
 

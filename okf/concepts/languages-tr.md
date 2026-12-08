@@ -6,7 +6,7 @@ path: /languages/tr/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T18:15:24.512Z"
+  generated_at: "2026-12-08T18:15:40.398Z"
 ---
 # Awesome Open AI Developer Tools
 
