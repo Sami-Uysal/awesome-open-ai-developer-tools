@@ -1571,6 +1571,14 @@ Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky
 
 - **Edge:** Prices cache reads, writes and rebuilds separately and charges every history edit, so estimates account for prompt-cache cost. On the author's own 30-day history, estimated savings were 26% on sessions of 200+ calls and 9.9% overall; in a hosted OpenCode test on a noisy failed build, live mode sent 28.4% fewer prompt tokens while the task still passed (one task, one pair of runs). Keeps originals locally for recovery, and has a shadow mode that measures without rewriting.
 
+### [lake-meter](https://github.com/getlake/lake-meter)
+`JavaScript` · `MIT` · CLI + Claude Code hooks + MCP server · 🟡 active
+
+Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tokens or a share of your 5-hour window), the next tool call becomes a permission prompt, and in unattended modes the turn ends.
+
+- **Backends:** Claude Code (caps and receipts); the MCP plan estimate also works in Cursor
+- **Edge:** Unlike dashboards that report spend after the fact, the cap is enforced before each tool call through a `PreToolUse` hook, so a looping run stops and asks instead of running on. Yes continues with +50% headroom, No stops there. It reads token usage from Claude Code's session transcripts and prices it at list prices, matching Claude Code's own `total_cost_usd` in its tests, and in plan mode it rates each step and recommends a cheaper model per step. Local only, no network requests, no telemetry.
+
 ---
 
 ## Speech, Vision & Multimodal
