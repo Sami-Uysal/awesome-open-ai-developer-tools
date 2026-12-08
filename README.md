@@ -1503,6 +1503,15 @@ Ranks documents or model outputs with an LLM judge that compares them two at a t
 - **Edge:** Swiss-round pairing with a random first position, Bradley-Terry ratings fitted to all verdicts, and a 90% range of ranks for every item, so items whose ranges overlap read as ties. Each ranking comes with judge checks (first-position win rate, split-half reliability, length correlation), `--dry-run` prints the planned calls before any are made, and a backtest compares a ranking with past human decisions.
 
 
+### [lake-gate](https://github.com/getlake/lake-gate)
+`JavaScript` · `MIT` · CLI + Claude Code hook + GitHub Action + MCP server · 🟡 active
+
+Plan-approval gate for coding agents (Claude Code, Cursor): the agent's plan is saved to the pull request, a teammate approves that exact version, and the agent is held until it is approved.
+
+- **Replaces:** Approving an agent's plan with a "yes" in chat that nothing enforces
+- **Backends:** Claude Code, Cursor; other agents through the CLI
+- **Edge:** Approval is bound to a plan version (`/lake approve <id>@<version>`), so editing one word of the plan drops the approval. A Claude Code `PreToolUse` hook denies file edits and non-read-only shell commands until the current plan version is approved, and a GitHub Action sets a `lake/plan-approval` status that can be made required so unapproved plans can't merge. Optional budget approval: above a configured dollar amount, a named budget approver must also approve.
+
 ---
 
 ## Observability & LLMOps
