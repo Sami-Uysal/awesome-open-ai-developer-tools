@@ -1627,6 +1627,14 @@ Local-first macOS voice dictation, translation, and rewrite in any app on Apple 
 - **Replaces:** Wispr Flow, Superwhisper
 - **Edge:** Speak in any focused Mac app and transcribe, translate, or rewrite text on-device.
 
+### [HyperFrames](https://github.com/heygen-com/hyperframes)
+`TypeScript` · `Apache-2.0` · CLI / library / agent skills · 🟡 active
+
+Framework and CLI that renders HTML, CSS and JavaScript animations to MP4 video, with agent skills so Claude Code, Codex or Cursor can write the compositions.
+
+- **Replaces:** Remotion, After Effects templates for code-driven video
+- **Edge:** Each frame is captured by seeking the animation timeline in headless Chrome and encoded with FFmpeg, so a render is deterministic: the same composition gives the same MP4. Compositions are plain HTML with GSAP, Lottie or Three.js instead of a framework-specific component model.
+
 ## Low-Code / Visual Builders
 
 ### [n8n](https://github.com/n8n-io/n8n)
