@@ -3,10 +3,10 @@ type: concept
 title: "Local LLM Inference"
 source: "https://sami-uysal.github.io/awesome-open-ai-developer-tools/categories/03-local-llm-inference/"
 path: /categories/03-local-llm-inference/
-updated: 2026-12-07
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-07T14:57:02.748Z"
+  generated_at: "2026-12-08T18:15:24.507Z"
 ---
 # Local LLM Inference
 
