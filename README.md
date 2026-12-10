@@ -982,6 +982,17 @@ Official MIT MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/doc
 
 ---
 
+### [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp)
+`JavaScript` · `MIT` · Hosted Streamable HTTP + zero-dependency Node.js stdio bridge · 🟡 active
+
+Official remote Streamable HTTP MCP servers (`https://devapi.ours.meme/api/mcp` with 48 tools and `https://devapi.ours.meme/api/baw/mcp` with 50 Binance Agentic Wallet tools) and MIT stdio bridge for OursMeme perpetual futures on BNB Chain Testnet. Creators can spin up BTC, ETH, or 24/7 Gold perp markets in either 0-Fee Mode or Low-Fee Mode with trading fees shared with holders or LPs.
+
+- **Replaces:** Scraping DEX frontends or handing main wallet private keys to trading agents
+- **Edge:** Unauthenticated Streamable HTTP works immediately for live Pyth quotes, funding rates, open interest, and unsigned EVM calldata; optional delegated execution enforces contract-level margin, leverage, and daily caps with on-chain revocation and zero withdrawal capability
+- **Known limits:** Currently operates on BNB Chain Testnet (`chainId: 97`); public unauthenticated endpoints are rate-limited per IP, and live order signing requires either a user wallet or explicit on-chain session pairing
+
+---
+
 ## Local Inference Engines
 
 Run models on your own hardware.
