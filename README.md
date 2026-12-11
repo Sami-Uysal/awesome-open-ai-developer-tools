@@ -312,6 +312,15 @@ Terminal agent that edits files and runs commands, and ends every run that chang
 - **Backends:** Ollama, LM Studio, OpenAI, Anthropic, Google, OpenRouter and other OpenAI-compatible endpoints
 - **Edge:** The last line of a run is `Proof: checked`, `re-read only`, `unverified` or `check failed`, set by the program from the exit codes of the commands that ran after the last change, not by the model's summary. A model with no tool calling gets the tools as plain text, so a 2 GB local model can do file tasks. Python standard library only: nothing to install besides Python.
 
+### [intentic](https://github.com/intentic/intentic)
+`TypeScript` · `MIT` · Web app + desktop app + CLI (self-hosted sandboxes) · 🟡 active
+
+Workspace that runs several coding agents at once, each in its own sandbox and git worktree on a machine you control, and keeps them running after you close the browser.
+
+- **Replaces:** hosted cloud coding-agent services, and juggling agent sessions across terminal tabs
+- **Backends:** Claude Code, Codex, Grok, Kimi Code and Google Antigravity natively; OpenCode, Gemini CLI and other ACP agents through an ACP bridge; all on your own subscriptions, no per-token metering
+- **Edge:** Every agent gets a Docker container on your laptop, desktop or VPS plus a git worktree of its own, so parallel runs never share a checkout or your host shell. Runs live in the sandbox, not the tab, and the same fleet reopens from any browser or phone. Changes wait on their branch behind plan mode and per-hunk diff review; MCP servers are set per agent, and automations start an agent on a schedule, a webhook or an event.
+
 ---
 ### [Soloknuckle](https://github.com/z99wE/soloknuckle)
 `TypeScript` · `ISC` · CLI + MCP · 🟡 active
