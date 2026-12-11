@@ -294,6 +294,15 @@ Turns Codex, Claude Code, Cursor, Hermes Agent and OpenClaw into one squad on yo
 - **Backends:** Codex, Claude Code, Cursor, Hermes Agent, OpenClaw
 - **Edge:** When one agent hits a rate limit mid-task, another agent picks the task up from the same memory, so nothing is pasted. A review request always goes to a different agent than the author, so the reviewer has no habit of agreeing with it. A nightly pass consolidates memory across all sessions and proposes edits to the agents' own skills, which you approve or reject in the morning.
 
+### [ProPR](https://github.com/integry/propr)
+`TypeScript` · `Apache-2.0` · Self-hosted web UI + CLI · 🟡 active
+
+Runs coding agents in parallel with a separate Docker container and Git worktree for each labeled GitHub issue, then opens pull requests for review.
+
+- **Replaces:** Hosted issue-to-PR workflows such as Devin or GitHub Copilot coding agent, when you want to run the orchestration yourself.
+- **Backends:** Claude Code, Codex, OpenCode, Mistral Vibe, and other supported coding agents.
+- **Edge:** The GitHub issue and PR stay the work interface even when several agents are running. Per-job containers isolate processes and dependencies, while per-job worktrees keep parallel changes out of the same checkout.
+
 ### [DevIntern](https://github.com/getdevintern/devintern)
 `TypeScript` · `FSL-1.1-ALv2 (source-available)` · CLI daemon (self-hosted worker) · 🟢 stable
 
@@ -1770,7 +1779,7 @@ Visual framework for building multi-agent and RAG applications.
 |---|---|
 | GitHub Copilot | [Continue](https://github.com/continuedev/continue), [Tabby](https://github.com/TabbyML/tabby), [aider](https://github.com/Aider-AI/aider) |
 | Cursor / Windsurf | [Cline](https://github.com/cline/cline), [OpenCode](https://github.com/sst/opencode), [Continue](https://github.com/continuedev/continue), [BitFun](https://github.com/GCWing/BitFun), [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) |
-| Devin | [OpenHands](https://github.com/All-Hands-AI/OpenHands), [Goose](https://github.com/block/goose), [SWE-agent](https://github.com/SWE-agent/SWE-agent), [LoopTroop](https://github.com/looptroop-ai/LoopTroop), [5dive](https://github.com/5dive-ai/5dive) |
+| Devin | [OpenHands](https://github.com/All-Hands-AI/OpenHands), [Goose](https://github.com/block/goose), [SWE-agent](https://github.com/SWE-agent/SWE-agent), [LoopTroop](https://github.com/looptroop-ai/LoopTroop), [5dive](https://github.com/5dive-ai/5dive), [ProPR](https://github.com/integry/propr) |
 | CodeRabbit / Copilot code review | [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) |
 | Claude Design / Figma Make | [Open Design](https://github.com/nexu-io/open-design) |
 | ChatGPT desktop / Copilot assistant | [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent) |
