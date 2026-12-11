@@ -10,7 +10,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <meta name="generator" content="docmd v0.10.2">
+    <meta name="generator" content="docmd v0.10.3">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <script>
@@ -27,21 +27,6 @@
       window.DOCMD_LOCALE = "";
       window.DOCMD_DEFAULT_LOCALE = "";
     </script>
-    <style>
-      html {
-        visibility: hidden;
-      }
-    </style>
-    <title>Open-Source Agents - Awesome Open AI Developer Tools</title>
-    
-    
-
-    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxf139q0">
-    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxf139q0">
-    
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxf139q0" id="hljs-light" >
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxf139q0" id="hljs-dark" disabled>
-    
     <script>/**
  * --------------------------------------------------------------------
  * docmd : the zero-config documentation engine.
@@ -85,21 +70,28 @@
       theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
 
-    // 2. Apply to Root
+    // 2. Apply to Root immediately (before any stylesheets load — zero FOUC)
     document.documentElement.setAttribute('data-theme', theme);
 
-    // 3. Highlight.js Toggle Strategy
-    var lightLink = document.getElementById('hljs-light');
-    var darkLink = document.getElementById('hljs-dark');
-
-    if (lightLink && darkLink) {
-      if (theme === 'dark') {
-        lightLink.disabled = true;
-        darkLink.disabled = false;
-      } else {
-        lightLink.disabled = false;
-        darkLink.disabled = true;
+    // 3. Highlight.js Toggle Strategy (works both before and after <link id="hljs-*"> is parsed)
+    function syncHljs() {
+      var lightLink = document.getElementById('hljs-light');
+      var darkLink = document.getElementById('hljs-dark');
+      if (lightLink && darkLink) {
+        if (theme === 'dark') {
+          lightLink.disabled = true;
+          darkLink.disabled = false;
+        } else {
+          lightLink.disabled = false;
+          darkLink.disabled = true;
+        }
+        return true;
       }
+      return false;
+    }
+
+    if (!syncHljs()) {
+      document.addEventListener('DOMContentLoaded', syncHljs, { once: true });
     }
 
     document.documentElement.style.visibility = "visible";
@@ -108,6 +100,16 @@
     console.error('Theme init failed', e);
   }
 })();</script>
+    <title>Open-Source Agents - Awesome Open AI Developer Tools</title>
+    
+    
+
+    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxj0bjpf">
+    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxj0bjpf">
+    
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxj0bjpf" id="hljs-light" >
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxj0bjpf" id="hljs-dark" disabled>
+    
     
 <meta name="description" content="A curated directory of open-source AI tools, local LLM engines, and agents.">
 <link rel="canonical" href="https://sami-uysal.github.io/awesome-open-ai-developer-tools/categories/02-open-source-agents/">
@@ -126,9 +128,8 @@
 
 
 
-<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxf139q0" >
-<link rel="stylesheet" href="../../assets/css/docmd-openapi.css?v=mxf139q0" >
-<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxf139q0" >
+<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxj0bjpf">
+<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxj0bjpf">
 
     
     
@@ -825,7 +826,7 @@
                             
                           </li>
                         
-                          <li class="breadcrumb-item active" aria-current=&quot;page&quot;>
+                          <li class="breadcrumb-item active" aria-current="page">
                             
                               <span>Open-Source Agents</span>
                             
@@ -1659,13 +1660,13 @@
             <div class="page-footer-actions">
               
               
-                <span class="git-last-updated" data-timestamp="1796754230000">
+                <span class="git-last-updated" data-timestamp="1796994802000">
                   <svg class="git-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
                   <span class="git-label">Last updated:</span>
-                  <span class="git-time" data-timestamp="1796754230000"></span>
+                  <span class="git-time" data-timestamp="1796994802000"></span>
                   
                   <div class="git-commit-tooltip" role="tooltip">
                     <div class="git-tooltip-title">Recent commits</div>
@@ -1678,10 +1679,10 @@
                             
                           </div>
                           <div class="git-commit-details">
-                            <div class="git-commit-message" title="Merge pull request #130 from clnt2021/add-imba-wallet-agent-mcp">Merge pull request #130 from clnt2021...</div>
+                            <div class="git-commit-message" title="Merge pull request #131 from getlake/add-lake-meter">Merge pull request #131 from getlake/...</div>
                             <div class="git-commit-meta">
                               <span class="git-commit-author">Sami Uysal</span>
-                              <span class="git-commit-date" data-timestamp="1796754230000"></span>
+                              <span class="git-commit-date" data-timestamp="1796994802000"></span>
                             </div>
                           </div>
                         </li>
@@ -1713,17 +1714,15 @@
       </div>
       
       
-      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.2","buildTime":"2026-12-08T18:24:12.068Z","buildDate":"2026-12-08","buildYear":"2026","gitCommit":"4d3f264","gitBranch":"main"},"DOCMD_VERSION":"0.10.2","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-08","GIT_COMMIT":"4d3f264","GIT_BRANCH":"main","git":{"commit":"4d3f264","branch":"main"},"site":{"title":"Awesome Open AI Developer Tools","base":"/awesome-open-ai-developer-tools/"},"page":{"title":"Open-Source Agents","slug":"/awesome-open-ai-developer-tools/categories/02-open-source-agents/","path":"categories/02-open-source-agents/index.html"},"frontmatter":{"title":"Open-Source Agents","_git":{"lastUpdated":"2026-12-08T18:23:50.000Z","lastUpdatedTimestamp":1796754230000,"commits":[{"hash":"4d3f264bdab3e5b04c8d579653d9fa1a7cc56926","shortHash":"4d3f264","author":"Sami Uysal","email":"68249231+Sami-Uysal@users.noreply.github.com","date":"2026-12-08T18:23:50.000Z","timestamp":1796754230000,"message":"Merge pull request #130 from clnt2021/add-imba-wallet-agent-mcp","avatarUrl":"https://www.gravatar.com/avatar/5266b61edc52104f8ed13784b0dde1ab?d=mp&s=64"}]}}};</script>
+      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.3","buildTime":"2026-12-11T13:13:43.327Z","buildDate":"2026-12-11","buildYear":"2026","gitCommit":"0e8a77e","gitBranch":"main"},"DOCMD_VERSION":"0.10.3","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-11","GIT_COMMIT":"0e8a77e","GIT_BRANCH":"main","git":{"commit":"0e8a77e","branch":"main"},"site":{"title":"Awesome Open AI Developer Tools","base":"/awesome-open-ai-developer-tools/"},"page":{"title":"Open-Source Agents","slug":"/awesome-open-ai-developer-tools/categories/02-open-source-agents/","path":"categories/02-open-source-agents/index.html"},"frontmatter":{"title":"Open-Source Agents","_git":{"lastUpdated":"2026-12-11T13:13:22.000Z","lastUpdatedTimestamp":1796994802000,"commits":[{"hash":"0e8a77e70d8ceafb4d3d864f5d1d40d99b6fb40d","shortHash":"0e8a77e","author":"Sami Uysal","email":"68249231+Sami-Uysal@users.noreply.github.com","date":"2026-12-11T13:13:22.000Z","timestamp":1796994802000,"message":"Merge pull request #131 from getlake/add-lake-meter","avatarUrl":"https://www.gravatar.com/avatar/5266b61edc52104f8ed13784b0dde1ab?d=mp&s=64"}]}}};</script>
       
-      <script src="../../assets/js/docmd-runtime.js?v=mxf139q0"></script>
-      <script src="../../assets/js/docmd-main.js?v=mxf139q0"></script>
-      
-      <script src="../../assets/js/docmd-git.js?v=mxf139q0"></script>
-      <script src="../../assets/js/docmd-image-lightbox.js?v=mxf139q0" ></script>
-<script src="../../assets/js/vendor/minisearch.js?v=mxf139q0" ></script>
-<script src="../../assets/js/docmd-search.js?v=mxf139q0" ></script>
-<script src="../../assets/js/docmd-git.js?v=mxf139q0" ></script>
-<script src="../../assets/js/docmd-ai.js?v=mxf139q0" ></script>
+      <script src="../../assets/js/docmd-runtime.js?v=mxj0bjpf" defer></script>
+      <script src="../../assets/js/docmd-main.js?v=mxj0bjpf" defer></script>
+      <script src="../../assets/js/docmd-image-lightbox.js?v=mxj0bjpf" defer></script>
+<script src="../../assets/js/vendor/minisearch.js?v=mxj0bjpf" defer></script>
+<script src="../../assets/js/docmd-search.js?v=mxj0bjpf" defer></script>
+<script src="../../assets/js/docmd-git.js?v=mxj0bjpf" defer></script>
+<script src="../../assets/js/docmd-ai.js?v=mxj0bjpf" defer></script>
 
   <!-- Search Modal (Injected by @docmd/plugin-search) -->
   <div id="docmd-search-modal" class="docmd-search-modal" style="display: none;" data-show-confidence="false" data-show-filters="true"

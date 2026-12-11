@@ -1,12 +1,12 @@
 {
-  "okf_version": "0.10.2",
+  "okf_version": "1.0.0",
   "bundle": {
     "name": "awesome-open-ai-developer-tools",
     "title": "Awesome Open AI Developer Tools",
     "description": "",
     "url": "https://sami-uysal.github.io/awesome-open-ai-developer-tools",
     "generated_by": "@docmd/plugin-okf",
-    "generated_at": "2026-12-08T18:24:13.140Z",
+    "generated_at": "2026-12-11T13:13:44.460Z",
     "default_type": "concept"
   },
   "stats": {
