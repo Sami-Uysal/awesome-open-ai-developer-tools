@@ -1028,6 +1028,13 @@ Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastm
 - **Backends:** LiteLLM, Portkey, Helicone, and OpenAI/Anthropic-compatible endpoints
 - **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
 
+### [AutoCat Scan MCP](https://github.com/ij8055563-wq/Autocat-mec)
+`JavaScript` · `MIT` · Local MCP · 🟡 active
+
+Read-only Solana token risk checks for coding agents: price, market cap, liquidity, mint and freeze authority, holder concentration and a RugCheck score, plus 50 decoded Solana error hints.
+
+- **Edge:** `npx -y github:ij8055563-wq/Autocat-mec` runs a zero-dependency stdio server with no API key or wallet, so an agent can scan a mint pasted into chat without holding keys or signing anything.
+- **Known limits:** the numbers come from public DexScreener and RugCheck reads, so a token with no indexed pair returns a partial report; the server is read-only and cannot trade, sign or move funds.
 
 ---
 
