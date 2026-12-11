@@ -294,6 +294,15 @@ Turns Codex, Claude Code, Cursor, Hermes Agent and OpenClaw into one squad on yo
 - **Backends:** Codex, Claude Code, Cursor, Hermes Agent, OpenClaw
 - **Edge:** When one agent hits a rate limit mid-task, another agent picks the task up from the same memory, so nothing is pasted. A review request always goes to a different agent than the author, so the reviewer has no habit of agreeing with it. A nightly pass consolidates memory across all sessions and proposes edits to the agents' own skills, which you approve or reject in the morning.
 
+### [ProPR](https://github.com/integry/propr)
+`TypeScript` · `Apache-2.0` · Self-hosted web UI + CLI · 🟡 active
+
+Runs coding agents in parallel with a separate Docker container and Git worktree for each labeled GitHub issue, then opens pull requests for review.
+
+- **Replaces:** Hosted issue-to-PR workflows such as Devin or GitHub Copilot coding agent, when you want to run the orchestration yourself.
+- **Backends:** Claude Code, Codex, OpenCode, Mistral Vibe, and other supported coding agents.
+- **Edge:** The GitHub issue and PR stay the work interface even when several agents are running. Per-job containers isolate processes and dependencies, while per-job worktrees keep parallel changes out of the same checkout.
+
 ### [DevIntern](https://github.com/getdevintern/devintern)
 `TypeScript` · `FSL-1.1-ALv2 (source-available)` · CLI daemon (self-hosted worker) · 🟢 stable
 
@@ -311,6 +320,15 @@ Terminal agent that edits files and runs commands, and ends every run that chang
 - **Replaces:** Claude Code, Codex CLI
 - **Backends:** Ollama, LM Studio, OpenAI, Anthropic, Google, OpenRouter and other OpenAI-compatible endpoints
 - **Edge:** The last line of a run is `Proof: checked`, `re-read only`, `unverified` or `check failed`, set by the program from the exit codes of the commands that ran after the last change, not by the model's summary. A model with no tool calling gets the tools as plain text, so a 2 GB local model can do file tasks. Python standard library only: nothing to install besides Python.
+
+### [intentic](https://github.com/intentic/intentic)
+`TypeScript` · `MIT` · Web app + desktop app + CLI (self-hosted sandboxes) · 🟡 active
+
+Workspace that runs several coding agents at once, each in its own sandbox and git worktree on a machine you control, and keeps them running after you close the browser.
+
+- **Replaces:** hosted cloud coding-agent services, and juggling agent sessions across terminal tabs
+- **Backends:** Claude Code, Codex, Grok, Kimi Code and Google Antigravity natively; OpenCode, Gemini CLI and other ACP agents through an ACP bridge; all on your own subscriptions, no per-token metering
+- **Edge:** Every agent gets a Docker container on your laptop, desktop or VPS plus a git worktree of its own, so parallel runs never share a checkout or your host shell. Runs live in the sandbox, not the tab, and the same fleet reopens from any browser or phone. Changes wait on their branch behind plan mode and per-hunk diff review; MCP servers are set per agent, and automations start an agent on a schedule, a webhook or an event.
 
 ---
 ### [Soloknuckle](https://github.com/z99wE/soloknuckle)
@@ -746,6 +764,15 @@ Agent skills (SKILL.md) that teach coding agents to use the SightRadar face reco
 - **Backends:** Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot
 - **Edge:** Seven standalone skills installed with `npx skills add sightradar-hq/sightradar-skills`. The agent states the cost and asks before bulk indexing runs and permanent deletes.
 
+### [Mint Three.js Skills & QA](https://github.com/mintdotgg/mint-threejs-skills)
+`Markdown + JavaScript` · `MIT` · Agent skills + Playwright visual QA harness · 🟢 active
+
+Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness ([mint-threejs-qa](https://github.com/mintdotgg/mint-threejs-qa)) for authoring and visually verifying interactive Three.js / WebGL 3D scenes. Both skill repos are MIT-licensed; they pair optionally with Mint's 8,500+ CC0 1.0 GLB library and hosted Streamable HTTP MCP (`https://mcp.mint.gg/mcp`, `gg.mint.mcp/mcp`, credit-based for custom generation).
+
+- **Replaces:** Blind Three.js scene edits without multi-angle render checks or GLB framing/lighting verification.
+- **Backends:** Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and GitHub Copilot.
+- **Edge:** Runs deterministic multi-angle Playwright renders of the live WebGL canvas (`inspect-threejs-canvas.mjs`) so the coding agent catches clipping, scale, lighting, and camera errors in the loop.
+
 ---
 
 ## Model Context Protocol (MCP)
@@ -982,6 +1009,7 @@ Official MIT MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/doc
 
 ---
 
+
 ### [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp)
 `JavaScript` · `MIT` · Hosted Streamable HTTP + zero-dependency Node.js stdio bridge · 🟡 active
 
@@ -990,6 +1018,16 @@ Official remote Streamable HTTP MCP servers (`https://devapi.ours.meme/api/mcp` 
 - **Replaces:** Scraping DEX frontends or handing main wallet private keys to trading agents
 - **Edge:** Unauthenticated Streamable HTTP works immediately for live Pyth quotes, funding rates, open interest, and unsigned EVM calldata; optional delegated execution enforces contract-level margin, leverage, and daily caps with on-chain revocation and zero withdrawal capability
 - **Known limits:** Currently operates on BNB Chain Testnet (`chainId: 97`); public unauthenticated endpoints are rate-limited per IP, and live order signing requires either a user wallet or explicit on-chain session pairing
+
+### [Compute & Zero-Egress Clearinghouse](https://github.com/pjrpjr/compute-token-egress-empire)
+`Python` · `MIT` · `Hosted Streamable HTTP + stdio MCP + CLI` · 🟠 experimental
+
+Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastmesh.dev/mcp`) for auditing AWS/GCP/Azure internet egress vs. Cloudflare R2 2027 (+23.3% storage update) and Backblaze B2 costs and generating runnable Terraform zero-egress patches.
+
+- **Replaces:** Manual spreadsheet egress calculators and ad hoc multi-provider LLM cost-routing scripts
+- **Backends:** LiteLLM, Portkey, Helicone, and OpenAI/Anthropic-compatible endpoints
+- **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
+
 
 ---
 
@@ -1513,6 +1551,23 @@ Ranks documents or model outputs with an LLM judge that compares them two at a t
 - **Backends:** OpenRouter, Anthropic, any OpenAI-compatible endpoint (Ollama, vLLM, LM Studio), or a local Claude Code login
 - **Edge:** Swiss-round pairing with a random first position, Bradley-Terry ratings fitted to all verdicts, and a 90% range of ranks for every item, so items whose ranges overlap read as ties. Each ranking comes with judge checks (first-position win rate, split-half reliability, length correlation), `--dry-run` prints the planned calls before any are made, and a backtest compares a ranking with past human decisions.
 
+### [hemmingway-bench](https://github.com/lukeckprobierts/hemmingway-bench)
+`JavaScript` · `MIT` · CLI + Library · 🟡 active
+
+Zero-dependency Node.js (`>=18`) CLI and library for measuring Time-To-First-Token (`ttftMs`), end-to-end streaming latency (`totalMs`), and generation throughput (`tok/s`) on any OpenAI-compatible `/v1/chat/completions` endpoint.
+
+- **Replaces:** Ad-hoc curl timing loops and custom SSE benchmark scripts when comparing inference providers
+- **Backends:** Any OpenAI-compatible `/v1/chat/completions` endpoint via `--base-url` (defaults to Hemmingway Cloud)
+- **Edge:** Uses native Node.js `fetch` and `ReadableStream` with configurable warmup runs, concurrent workers (`--concurrency`), and `min`/`p50`/`p95`/`max`/`mean` output in Markdown or JSON. **Known limits:** Measures streaming latency and throughput only — it does not score answer quality or tool accuracy.
+
+### [lake-gate](https://github.com/getlake/lake-gate)
+`JavaScript` · `MIT` · CLI + Claude Code hook + GitHub Action + MCP server · 🟡 active
+
+Plan-approval gate for coding agents (Claude Code, Cursor): the agent's plan is saved to the pull request, a teammate approves that exact version, and the agent is held until it is approved.
+
+- **Replaces:** Approving an agent's plan with a "yes" in chat that nothing enforces
+- **Backends:** Claude Code, Cursor; other agents through the CLI
+- **Edge:** Approval is bound to a plan version (`/lake approve <id>@<version>`), so editing one word of the plan drops the approval. A Claude Code `PreToolUse` hook denies file edits and non-read-only shell commands until the current plan version is approved, and a GitHub Action sets a `lake/plan-approval` status that can be made required so unapproved plans can't merge. Optional budget approval: above a configured dollar amount, a named budget approver must also approve.
 
 ---
 
@@ -1581,6 +1636,14 @@ Local dashboard for the coding agents you run (Claude Code, Codex, Gemini CLI, O
 Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it, with an opt-in live mode and offline savings estimates.
 
 - **Edge:** Prices cache reads, writes and rebuilds separately and charges every history edit, so estimates account for prompt-cache cost. On the author's own 30-day history, estimated savings were 26% on sessions of 200+ calls and 9.9% overall; in a hosted OpenCode test on a noisy failed build, live mode sent 28.4% fewer prompt tokens while the task still passed (one task, one pair of runs). Keeps originals locally for recovery, and has a shadow mode that measures without rewriting.
+
+### [lake-meter](https://github.com/getlake/lake-meter)
+`JavaScript` · `MIT` · CLI + Claude Code hooks + MCP server · 🟡 active
+
+Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tokens or a share of your 5-hour window), the next tool call becomes a permission prompt, and in unattended modes the turn ends.
+
+- **Backends:** Claude Code (caps and receipts); the MCP plan estimate also works in Cursor
+- **Edge:** Unlike dashboards that report spend after the fact, the cap is enforced before each tool call through a `PreToolUse` hook, so a looping run stops and asks instead of running on. Yes continues with +50% headroom, No stops there. It reads token usage from Claude Code's session transcripts and prices it at list prices, matching Claude Code's own `total_cost_usd` in its tests, and in plan mode it rates each step and recommends a cheaper model per step. Local only, no network requests, no telemetry.
 
 ---
 
@@ -1727,7 +1790,7 @@ Visual framework for building multi-agent and RAG applications.
 |---|---|
 | GitHub Copilot | [Continue](https://github.com/continuedev/continue), [Tabby](https://github.com/TabbyML/tabby), [aider](https://github.com/Aider-AI/aider) |
 | Cursor / Windsurf | [Cline](https://github.com/cline/cline), [OpenCode](https://github.com/sst/opencode), [Continue](https://github.com/continuedev/continue), [BitFun](https://github.com/GCWing/BitFun), [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) |
-| Devin | [OpenHands](https://github.com/All-Hands-AI/OpenHands), [Goose](https://github.com/block/goose), [SWE-agent](https://github.com/SWE-agent/SWE-agent), [LoopTroop](https://github.com/looptroop-ai/LoopTroop), [5dive](https://github.com/5dive-ai/5dive) |
+| Devin | [OpenHands](https://github.com/All-Hands-AI/OpenHands), [Goose](https://github.com/block/goose), [SWE-agent](https://github.com/SWE-agent/SWE-agent), [LoopTroop](https://github.com/looptroop-ai/LoopTroop), [5dive](https://github.com/5dive-ai/5dive), [ProPR](https://github.com/integry/propr) |
 | CodeRabbit / Copilot code review | [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) |
 | Claude Design / Figma Make | [Open Design](https://github.com/nexu-io/open-design) |
 | ChatGPT desktop / Copilot assistant | [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent) |
