@@ -755,6 +755,15 @@ Agent skills (SKILL.md) that teach coding agents to use the SightRadar face reco
 - **Backends:** Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot
 - **Edge:** Seven standalone skills installed with `npx skills add sightradar-hq/sightradar-skills`. The agent states the cost and asks before bulk indexing runs and permanent deletes.
 
+### [Mint Three.js Skills & QA](https://github.com/mintdotgg/mint-threejs-skills)
+`Markdown + JavaScript` · `MIT` · Agent skills + Playwright visual QA harness · 🟢 active
+
+Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness ([mint-threejs-qa](https://github.com/mintdotgg/mint-threejs-qa)) for authoring and visually verifying interactive Three.js / WebGL 3D scenes. Both skill repos are MIT-licensed; they pair optionally with Mint's 8,500+ CC0 1.0 GLB library and hosted Streamable HTTP MCP (`https://mcp.mint.gg/mcp`, `gg.mint.mcp/mcp`, credit-based for custom generation).
+
+- **Replaces:** Blind Three.js scene edits without multi-angle render checks or GLB framing/lighting verification.
+- **Backends:** Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and GitHub Copilot.
+- **Edge:** Runs deterministic multi-angle Playwright renders of the live WebGL canvas (`inspect-threejs-canvas.mjs`) so the coding agent catches clipping, scale, lighting, and camera errors in the loop.
+
 ---
 
 ## Model Context Protocol (MCP)
