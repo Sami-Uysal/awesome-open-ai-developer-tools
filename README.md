@@ -1531,6 +1531,14 @@ Ranks documents or model outputs with an LLM judge that compares them two at a t
 - **Backends:** OpenRouter, Anthropic, any OpenAI-compatible endpoint (Ollama, vLLM, LM Studio), or a local Claude Code login
 - **Edge:** Swiss-round pairing with a random first position, Bradley-Terry ratings fitted to all verdicts, and a 90% range of ranks for every item, so items whose ranges overlap read as ties. Each ranking comes with judge checks (first-position win rate, split-half reliability, length correlation), `--dry-run` prints the planned calls before any are made, and a backtest compares a ranking with past human decisions.
 
+### [hemmingway-bench](https://github.com/lukeckprobierts/hemmingway-bench)
+`JavaScript` · `MIT` · CLI + Library · 🟡 active
+
+Zero-dependency Node.js (`>=18`) CLI and library for measuring Time-To-First-Token (`ttftMs`), end-to-end streaming latency (`totalMs`), and generation throughput (`tok/s`) on any OpenAI-compatible `/v1/chat/completions` endpoint.
+
+- **Replaces:** Ad-hoc curl timing loops and custom SSE benchmark scripts when comparing inference providers
+- **Backends:** Any OpenAI-compatible `/v1/chat/completions` endpoint via `--base-url` (defaults to Hemmingway Cloud)
+- **Edge:** Uses native Node.js `fetch` and `ReadableStream` with configurable warmup runs, concurrent workers (`--concurrency`), and `min`/`p50`/`p95`/`max`/`mean` output in Markdown or JSON. **Known limits:** Measures streaming latency and throughput only — it does not score answer quality or tool accuracy.
 
 ### [lake-gate](https://github.com/getlake/lake-gate)
 `JavaScript` · `MIT` · CLI + Claude Code hook + GitHub Action + MCP server · 🟡 active
