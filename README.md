@@ -1000,6 +1000,17 @@ Official MIT MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/doc
 
 ---
 
+### [Compute & Zero-Egress Clearinghouse](https://github.com/pjrpjr/compute-token-egress-empire)
+`Python` · `MIT` · `Hosted Streamable HTTP + stdio MCP + CLI` · 🟠 experimental
+
+Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastmesh.dev/mcp`) for auditing AWS/GCP/Azure internet egress vs. Cloudflare R2 2027 (+23.3% storage update) and Backblaze B2 costs and generating runnable Terraform zero-egress patches.
+
+- **Replaces:** Manual spreadsheet egress calculators and ad hoc multi-provider LLM cost-routing scripts
+- **Backends:** LiteLLM, Portkey, Helicone, and OpenAI/Anthropic-compatible endpoints
+- **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
+
+---
+
 ## Local Inference Engines
 
 Run models on your own hardware.
