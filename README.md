@@ -600,6 +600,15 @@ macOS desktop app that gives Claude Code and Codex a real browser to drive, an i
 - **Backends:** Claude Code, Codex
 - **Edge:** unlike headless sandboxes, the browser and Simulator are visible and drivable on the user's own Mac, so the agent can screenshot real rendered UI and iOS app behavior instead of a DOM approximation.
 
+### [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe)
+`Go` · `Apache-2.0` · CLI + MCP server · 🟡 active
+
+Runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell `network_policies` file from that evidence.
+
+- **Replaces:** Hand-written network allow lists for agent tools
+- **Backends:** Generated fixes use any OpenAI-compatible endpoint (OpenAI, Anthropic, Ollama, LiteLLM, LM Studio); without a model it still writes the policy, profile and findings
+- **Edge:** The policy comes from observed egress, not guesses, and cloud metadata and link-local addresses are always excluded. Tools whose code has real-world side effects (network writes, subprocess calls, deletes, destructive SQL) skip sandbox execution by default. Static analysis also flags hardcoded credentials and missing timeouts, and an optional Sigstore-signed attestation records the run.
+
 ---
 
 ## Agent Frameworks & Orchestration
