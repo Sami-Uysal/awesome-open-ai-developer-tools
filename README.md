@@ -411,6 +411,15 @@ Self-hostable project workspace for people and AI agents to delegate tasks and r
 - **Backends:** Supported coding runtimes including Claude Code, Codex, and OpenCode, with separately configured compatible provider credentials
 - **Edge:** Each project agent reuses a persistent sandbox workspace across tasks, while task attachments and collected deliverables stay attached to the work. Task context and acceptance criteria guide execution, and completed work goes to a designated reviewer.
 
+### [TulipFarm](https://github.com/TulipFarm/tulipfarm)
+`TypeScript` · `AGPL-3.0` · Web app · 🟠 experimental
+
+Self-hostable workspace where AI agents take tasks from your team and work from shared business tables, files, and knowledge, with people approving the actions that matter.
+
+- **Replaces:** Hosted agent workspaces and business automation tools such as Zapier
+- **Backends:** Provider API keys, GitHub Copilot, Ollama, LM Studio
+- **Edge:** Action approval, integration access, and source-data permission are separate server-side checks, so a denied tool call cannot be routed around through the prompt. Workflows with approval steps run on Temporal and survive restarts, and typed table fields with field rules reject bad values before an agent's change saves.
+
 ### [Hermes Agent](https://github.com/NousResearch/hermes-agent)
 `Python` · `MIT` · 🟡 active
 
