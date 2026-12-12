@@ -1569,6 +1569,14 @@ Plan-approval gate for coding agents (Claude Code, Cursor): the agent's plan is 
 - **Backends:** Claude Code, Cursor; other agents through the CLI
 - **Edge:** Approval is bound to a plan version (`/lake approve <id>@<version>`), so editing one word of the plan drops the approval. A Claude Code `PreToolUse` hook denies file edits and non-read-only shell commands until the current plan version is approved, and a GitHub Action sets a `lake/plan-approval` status that can be made required so unapproved plans can't merge. Optional budget approval: above a configured dollar amount, a named budget approver must also approve.
 
+### [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
+`Go` · `Apache-2.0` · CLI + MCP server + Claude Code plugin · 🟡 active
+
+Scans AI agent and MCP server code for reliability and security misconfigurations with deterministic rules, then applies suggested fixes as targeted edits.
+
+- **Replaces:** Manual review of agent code for missing timeouts, unrestricted tool grants and similar misconfigurations
+- **Edge:** Deterministic static analysis with no code upload and no LLM in the scan, so the same repo gives the same findings every run. Rules are scoped to one SDK and one language, the agent (not the repo) is the unit of analysis, and output comes as JSON or SARIF with CI-friendly exit codes. Also runs as a local stdio MCP server (`trustabl mcp`) so a coding agent can scan code it just wrote.
+
 ---
 
 ## Observability & LLMOps
