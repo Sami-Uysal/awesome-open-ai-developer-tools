@@ -530,6 +530,15 @@ Runs mathematical research agents, saves their proof attempts and Lean diagnosti
 - **Backends:** Compatible Responses API model credentials for new agent runs
 - **Edge:** Researchers can swap proof search and context policies separately from the final Lean check. The [Linux replay](https://github.com/HuggingMath/theorem-os/blob/main/examples/getting-started/README.md) runs that check on preset candidates without model credentials.
 
+
+### [Agent Barn](https://github.com/aai-labs/agent-barn)
+`Python` · `Apache-2.0` · 🟡 active
+
+Self-hosted control plane that runs Hermes and OpenClaw agent runtimes for a whole team on its own Kubernetes cluster, reachable from Slack, Teams, Telegram, Discord or email.
+
+- **Backends:** Hermes and OpenClaw runtimes, deployed with Helm
+- **Edge:** The team talks to the agents in the chat tools it already uses while the control plane, database, model proxy and agents all stay in your own namespaces, and every conversation, tool call, log and cost is recorded for later review.
+
 ## Agent Sandboxes & Browser Control
 
 Where agent-generated code actually runs, and how agents touch the web.
