@@ -986,6 +986,14 @@ Open source (MIT + GPL-3.0 for the framework core) TypeScript framework where on
 - **Replaces:** maintaining separate REST API, React UI, CLI, AI tool schema and MCP server layers
 - **Edge:** `vibe mcp` starts a local stdio MCP server that exposes every endpoint on the instance via `tool-help` (on-demand schema lookup) and `execute-tool`, keeping context usage small while covering multi-model chat, media generation, search, memory and scheduled tasks.
 
+### [money-jwt-crypto-mcp](https://github.com/mheci/money-jwt-crypto-mcp)
+`JavaScript` · `MIT` · MCP server (stdio + Streamable HTTP) · 🟡 active
+
+Zero-dependency JWT security linter and Web Crypto signature verifier (`HS/RS/PS/ES`), SHA-2/HMAC/UUIDv7/ULID/NanoID generator, and pure-JS ASN.1 DER/PEM X.509 certificate inspector for coding agents.
+
+- **Replaces:** Pasting sensitive tokens or PEM certificates into web debuggers (`jwt.io`, `sslshopper`) or shelling out to `openssl x509` commands by hand during auth debugging
+- **Edge:** Zero npm dependencies across both local stdio (`npx -y github:mheci/money-jwt-crypto-mcp`) and remote Streamable HTTP (`https://money-jwt-crypto-api.cf-fc2.workers.dev/mcp`), verifying signatures via standard Web Crypto and cross-checking X.509 SANs, expiry, SHA-256 fingerprints, and SPKI pins. **Known limits:** Hosted endpoint rate-limits free preview calls (5 req/min per IP; higher volume uses x402 USDC or RapidAPI); inspects X.509 structure/pins rather than performing online OCSP/CRL revocation fetches.
+
 ---
 
 ### [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
