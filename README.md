@@ -1645,6 +1645,14 @@ Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tok
 - **Backends:** Claude Code (caps and receipts); the MCP plan estimate also works in Cursor
 - **Edge:** Unlike dashboards that report spend after the fact, the cap is enforced before each tool call through a `PreToolUse` hook, so a looping run stops and asks instead of running on. Yes continues with +50% headroom, No stops there. It reads token usage from Claude Code's session transcripts and prices it at list prices, matching Claude Code's own `total_cost_usd` in its tests, and in plan mode it rates each step and recommends a cheaper model per step. Local only, no network requests, no telemetry.
 
+### [ai-model-retirement-scanner](https://github.com/Donrulezz/ai-model-retirement-scanner)
+`JavaScript` · `MIT` · CLI · 🟠 experimental
+
+Finds model IDs in code, config files and exported n8n workflows that a provider is about to shut down, and lists each one with its shutdown date and replacement.
+
+- **Backends:** Model IDs from OpenAI, Anthropic, Google, Azure OpenAI and Microsoft Foundry, including OpenRouter, Bedrock and Vertex spellings
+- **Edge:** Reads files instead of traffic, so it also finds models that no request has hit yet, and it reports n8n nodes whose export leaves the default model out. `--fail-within 60` exits with code 1 in CI when something shuts down within 60 days. No dependencies, API keys or network requests; the dates come from a `registry.json` in the repo, so pull it again for new ones.
+
 ---
 
 ## Speech, Vision & Multimodal
