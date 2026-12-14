@@ -378,6 +378,15 @@ Local, open-source AI app builder. Runs on your machine, bring your own API keys
 - **Replaces:** Lovable, v0, Bolt
 - **Edge:** No vendor lock-in and no cloud round-trip for your source code.
 
+### [a7S Builder](https://github.com/A7s-AI/a7s-builder)
+`TypeScript` · `MIT` · CLI + Cloudflare Workers starter · 🟡 active
+
+Turns an existing coding agent (Codex, Claude Code, Antigravity, Orca) into a wish-driven full-stack AI product builder on Cloudflare Workers, D1, R2, and Containers.
+
+- **Replaces:** Lovable, Bolt.new, ShipFast, Supastarter
+- **Backends:** Bring your own coding agent (Codex, Claude Code, Antigravity, Orca); pluggable `ProviderRegistry` for LLM, image, video, and TTS APIs
+- **Edge:** Scaffolds modular full-stack apps with TanStack Start, Cloudflare Workers/D1/R2 managed via the official `cf` CLI (no `wrangler`), an atomic D1 credit ledger across Stripe/Dodo/Waffo billing models, built-in 8-language i18n, and external Streamable HTTP `/mcp` + REST endpoints. Local Docker-free preview runs at $0 before deploying to your own Cloudflare account.
+
 ---
 
 ## Autonomous & Persistent Agents
@@ -1794,7 +1803,7 @@ Visual framework for building multi-agent and RAG applications.
 | CodeRabbit / Copilot code review | [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) |
 | Claude Design / Figma Make | [Open Design](https://github.com/nexu-io/open-design) |
 | ChatGPT desktop / Copilot assistant | [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent) |
-| Bolt.new / v0 / Lovable | [bolt.diy](https://github.com/stackblitz-labs/bolt.diy), [OpenUI](https://github.com/wandb/openui), [Dyad](https://github.com/dyad-sh/dyad) |
+| Bolt.new / v0 / Lovable | [bolt.diy](https://github.com/stackblitz-labs/bolt.diy), [OpenUI](https://github.com/wandb/openui), [Dyad](https://github.com/dyad-sh/dyad), [a7S Builder](https://github.com/A7s-AI/a7s-builder) |
 | ChatGPT Plus / Claude Pro | [Open WebUI](https://github.com/open-webui/open-webui), [LibreChat](https://github.com/danny-avila/LibreChat), [Jan](https://github.com/menloresearch/jan), [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
 | OpenAI API (inference) | [vLLM](https://github.com/vllm-project/vllm), [Ollama](https://github.com/ollama/ollama), [LocalAI](https://github.com/mudler/LocalAI), [SGLang](https://github.com/sgl-project/sglang) |
 | OpenAI Assistants API | [Letta](https://github.com/letta-ai/letta), [Dify](https://github.com/langgenius/dify) |
