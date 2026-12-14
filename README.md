@@ -1028,6 +1028,14 @@ Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastm
 - **Backends:** LiteLLM, Portkey, Helicone, and OpenAI/Anthropic-compatible endpoints
 - **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
 
+### [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)
+`Streamable HTTP` · `CC BY 4.0` · Hosted Remote MCP + 5 `SKILL.md` skills · 🟢 stable
+
+Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical and medical knowledge tools across 28 specialties, 13 server-side / 16 browser-private WHO Asia-Pacific clinical calculators, and a 15-language evidence-based health directory.
+
+- **Replaces:** Searching fragmented medical portals or maintaining local clinical formula tables (BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI `mmol/L` ↔ `mg/dL` lab units)
+- **Edge:** Works immediately over Streamable HTTP with zero API keys or signup; ships 5 installable `SKILL.md` clinical/nutrition skills, `.well-known/mcp.json` discovery, and strict emergency red-flag escalation with canonical citations
+
 
 ---
 
