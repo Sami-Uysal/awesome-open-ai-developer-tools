@@ -340,6 +340,15 @@ Local production-hygiene gate for AI-assisted development. Scans staged diffs fo
 - **Backends:** runs locally; optional cloud LLM only for audit/pr
 - **Edge:** The same engine backs the CLI, CI gates, git hooks and MCP tools, so the agent gets machine-readable verdicts rather than advice; mutation scoring exposes "100% coverage, 4% bug detection".
 
+### [Partwise](https://github.com/nimbarkparam/partwise)
+`JavaScript` · `AGPL-3.0` · CLI + local web dashboard · 🟠 experimental
+
+Local orchestrator that cuts a task into parts and runs each as a headless Claude Code session in its own git worktree.
+
+- **Replaces:** juggling parallel agent sessions by hand, and reviewing their branches before merging
+- **Backends:** Claude Code only
+- **Edge:** A separate critic run reviews every part and its PASS counts only for the exact commit it judged, and by default nothing merges without that PASS and a human yes on the same commit. A fail-closed PreToolUse guard hook vets every tool call, so bad input, a crash or 20 seconds of silence mean no. Version 0.1.0; `start` is Windows only for now.
+
 ## Prompt-to-App Builders
 
 Prompt in, deployed full-stack app out.
