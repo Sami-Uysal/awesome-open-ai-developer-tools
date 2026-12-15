@@ -1029,6 +1029,17 @@ Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastm
 - **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
 
 
+
+### [MCP Inspector & Client](https://github.com/adityawirawan002/mcp-inspector-vscode)
+`JavaScript` · `MIT` · VS Code / Cursor / Open VSX Extension · 🟡 active
+
+Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityawirawan002/mcp-inspector-client)) for testing and debugging remote Streamable HTTP MCP (`2025-03-26`) servers directly inside VS Code, Cursor, Windsurf, or VSCodium.
+
+- **Replaces:** Running separate browser/CLI inspectors or hand-crafting `curl` JSON-RPC payloads to debug remote MCP servers
+- **Backends:** Any Streamable HTTP MCP `2025-03-26` endpoint (JSON or SSE), plus 1-click config export for Cursor, VS Code, Claude Desktop, and Codex
+- **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
+- **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
+
 ---
 
 ## Local Inference Engines
