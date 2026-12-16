@@ -1028,6 +1028,14 @@ Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastm
 - **Backends:** LiteLLM, Portkey, Helicone, and OpenAI/Anthropic-compatible endpoints
 - **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
 
+### [ai-detector](https://github.com/CancelYourSaas/ai-detector)
+`TypeScript` · `MIT` · Local MCP server + CLI + git push hook · 🟠 experimental
+
+Flags copy that reads as AI-written in a repo, a git push or a live site, naming the line and what to change. Runs locally via `npx -y @cancelyoursaas/ai-detector`.
+
+- **Replaces:** hosted AI-text detectors and manual pre-publish copy review
+- **Edge:** Runs two local engines with explainable output: phrase and structure tell rules drawn from Wikipedia's "Signs of AI writing", blader/humanizer and hardikpandya/stop-slop, plus a CPU int8 ONNX classifier (GPTTrace Ettin-150M, 151 MB) that only escalates text the rules already rate for review. Exposes `analyze_text`, `scan_files` and `scan_site` as MCP tools, and ships a CLI plus a Claude Code `PreToolUse` hook or plain `pre-push` hook that exits non-zero when changed content files look AI-written. `scan_site` stays on the starting origin, caps sitemap fetches at 10, and refuses private, loopback and link-local addresses, including redirects to them.
+- **Known limits:** The classifier only handles passages of 150+ words and joins a push only once its model is cached; tests, build output, node_modules, agent docs and legal pages are skipped; no release tag yet.
 
 ---
 
