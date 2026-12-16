@@ -927,6 +927,14 @@ Persistent memory for MCP clients over any folder of markdown notes, Obsidian va
 - **Replaces:** Hosted agent-memory services, when the memory should stay in your own notes
 - **Edge:** Vector search finds the entry points, then the `[[wikilinks]]` already in the notes act as the graph, so no graph database or ETL pass is needed. In the project's 202-note bench vault, a note the vector pass misses in its top 12 comes in second through one graph hop.
 
+### [KYB](https://github.com/alex09x/kyb)
+`Rust` · `MIT` · MCP server + CLI · 🟡 active
+
+Self-hosted memory for coding agents that stores project decisions, tasks and incident reports as Markdown in Git.
+
+- **Replaces:** Hosted agent memory for teams that want to keep the history on their own server
+- **Edge:** Each write creates a commit. If two agents disagree about a decision, `kyb history` shows who changed it and `kyb diff` shows what changed. A new session can retrieve open work with `kyb brief`.
+
 ### [BrewPage MCP](https://github.com/kochetkov-ma/brewpage-openapi)
 `TypeScript` · `MIT` · MCP server (stdio + remote) · 🟡 active
 
