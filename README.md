@@ -1250,6 +1250,15 @@ Desktop workspace that keeps notes, PDFs, webpages and recordings in one local l
 - **Backends:** Ollama or any OpenAI-compatible endpoint, plus OpenAI, Anthropic, Gemini and others by choice; search, transcription and OCR need no model server
 - **Edge:** Retrieval is anchored to the source rather than to a chunk, so an answer carries the page, paragraph or timestamp it came from, and Knovum re-marks that citation as stale when the underlying note or PDF is edited instead of letting the quote drift. whisper.cpp transcription with speaker diarization and PaddleOCR for scanned pages run locally over a LanceDB index on disk. AI answers need a model you connect yourself, and a cloud call sends only the context that task needs.
 
+### [UniqueChat](https://github.com/uniqueopensource/uniquechat)
+`Python` · `MIT` · `Local web app / Jupyter` · 🟡 active
+
+Chat with compatible Hugging Face models and attach files through a browser interface running on your machine.
+
+- **Replaces:** Hosted chat for basic text and file workflows when a compatible local model is enough.
+- **Backends:** Compatible Hugging Face models. The first download requires internet, and model licenses vary.
+- **Edge:** The same local workflow is available from a Python script or Jupyter notebook. After the model is downloaded, it can run without internet.
+
 
 ---
 
