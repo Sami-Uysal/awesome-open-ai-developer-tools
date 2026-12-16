@@ -1431,6 +1431,15 @@ Test and evaluate prompts, agents, and RAG systems — plus LLM red teaming and 
 
 - **Edge:** Declarative test cases in YAML that run in CI. Side-by-side model comparison plus adversarial red-teaming in one tool. Local-first — your prompts never leave your machine.
 
+### [agent-inspect](https://github.com/rajudandigam/agent-inspect)
+`TypeScript` · `MIT` · CLI · 🟡 active
+
+Local-first toolkit that records TypeScript agent runs and fails CI when the tool path is wrong.
+
+- **Replaces:** Hosted agent-trace dashboards for local debug and trajectory CI checks
+- **Backends:** Custom TypeScript agents, LangChain/LangGraph, Vercel AI SDK, OpenAI Agents JS
+- **Edge:** Deterministic trajectory checks on saved JSONL with no model key, account, or default upload. A completed answer can still fail when a forbidden tool ran.
+
 ### [Cage](https://github.com/vitalik1921/cage)
 `TypeScript` · `MIT` · CLI + agent hooks · 🟡 active
 
