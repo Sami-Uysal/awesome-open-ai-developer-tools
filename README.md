@@ -1028,6 +1028,17 @@ Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastm
 - **Backends:** LiteLLM, Portkey, Helicone, and OpenAI/Anthropic-compatible endpoints
 - **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
 
+---
+
+### [SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp)
+`Python` · `MIT` · Zero-dependency Python 3.10+ stdio MCP + non-root Dockerfile · 🟡 active
+
+Official zero-dependency Python 3.10+ standard-library MCP server (`v0.1.1`, `stdio JSON-RPC 2.0`) with a non-root `Dockerfile` (UID `10001`) and Official MCP Registry `server.json` metadata wrapping the [SeedTopic](https://seedtopic.com/en/home) Customer REST API v1 ([API Docs](https://seedtopic.com/api-docs#mcp)). Exposes 7 scoped tools (5 read-only + 2 idempotent write tools) for zero-cost subreddit rule and 3-tier deletion-risk prechecks, idempotent Reddit posts, comments, and OP follow-up replies, and logged-out visibility verification.
+
+- **Replaces:** Brittle browser scripts and ad hoc Reddit submission wrappers that miss subreddit flair/rule constraints or silent AutoMod removals
+- **Edge:** Zero third-party Python runtime dependencies, runs via `uvx` from GitHub tag (`v0.1.1`) or local non-root Docker build, enforces HTTPS-only with HTTP `3xx` redirects disabled, redacts `SEEDTOPIC_API_KEY` across errors and diagnostics, and ships `--self-check` plus `--print-config` for Claude Desktop, Cursor, Codex, and Antigravity
+- **Known limits:** Live API calls require a scoped commercial pay-as-you-go SeedTopic API key (rule/quote previews consume 0 credits); distributed via GitHub source, release wheel, and local `Dockerfile` rather than PyPI or npm
+
 
 ---
 
