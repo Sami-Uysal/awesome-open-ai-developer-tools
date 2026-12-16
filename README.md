@@ -558,6 +558,14 @@ Runs Claude Code with permissions off in one Docker container per project, on yo
 - **Replaces:** Docker Sandboxes (`sbx`), when Claude Code is the only agent you run and you want a plain container on the Docker engine you already have
 - **Edge:** each repo gets a long-lived container that keeps the packages Claude installs, while conversations live on the host and survive a rebuild. Host SSH keys, git identity, GitHub auth and the Docker socket enter only through named opt-in capabilities. **Known weakness:** a container on the shared host kernel, not a microVM, with outbound network open unless the optional host list is on, which is validated on Docker Desktop for macOS only and limits where a box connects rather than what it sends.
 
+### [airgap](https://github.com/dhruvil-codes/airgap)
+`Rust` · `MIT OR Apache-2.0` · MCP server + CLI · 🟡 active
+
+Runs AI coding agents' untrusted installs, builds, PR checks, and test suites in disposable cloud Linux microVMs instead of on the developer's laptop.
+
+- **Replaces:** proprietary agent sandbox wrappers or running untrusted `npm install`, `pytest`, and `cargo test` commands directly on your laptop from Claude Code, Cursor, VS Code, or Factory Droid
+- **Edge:** bundles pre-execution prompt-injection scanning (`airgap_scan_injection`), offline manifest supply-chain auditing (`airgap_audit_supply`, install hooks off by default), disposable microVMs on GMI Cloud AgentBox v2 or E2B (plus optional local Docker mode), automatic snapshot exclusions for `.env*` and keys, default canary honeytokens, and local regex + entropy secret scrubbing before output returns to the agent. **Known weakness:** not physically air-gapped — files you send leave your machine, GMI sandboxes have outbound internet (use the E2B backend for `network: "none"` or domain allowlists), and kept microVMs cap at 1 hour.
+
 ### [browser-use](https://github.com/browser-use/browser-use)
 `Python` · `MIT` · Library · 🟡 active
 
