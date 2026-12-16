@@ -1645,6 +1645,13 @@ Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tok
 - **Backends:** Claude Code (caps and receipts); the MCP plan estimate also works in Cursor
 - **Edge:** Unlike dashboards that report spend after the fact, the cap is enforced before each tool call through a `PreToolUse` hook, so a looping run stops and asks instead of running on. Yes continues with +50% headroom, No stops there. It reads token usage from Claude Code's session transcripts and prices it at list prices, matching Claude Code's own `total_cost_usd` in its tests, and in plan mode it rates each step and recommends a cheaper model per step. Local only, no network requests, no telemetry.
 
+### [traceroot](https://github.com/traceroot-ai/traceroot)
+`TypeScript + Python` · `Apache-2.0` (core) · Web app + SDKs · 🟢 stable
+
+Traces AI agent runs, checks production traces with LLM-judge detectors, and runs offline evals against your datasets.
+
+- **Edge:** Repeated failures are grouped into one signal, which reopens if the same problem comes back after you mark it fixed. Root cause analysis reads the trace together with the connected GitHub code and points to a code location. Self-hosts with Docker Compose; code in the `ee/` directories has a separate license.
+
 ---
 
 ## Speech, Vision & Multimodal
