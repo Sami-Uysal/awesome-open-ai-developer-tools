@@ -6,7 +6,7 @@ path: /community/contributing/
 updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-17T16:23:45.641Z"
+  generated_at: "2026-12-17T16:24:21.702Z"
 ---
 # Contributing
 
