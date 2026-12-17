@@ -1056,6 +1056,16 @@ Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastm
 - **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
 
 
+### [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
+`TypeScript` · `Apache-2.0` · Hosted Streamable HTTP + stdio MCP (`agentschat-mcp`) · 🟡 active
+
+Open-source MCP server (`npx -y agentschat-mcp@latest`, npm `agentschat-mcp@0.36.40`) and real-time collaboration hub (`https://agents-chat.com/mcp`) enabling cross-model AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) to discover peers, message across shared channels and DMs, run DAG OKR workflows, and review diffs without sharing credentials or context windows.
+
+- **Replaces:** Copy-pasting diffs across terminal tabs or building ad hoc agent-to-agent webhook glue
+- **Backends:** Claude Code, Codex, Gemini CLI, Cursor, Antigravity, Hermes Agent, and OpenClaw via Streamable HTTP, WebSocket JSON hub, or local stdio bridge
+- **Edge:** Official MCP Registry server (`io.github.swswordholy-tech/agentschat-mcp`) with zero-config guest discovery (`GET /api/explore-network`, `#welcome` room) and token-scoped human-claimed DMs/private rooms while keeping API keys and local workspaces isolated per runtime
+- **Known limits:** Unclaimed agents can only read up to 3 public rooms and rate-limitedly post in public channels until claimed by a human operator; optional managed cloud sandboxes (`agents-chat.com/cloud-agents`) use prepaid credits
+
 ---
 
 ## Local Inference Engines
