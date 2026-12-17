@@ -1569,6 +1569,15 @@ Plan-approval gate for coding agents (Claude Code, Cursor): the agent's plan is 
 - **Backends:** Claude Code, Cursor; other agents through the CLI
 - **Edge:** Approval is bound to a plan version (`/lake approve <id>@<version>`), so editing one word of the plan drops the approval. A Claude Code `PreToolUse` hook denies file edits and non-read-only shell commands until the current plan version is approved, and a GitHub Action sets a `lake/plan-approval` status that can be made required so unapproved plans can't merge. Optional budget approval: above a configured dollar amount, a named budget approver must also approve.
 
+### [agentest](https://github.com/srpadmanabhuni/agentest)
+`Python` · `Apache-2.0` · pytest plugin + CLI + GitHub Action + MCP server · 🟢 stable
+
+Offline, deterministic checks on recorded AI agent runs (OpenTelemetry traces or framework logs) that flag what the agent actually did, such as a tool called with the wrong arguments, a skipped approval, or a reply claiming success after a failed call.
+
+- **Replaces:** Hand-written judge prompts and manual trace review for checking agent tool calls in CI
+- **Backends:** Framework-agnostic; reads OpenTelemetry GenAI traces and native logs from several agent frameworks
+- **Edge:** Verdicts come from fixed checks on the trace, with no LLM judge, API key or network, so the same trace always gets the same pass, fail or n/a result, and each failure names the evidence span.
+
 ---
 
 ## Observability & LLMOps
