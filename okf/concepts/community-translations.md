@@ -6,7 +6,7 @@ path: /community/translations/
 updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-17T16:24:25.762Z"
+  generated_at: "2026-12-17T16:24:33.650Z"
 ---
 # Translations
 
