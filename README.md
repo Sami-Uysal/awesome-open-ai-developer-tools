@@ -1055,6 +1055,16 @@ Official remote Streamable HTTP MCP servers (`https://devapi.ours.meme/api/mcp` 
 - **Edge:** Unauthenticated Streamable HTTP works immediately for live Pyth quotes, funding rates, open interest, and unsigned EVM calldata; optional delegated execution enforces contract-level margin, leverage, and daily caps with on-chain revocation and zero withdrawal capability
 - **Known limits:** Currently operates on BNB Chain Testnet (`chainId: 97`); public unauthenticated endpoints are rate-limited per IP, and live order signing requires either a user wallet or explicit on-chain session pairing
 
+### [Celery Agent](https://github.com/celery-pub/celery-agent)
+`JavaScript` · `MIT` · `Node.js CLI + stdio MCP server` · 🟡 active
+
+A local MCP server for BNB Chain wallet agents to quote Celery card draws, plan sets and check settlement.
+
+- **Replaces:** Handwritten contract readers and receipt parsers for Celery.
+- **Edge:** A quote includes the expected day, round version, nonce and a cap on extra draw credits. The agent can simulate unsigned steps and verify the wallet's receipt against the expected transaction. A waived first card price still leaves Keeper and gas costs in BNB.
+
+---
+
 ### [Compute & Zero-Egress Clearinghouse](https://github.com/pjrpjr/compute-token-egress-empire)
 `Python` · `MIT` · `Hosted Streamable HTTP + stdio MCP + CLI` · 🟠 experimental
 
