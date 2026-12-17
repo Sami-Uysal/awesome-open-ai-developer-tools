@@ -755,6 +755,15 @@ Installable agent skill and CLI (`@aident-ai/cli`) that teach coding agents to u
 - **Backends:** Codex, Claude Code, Cursor, OpenCode, OpenClaw and other MCP clients
 - **Edge:** One CLI command installs a single canonical skill copy and repairs every detected filesystem-backed agent host, so all assistants on a machine share the same connected accounts. Credentials stay in a vault (agents receive results, not raw keys), and every action call lands in an audit log.
 
+### [AnyAPP to Personal Agents](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents)
+`Markdown + Python` · `MIT` · Agent Skill + CLI · 🟠 experimental
+
+Turns a named app's useful job into a reusable workflow for one person, with 30 bilingual blueprints and an offline Python standard-library generator.
+
+- **Replaces:** Manual, one-off app prompt and workflow setup in coding agents; not a replacement for vendor apps themselves.
+- **Backends:** Claude Code, Codex, Hermes Agent and OpenClaw
+- **Edge:** The fit gate separates network-bound apps and existing official connectors, while the generator writes standalone skills from public sources and user-provided files.
+
 ### [Archcore](https://github.com/archcore-ai/archcore)
 `Go` · `Apache-2.0` · CLI + MCP server + agent plugin · 🟡 active
 
