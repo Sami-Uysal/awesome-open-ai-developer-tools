@@ -1165,6 +1165,14 @@ Self-hosted gateway that lets existing SDK clients invoke configured coding agen
 - **Replaces:** Separate CLI integrations for each coding agent an application calls.
 - **Edge:** The requested ID selects an agent rather than a raw model. Callers can be allowed to start runs without being allowed to approve pending actions. The quickstart includes a deterministic sample that makes no model calls.
 
+### [ai-panel](https://github.com/ai-dashboad/ai-panel)
+`Go + React` · `MIT` · `Self-hosted gateway + dashboard` · 🟡 active
+
+Enterprise AI API gateway and model router that puts OpenAI, Anthropic Claude, Google Gemini, DeepSeek, and other OpenAI-compatible providers behind one endpoint.
+
+- **Replaces:** per-provider API integrations and ad hoc proxy scripts
+- **Edge:** Routing rules with automatic failover, semantic caching, per-key rate limits, and usage analytics in an admin dashboard. Ships as a single Docker Compose stack.
+
 ---
 
 ## Chat UIs & Frontends
