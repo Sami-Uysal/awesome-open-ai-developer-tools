@@ -1022,6 +1022,14 @@ Open source (MIT + GPL-3.0 for the framework core) TypeScript framework where on
 - **Replaces:** maintaining separate REST API, React UI, CLI, AI tool schema and MCP server layers
 - **Edge:** `vibe mcp` starts a local stdio MCP server that exposes every endpoint on the instance via `tool-help` (on-demand schema lookup) and `execute-tool`, keeping context usage small while covering multi-model chat, media generation, search, memory and scheduled tasks.
 
+### [Magic Hour MCP Server](https://github.com/magichourhq/magic-hour-mcp)
+`Python` · `Apache-2.0` · `Hosted Streamable HTTP + local Python MCP server` · 🟡 active
+
+OpenAPI-backed FastMCP server wrapping the Magic Hour API for AI image, video, and music generation and editing, file uploads, async render polling, and project retrieval.
+
+- **Replaces:** Custom REST wrappers and manual async polling loops for AI video, image, and audio generation pipelines
+- **Edge:** Builds MCP tools dynamically from a bundled `openapi.json` snapshot via `FastMCP.from_openapi()` (no repo checkout required), pairs endpoint tools with agent-facing workflow and upload policies, and supports both the hosted Streamable HTTP endpoint (`https://mcp.magichour.ai/`) and local Python execution; requires a Magic Hour API key for generation.
+
 ---
 
 ### [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
