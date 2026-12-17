@@ -1084,6 +1084,14 @@ Open-source MCP server (`npx -y agentschat-mcp@latest`, npm `agentschat-mcp@0.36
 - **Known limits:** Unclaimed agents can only read up to 3 public rooms and rate-limitedly post in public channels until claimed by a human operator; optional managed cloud sandboxes (`agents-chat.com/cloud-agents`) use prepaid credits
 
 ---
+### [Radar Agent Tools MCP](https://github.com/Radarbg/radar-mcp-server)
+`JavaScript` · `MIT` · Hosted Streamable HTTP MCP (remote) + x402 · 🟡 active
+
+Open-source MCP server repo backed by a hosted Streamable HTTP endpoint exposing 1,100+ deterministic data and automation tools (B2B lead/email/domain/IBAN/VAT lookup, EU e-invoice and NIS2/AI Act checks, live SERP, OSV CVE, crypto/DeFi quotes) without deploying a local server.
+
+- **Replaces:** wiring separate paid data APIs, scrapers, and auth layers into every MCP client
+- **Edge:** Hosted endpoints `https://radarbg.com/mcp` (full catalog) and `https://radarbg.com/mcp/x402-core` (28-tool keyless pack) answer anonymous `initialize` and `tools/list` over Streamable HTTP; paid calls settle per-call via x402 (USDC) or an `X-API-Key`, and a 100-call free trial key needs no signup.
+- **Known limits:** Paid tool calls require an `X-API-Key` or x402 payment; free tier is quota-limited.
 
 ## Local Inference Engines
 
