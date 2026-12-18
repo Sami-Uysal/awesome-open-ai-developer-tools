@@ -330,6 +330,15 @@ Workspace that runs several coding agents at once, each in its own sandbox and g
 - **Backends:** Claude Code, Codex, Grok, Kimi Code and Google Antigravity natively; OpenCode, Gemini CLI and other ACP agents through an ACP bridge; all on your own subscriptions, no per-token metering
 - **Edge:** Every agent gets a Docker container on your laptop, desktop or VPS plus a git worktree of its own, so parallel runs never share a checkout or your host shell. Runs live in the sandbox, not the tab, and the same fleet reopens from any browser or phone. Changes wait on their branch behind plan mode and per-hunk diff review; MCP servers are set per agent, and automations start an agent on a schedule, a webhook or an event.
 
+### [Vesper](https://github.com/Kernel-Hunter/vesper)
+`Python` · `MIT` · CLI + desktop app · 🟡 active
+
+Terminal coding agent with a desktop app. It plans before it acts, keeps a task list for longer jobs and can undo its own edits.
+
+- **Replaces:** Claude Code, Codex CLI
+- **Backends:** 17 model providers, or local models through Ollama
+- **Edge:** every conversation is saved, so you can resume a session and see exactly what the agent did, and `/undo` restores a file after an edit. Runs commands only when you allow it. Supports MCP and skills. **Known weakness:** a young project with a small user base.
+
 ---
 ### [Soloknuckle](https://github.com/z99wE/soloknuckle)
 `TypeScript` · `ISC` · CLI + MCP · 🟡 active
