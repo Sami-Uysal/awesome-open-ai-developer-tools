@@ -627,6 +627,14 @@ macOS desktop app that gives Claude Code and Codex a real browser to drive, an i
 - **Backends:** Claude Code, Codex
 - **Edge:** unlike headless sandboxes, the browser and Simulator are visible and drivable on the user's own Mac, so the agent can screenshot real rendered UI and iOS app behavior instead of a DOM approximation.
 
+### [TestMu Embody](https://github.com/LambdaTest/embody)
+`JavaScript` · `Apache-2.0 client, proprietary hosted service` · MCP server + CLI · 🟠 experimental
+
+Leases an AI agent a desktop, phone, simulator or emulator that it controls by screen and shell.
+
+- **Replaces:** a local device lab for agents that test mobile apps
+- **Edge:** covers real iPhones and macOS, which Linux sandboxes cannot run. The machines are hosted only, so there is no self-hosted option.
+
 ### [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe)
 `Go` · `Apache-2.0` · CLI + MCP server · 🟡 active
 
