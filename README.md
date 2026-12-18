@@ -725,6 +725,16 @@ AI SDK provider integration for text, image and video generation through Kunavo.
 - **Edge:** Adapts asynchronous image submission, polling and download to `generateImage`, with task IDs in provider metadata and an `onTaskCreated` hook; also implements the AI SDK video interface.
 
 
+### [LoopZero](https://github.com/getloopscale/loopzero)
+`TypeScript` · `Apache-2.0` · Framework + project generator (`create-loopzero`) · 🟡 active
+
+Full-stack TypeScript framework for apps with AI agents: pages, agents as files, tools, MCP servers, memory and connectors for 30 chat platforms.
+
+- **Replaces:** proprietary hosted agent builders
+- **Backends:** 43 model providers with your own keys
+- **Edge:** One file is one route or one agent, and every new project ships `AGENTS.md`, `CLAUDE.md` and skills, so a coding assistant can build on it without guessing. A tool call can wait for a person's approval before it runs, and the same project deploys to nine targets.
+
+
 ---
 
 ## Agent Skills & Package Management
