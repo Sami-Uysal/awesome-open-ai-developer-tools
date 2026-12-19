@@ -1166,6 +1166,11 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+### [Switchboard](https://github.com/useswitchboard/switchboard)
+AGPL-3.0 · Remote MCP server (Streamable HTTP, OAuth) · 🟡 active
+Remote MCP relay bringing every agent you use to Telegram and WhatsApp (iMessage coming soon), with nothing to host — add the hosted endpoint (https://mcp.useswitchboard.chat/mcp) to any MCP client and sign in with OAuth. Site: https://useswitchboard.chat
+- **Edge:** One remote MCP endpoint brings every agent you use to Telegram and WhatsApp (iMessage coming soon), nothing to host; free and open source (AGPL-3.0).
+
 ---
 
 ## Local Inference Engines
