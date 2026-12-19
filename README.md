@@ -1225,6 +1225,14 @@ OpenAI-compatible inference server built specifically for Apple Silicon, on Appl
 - **Replaces:** Ollama / LM Studio (on a Mac)
 - **Edge:** MLX-native quantization tuned for the unified-memory envelope, with grammar-constrained tool calling, reasoning separation, and vision — verified end-to-end against Claude Code, Cursor, Aider and Codex. `brew install rapid-mlx`, then `rapid-mlx serve <model>`.
 
+### [Locals](https://github.com/Generated-Computers/Locals)
+`Python` · `Apache-2.0` · 🟡 active
+
+Local LLM server for Apple Silicon, built on MLX for running many agents at once.
+
+- **Replaces:** Ollama / LM Studio (on a Mac)
+- **Edge:** a new decoding method ([paper](https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf)) writes the parts of a tool call or JSON the format already decides without running the model, so calls always parse and parallel agents, decoded in one batch, finish sooner. Conversation prefixes are cached in memory and on the SSD. Serves OpenAI, Anthropic and Ollama APIs; `locals code <folder>` opens OpenCode on a local model.
+
 ---
 
 ## Inference Servers & Gateways
