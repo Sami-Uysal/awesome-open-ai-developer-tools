@@ -1516,6 +1516,15 @@ Evaluate coding agents reconstructing full-stack websites through browser explor
 
 - **Edge:** Uses native Harbor task directories, an explicit candidate compile/runtime contract and a separate no-network verifier; complete task artifacts follow the linked HF access process.
 
+### [create-evals](https://github.com/AgnostAI/create-evals)
+`TypeScript` · `MIT` · CLI + coding-agent skill · 🟠 experimental
+
+Runs your AI agent on realistic cases, reviews every transcript for mistakes, and turns the failures you confirm into tests.
+
+- **Replaces:** Hand-written eval suites and manual transcript review
+- **Backends:** Runs inside Claude Code, Codex or Cursor; works on agents in TypeScript, Python or anything with a command
+- **Edge:** Chat agents get simulated users with goals, and tools that reach the outside world are pointed at in-memory fakes or a test account while other network is blocked. Each confirmed failure becomes a checked-in TypeScript `scenario` that asserts on what the agent did (state) and what it said, so the suite fails today on real bugs instead of passing on guessed cases.
+
 ### [DeepEval](https://github.com/confident-ai/deepeval)
 `Python` · `Apache-2.0` · 🟢 stable
 
