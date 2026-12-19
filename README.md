@@ -1732,6 +1732,15 @@ Scans AI agent and MCP server code for reliability and security misconfiguration
 - **Replaces:** Manual review of agent code for missing timeouts, unrestricted tool grants and similar misconfigurations
 - **Edge:** Deterministic static analysis with no code upload and no LLM in the scan, so the same repo gives the same findings every run. Rules are scoped to one SDK and one language, the agent (not the repo) is the unit of analysis, and output comes as JSON or SARIF with CI-friendly exit codes. Also runs as a local stdio MCP server (`trustabl mcp`) so a coding agent can scan code it just wrote.
 
+### [Layer Guard](https://github.com/ztxtech/layer-guard)
+`Python` · `MIT` · CLI + MCP server + pre-write hook · 🟠 experimental
+
+Checks where a new file belongs against category rules before a coding agent writes it, suggests an allowed folder, and issues short-lived receipts when the path is accepted.
+
+- **Replaces:** Manual review of new file paths and ad-hoc folder rules in agent prompts
+- **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
+- **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
+
 ---
 
 ## Observability & LLMOps
