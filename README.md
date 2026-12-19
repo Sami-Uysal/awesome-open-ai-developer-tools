@@ -603,6 +603,15 @@ Runs Claude Code with permissions off in one Docker container per project, on yo
 - **Replaces:** Docker Sandboxes (`sbx`), when Claude Code is the only agent you run and you want a plain container on the Docker engine you already have
 - **Edge:** each repo gets a long-lived container that keeps the packages Claude installs, while conversations live on the host and survive a rebuild. Host SSH keys, git identity, GitHub auth and the Docker socket enter only through named opt-in capabilities. **Known weakness:** a container on the shared host kernel, not a microVM, with outbound network open unless the optional host list is on, which is validated on Docker Desktop for macOS only and limits where a box connects rather than what it sends.
 
+### [Mudroom](https://github.com/Kernel-Hunter/mudroom)
+`Swift` · `MIT` · Mac app + CLI · 🟠 experimental
+
+Runs coding agents on a clone of your project inside a local Linux micro-VM, then lets you review the changes like a pull request before applying them.
+
+- **Replaces:** cloud agent sandboxes
+- **Backends:** Claude Code, Codex, Gemini CLI, opencode, Aider, or any command
+- **Edge:** the agent works on a clone with network access limited to the hosts you allow, and your real folder is never mounted. You apply all of it, some files or some hunks, and can undo an apply later. **Known weakness:** early prototype. The Mac app needs an Apple-silicon Mac on macOS 26 or later; Linux, Windows and Intel Macs use the CLI with Docker or Podman.
+
 ### [browser-use](https://github.com/browser-use/browser-use)
 `Python` · `MIT` · Library · 🟡 active
 
