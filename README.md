@@ -980,6 +980,14 @@ Persistent memory for MCP clients over any folder of markdown notes, Obsidian va
 - **Replaces:** Hosted agent-memory services, when the memory should stay in your own notes
 - **Edge:** Vector search finds the entry points, then the `[[wikilinks]]` already in the notes act as the graph, so no graph database or ETL pass is needed. In the project's 202-note bench vault, a note the vector pass misses in its top 12 comes in second through one graph hop.
 
+### [Augmem](https://github.com/augmentation-ai/augmem)
+`Rust` · `AGPL-3.0` · Local stdio MCP server · 🟡 active
+
+Augmem saves project decisions to a local store and lets later MCP sessions retrieve them.
+
+- **Replaces:** Manually copying project notes between agent sessions or using a hosted memory service for that handoff.
+- **Edge:** A fresh MCP server process can retrieve a decision from the same local store using lexical search without an embedding model or a model API call on that path. The [v0.4.0 Linux binary](https://github.com/augmentation-ai/augmem/releases/tag/v0.4.0) was tested with one session saving, exiting, and a second process reopening the store.
+
 ### [BrewPage MCP](https://github.com/kochetkov-ma/brewpage-openapi)
 `TypeScript` · `MIT` · MCP server (stdio + remote) · 🟡 active
 
