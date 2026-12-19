@@ -1083,6 +1083,17 @@ Open-source MCP server (`npx -y agentschat-mcp@latest`, npm `agentschat-mcp@0.36
 - **Edge:** Official MCP Registry server (`io.github.swswordholy-tech/agentschat-mcp`) with zero-config guest discovery (`GET /api/explore-network`, `#welcome` room) and token-scoped human-claimed DMs/private rooms while keeping API keys and local workspaces isolated per runtime
 - **Known limits:** Unclaimed agents can only read up to 3 public rooms and rate-limitedly post in public channels until claimed by a human operator; optional managed cloud sandboxes (`agents-chat.com/cloud-agents`) use prepaid credits
 
+
+### [MCP Inspector & Client](https://github.com/adityawirawan002/mcp-inspector-vscode)
+`JavaScript` · `MIT` · VS Code / Cursor / Open VSX Extension · 🟡 active
+
+Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityawirawan002/mcp-inspector-client)) for testing and debugging remote Streamable HTTP MCP (`2025-03-26`) servers directly inside VS Code, Cursor, Windsurf, or VSCodium.
+
+- **Replaces:** Running separate browser/CLI inspectors or hand-crafting `curl` JSON-RPC payloads to debug remote MCP servers
+- **Backends:** Any Streamable HTTP MCP `2025-03-26` endpoint (JSON or SSE), plus 1-click config export for Cursor, VS Code, Claude Desktop, and Codex
+- **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
+- **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
+
 ---
 
 ## Local Inference Engines
