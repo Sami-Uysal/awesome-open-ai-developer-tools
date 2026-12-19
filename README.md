@@ -647,6 +647,14 @@ Runs an agent tool in an isolated OpenShell or Docker sandbox, records the netwo
 
 ---
 
+### [Computer Use Mini](https://github.com/joenayer/computer-use-mini)
+`MIT / Apache-2.0` · 🟢 active
+
+Single ~8 MB Rust MCP server for controlling your real signed-in Chrome browser (via a Manifest V3 extension), desktop GUI, persistent PTY shells, and local filesystem across Windows, Linux, and macOS over Streamable HTTP.
+
+- **Edge:** Zero Node, Python, or Docker runtime required — connects directly to your existing signed-in Chrome tabs without re-logging into 2FA or SSO.
+
+
 ## Agent Frameworks & Orchestration
 
 Libraries for building multi-agent and tool-using systems.
