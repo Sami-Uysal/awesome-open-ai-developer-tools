@@ -547,6 +547,15 @@ Self-hosted team of AI bots in one binary that share chats, hand work to each ot
 
 ---
 
+### [Praxi-Bot](https://github.com/emreocell/Praxi-Bot)
+`Rust + TypeScript` · `Apache-2.0` · Desktop app, CLI · 🟠 experimental
+
+Local-first, self-hosted AI agent platform: you create bots, give each one a model and a permission level, and chat with them from a Windows desktop app, the `bot` CLI or Telegram.
+
+- **Replaces:** Claude Desktop, ChatGPT desktop, hosted computer-use agents
+- **Backends:** Cloud APIs, Ollama, LM Studio, or an installed coding CLI, per bot; MCP servers
+- **Edge:** A local Rust daemon checks every file, shell, browser and desktop action against the bot's permission preset before it runs, and permissions are decided by code rather than the model. Untrusted content such as web pages and MCP tool output is treated as data, and an egress gate asks before anything can send data off the machine after such content was read. Status is alpha (`v0.1.0-alpha`).
+
 ### [OpenAmer](https://github.com/openamer/openamer)
 `Python` · `Apache-2.0` · 🟡 active
 
