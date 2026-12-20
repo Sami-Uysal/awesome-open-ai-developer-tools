@@ -1084,6 +1084,15 @@ Open source (MIT + GPL-3.0 for the framework core) TypeScript framework where on
 - **Replaces:** maintaining separate REST API, React UI, CLI, AI tool schema and MCP server layers
 - **Edge:** `vibe mcp` starts a local stdio MCP server that exposes every endpoint on the instance via `tool-help` (on-demand schema lookup) and `execute-tool`, keeping context usage small while covering multi-model chat, media generation, search, memory and scheduled tasks.
 
+### [AU Compliance MCP](https://github.com/jeremy665/au-compliance-mcp)
+`JavaScript` · `MIT` · `Hosted Streamable HTTP + stdio MCP` · 🟢 active
+
+Zero-dependency MCP server and [open dataset hub](https://theaiconsultancy.com.au/datasets/) exposing 15 hosted Streamable HTTP tools (12 resources) and 17 local stdio tools (8 offline + 9 live read-only API proxies, 14 resources) backed by 17 public Australian datasets covering ATO Mod-89 ABN and GST invoice validation, Privacy Act APP 1.7-1.9 ADM policy screening, state/territory call-recording rules (hosted endpoint + `check_au_ai_laws`), WGEA 2024-25 employer workforce data, and ASIC AFS licensees.
+
+- **Replaces:** Prompting LLMs to guess Australian tax math, state recording laws, or outdated regulatory statistics from training data.
+- **Edge:** Runs locally via `npx -y au-compliance-mcp` or zero-auth remote Streamable HTTP via [theaiconsultancy.com.au/mcp-server/](https://theaiconsultancy.com.au/mcp-server/) (`io.github.jeremy665/au-compliance-mcp` on the Official MCP Registry), with deterministic validation and CC-BY/MIT primary-source datasets.
+- **Known limits:** Covers Australian federal and state/territory compliance rules and public datasets only; technical reference tooling, not legal or tax advice.
+
 ---
 
 ### [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
