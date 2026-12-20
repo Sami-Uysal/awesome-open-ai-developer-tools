@@ -1166,6 +1166,13 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+
+### [traxy](https://github.com/traxy-ai/traxy-plugin)
+`MIT` · Remote MCP (Streamable HTTP, OAuth) · 🟢 active
+
+AI GTM engine for B2B teams with an open-source plugin and hosted remote MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting MCP workflows, enrich contacts, and manage LinkedIn and email outbound.
+
+- **Edge:** Connects directly to Claude Code, Cursor, Codex, and other MCP clients over Streamable HTTP with OAuth so agents can run B2B lead discovery and outbound campaigns natively.
 ---
 
 ## Local Inference Engines
