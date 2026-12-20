@@ -358,6 +358,15 @@ Local orchestrator that cuts a task into parts and runs each as a headless Claud
 - **Backends:** Claude Code only
 - **Edge:** A separate critic run reviews every part and its PASS counts only for the exact commit it judged, and by default nothing merges without that PASS and a human yes on the same commit. A fail-closed PreToolUse guard hook vets every tool call, so bad input, a crash or 20 seconds of silence mean no. Version 0.1.0; `start` is Windows only for now.
 
+### [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)
+`Rust` · `MIT` · Desktop, Web & Mobile app · 🟢 stable
+
+Native multi-workspace and multi-agent desktop, web, and mobile client for OpenCode V2.
+
+- **Replaces:** juggling multiple OpenCode terminals, browser tabs, and separate diff or preview tools
+- **Backends:** OpenCode V2 (all OpenCode-supported providers and local models)
+- **Edge:** Built in Rust and Rune with a single codebase targeting Windows, macOS, Linux, WebAssembly, Android, and iOS. Coordinates parallel sessions across projects and Git worktrees, adds recursive scheduled Missions with subagent trees, an interactive web preview with element selection, and encrypted remote pairing with 6-character host approval. **Known weakness:** Requires OpenCode V2 as its backend, and iOS release packages are currently unsigned.
+
 ## Prompt-to-App Builders
 
 Prompt in, deployed full-stack app out.
