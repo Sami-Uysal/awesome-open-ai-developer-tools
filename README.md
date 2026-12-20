@@ -897,6 +897,14 @@ Official zero-auth Streamable HTTP MCP server and zero-dependency 8-client CLI c
 
 - **Edge:** Zero API key or login required at `https://tivrin.com/mcp/public` (Official MCP Registry id `io.github.Tivrin/tivrin-mcp-server`); pairs with `Tivrin/tivrin-claude-cursor-skills` for instant Claude Code, Cursor, Windsurf, Copilot, and Cline setup.
 
+### [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp)
+`JavaScript` · `MIT` (MCP integration) · stdio / Streamable HTTP MCP · 🟠 experimental
+
+Model, pricing and documentation discovery for SealedIn, a privacy-focused AI router with no account registration, uncensored models and abliterated routes.
+
+- **Backends:** SealedIn's hosted model catalog and API; the integration is open source, while hosted inference is a separate prepaid service.
+- **Edge:** Four read-only discovery tools work without an API key over the public MCP endpoint. Local stdio can opt into inference using a prepaid key, so discovery does not require granting a client permission to spend credits.
+
 ### [Kilobat CLI](https://github.com/seifip/kilobat-cli)
 `Swift` · `GPL-3.0-only` · macOS CLI / TUI / MCP · 🟠 experimental
 
