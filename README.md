@@ -1790,6 +1790,13 @@ Monitors background Claude Code and Codex jobs as RUNNING, DONE, FAILED, or STAL
 
 - **Edge:** Separates transport failures from credential failures before workers start by probing without credentials in the child process, then runs the optional auth probe only after reachability succeeds.
 
+### [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway)
+`Python` · `Apache-2.0` · `CLI` · 🟡 active
+
+Verifies signatures and integrity of NeoMundi AI evidence archives locally.
+
+- **Edge:** A reviewer can inspect an exported evidence archive independently of the service that produced it, without a NeoMundi account or API request.
+
 ### [Helicone](https://github.com/Helicone/helicone)
 `TypeScript` · `Apache-2.0` · 🟢 stable
 
