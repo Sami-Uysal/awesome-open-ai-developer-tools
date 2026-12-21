@@ -1233,6 +1233,15 @@ Local LLM server for Apple Silicon, built on MLX for running many agents at once
 - **Replaces:** Ollama / LM Studio (on a Mac)
 - **Edge:** a new decoding method ([paper](https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf)) writes the parts of a tool call or JSON the format already decides without running the model, so calls always parse and parallel agents, decoded in one batch, finish sooner. Conversation prefixes are cached in memory and on the SSD. Serves OpenAI, Anthropic and Ollama APIs; `locals code <folder>` opens OpenCode on a local model.
 
+### [LocalDeploy](https://github.com/oney-erge/LocalDeploy)
+`Python` · `MIT` · `Web UI and API` · 🟡 active
+
+LocalDeploy helps you select a model that fits your computer and run it locally.
+
+- **Replaces:** LM Studio for selecting and running local models
+- **Backends:** llama.cpp, Ollama and vLLM
+- **Edge:** LocalDeploy reads the GGUF header to estimate how much GPU memory the model needs at different context lengths. You can compare files before downloading the model weights.
+
 ---
 
 ## Inference Servers & Gateways
