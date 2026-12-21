@@ -1910,6 +1910,15 @@ Collaborative creation workspace with shared documents, AI media canvases, and p
 - **Edge:** Document and canvas Spaces share project context, with Yjs/Hocuspocus collaborative state and explicit review before agent-proposed document changes are applied. This is an application implementation to inspect and deploy internally, not a model, coding agent, or promise to solve every concurrent-edit edge case.
 
 
+### [Nexior](https://github.com/AceDataCloud/Nexior)
+`Vue / TypeScript` · `MIT` · Self-hostable web and desktop app · 🟢 stable
+
+Multimodal workspace for teams that work with reference images, video drafts, and generated audio.
+
+- **Backends:** Ace Data Cloud API. Hosted generation needs an API key and is billed by usage.
+- **Edge:** The public Docker Compose setup lets developers run the workspace on their own host, while processing remains on the configured API. This gives a team a common interface for image and video iterations without deploying the underlying generators.
+
+
 ### [Surya](https://github.com/datalab-to/surya)
 `Python` · `GPL-3.0` (commercial exceptions) · 🟡 active
 
