@@ -863,6 +863,15 @@ Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness (
 - **Backends:** Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and GitHub Copilot.
 - **Edge:** Runs deterministic multi-angle Playwright renders of the live WebGL canvas (`inspect-threejs-canvas.mjs`) so the coding agent catches clipping, scale, lighting, and camera errors in the loop.
 
+### [Mova UI](https://github.com/Undertone0809/mova-ui)
+`TypeScript` · `MIT` · Agent skill + CLI · 🟡 active
+
+Agent skill (`skills/mova-ui/SKILL.md`) and offline source-copy CLI for 220+ MIT-licensed interactive React motion components, View Transitions theme switches, and AI agent UI blocks ([mova-ui.com](https://mova-ui.com)).
+
+- **Replaces:** Hand-writing brittle CSS/Motion animations or letting coding agents hallucinate inconsistent React UI components.
+- **Backends:** Claude Code, Cursor, Codex, and any agent supporting `SKILL.md`.
+- **Edge:** Ships zero-config source-copy React components alongside a structured skill so agents inspect props and motion presets cleanly offline.
+
 ---
 
 ## Model Context Protocol (MCP)
