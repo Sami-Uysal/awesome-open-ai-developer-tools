@@ -1254,6 +1254,14 @@ Fast serving framework with RadixAttention prefix caching and a structured gener
 
 - **Edge:** Wins on workloads with heavy shared prefixes (agents, few-shot, multi-turn) where prefix-cache reuse dominates. Excellent constrained-decoding support.
 
+### [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang)
+`Python + CUDA` · `Apache-2.0` · SGLang add-on CLI · 🟢 stable
+
+Serves compatible hybrid recurrent models through the SGLang API on supported NVIDIA GPUs.
+
+- **Backends:** SGLang with compatible target and draft checkpoints on supported Linux CUDA platforms.
+- **Edge:** Reconstructs Gated DeltaNet state for the accepted DFlash2 prefix. A matched Jetson Thor run with Qwen3.8-27B NVFP4 produced 91.48 versus 81.24 aggregate output tok/s at four concurrent requests, with all 20 greedy outputs matching. [Benchmark and caveats](https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md)
+
 ### [LocalAI](https://github.com/mudler/LocalAI)
 `Go` · `MIT` · 🟢 stable
 
