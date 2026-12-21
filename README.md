@@ -1166,6 +1166,17 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+
+### [open-aso (ASOAPI)](https://github.com/Weld00/open-aso)
+`JavaScript` · `MIT` · CLI / Skill + Hosted Streamable HTTP MCP (`asoapi-cli`) · 🟠 experimental
+
+Open-source App Store & Google Play competitor teardown CLI (`npx -y asoapi-cli`), Claude Code / Cursor / Codex `SKILL.md`, and hosted Streamable HTTP MCP server (`https://asoapi.dev/mcp`, Official MCP Registry id `io.github.Weld00/asoapi`) for top-grossing and breakout chart intelligence, 1-star review pain-point mining, and keyword data across 8+ markets.
+
+- **Replaces:** Appfigures, Sensor Tower, and manual App Store review scraping for indie developers and coding agents
+- **Backends:** Claude Code, Cursor, Codex, and any Streamable HTTP MCP client, plus zero-dependency Node.js CLI
+- **Edge:** Combines a local zero-dependency Node.js CLI + `SKILL.md` workflow with a remote Streamable HTTP MCP server exposing 9 structured ASO tools, server-card discovery (`https://asoapi.dev/.well-known/mcp/server-card.json`), and free preview access (5 calls/hour/IP or free-tier `X-API-Key` with 100 credits)
+- **Known limits:** Hosted chart/review data queries the `https://asoapi.dev` backend API (free preview rate-limited; higher volume uses API credits)
+
 ---
 
 ## Local Inference Engines
