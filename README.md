@@ -162,6 +162,15 @@ Browser grid of live Claude Code and Codex sessions, one real PTY per cell, star
 - **Backends:** the `claude` and `codex` CLIs you already installed and pay for; Grok and Antigravity also supported
 - **Edge:** session state comes from the agent CLI's own hooks (`PreToolUse` / `Stop` / `Notification`), not from parsing scrollback, so "working" and "waiting on you" are different states rather than both being "output stopped". tmux backs the sessions, so they survive a server restart or a reboot; each cell can hold its own git worktree with commit, push and PR from the grid.
 
+### [Termexo](https://github.com/gemron/Termexo)
+`Rust + TypeScript` · `MIT` · Desktop + self-hosted web UI · 🟡 active
+
+Runs coding agents side by side and lets you answer a waiting terminal from a phone browser.
+
+- **Replaces:** Separate terminal tabs, a notification script and manually copying context between coding assistants.
+- **Backends:** Claude Code, Codex CLI, OpenCode and other locally installed CLIs.
+- **Edge:** Hand a Claude Code conversation to Codex for review while keeping the original terminal open. On a remote reconnect, the Rust host can send just the missing output. If the terminal was resized while the phone slept, it sends a fresh screen with the grid dimensions used to draw it.
+
 ### [ordewell](https://github.com/ordewell/ordewell)
 `Rust` · `Apache-2.0` · CLI / TUI · 🟡 active
 
