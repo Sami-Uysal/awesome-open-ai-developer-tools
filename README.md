@@ -1166,6 +1166,15 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+### [Cublet](https://github.com/Undertone0809/Cublet)
+`Rust` · `MIT` · Local MCP + Desktop App · 🟡 active
+
+macOS disk space analyzer, APFS growth tracker, and verified rebuildable cache cleaner with a standalone local Rust MCP server ([cublet.cc](https://cublet.cc)).
+
+- **Replaces:** Ad-hoc `du`/`rm -rf` shell loops or proprietary macOS cleaners like CleanMyMac when diagnosing System Data growth.
+- **Backends:** Claude Code, Cursor, Codex, and any local stdio MCP client.
+- **Edge:** Uses Rust scanning and SQLite scan-diff history with explicit safety guardrails so coding agents only inspect and reclaim verified rebuildable caches (Xcode, Docker, AI tool logs).
+
 ---
 
 ## Local Inference Engines
