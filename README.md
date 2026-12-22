@@ -1168,6 +1168,17 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 
 ---
 
+### [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)
+`JavaScript` · `MIT` · Hosted Streamable HTTP + zero-dependency Node.js stdio bridge · 🟡 active
+
+Official zero-API-key Streamable HTTP MCP server (`https://mcpmails.com/mcp/physical`, 19 tools), zero-dependency stdio CLI (`npx -y github:FlicLabs/usps-mail-mcp`), and MIT Agent Skill (`skills/usps-physical-mail/SKILL.md`) for sending real physical USPS mail: First-Class letters ($2.49), Handwritten Letters in windowless envelopes with real Forever stamps ($5.99), USPS Certified Mail with Electronic Return Receipt ($12.99), 4x6/6x9/6x11 photo postcards ($1.99), self-mailers, and EDDM carrier-route drops, plus prepaid packs and Mail Pro/Agency memberships. Registered in the Official MCP Registry as `com.mcpmails/usps-certified-handwritten-postcards`.
+
+- **Replaces:** Provisioning direct-mail vendor API keys, monthly subscriptions, or manually printing and stamping physical letters
+- **Edge:** Zero-auth Streamable HTTP works out of the box for address verification, postage/zone quotes, and clickable 300 DPI proof PDFs; live mailpieces dispatch only after explicit 1-click Stripe Checkout, verified on-chain HTTP x402 Base Mainnet USDC (`eip155:8453`) transfer, or an explicit voucher code
+- **Known limits:** US USPS delivery destinations only; live printing and postage are pay-per-piece (or optional prepaid packs / memberships) rather than free
+
+---
+
 ## Local Inference Engines
 
 Run models on your own hardware.
