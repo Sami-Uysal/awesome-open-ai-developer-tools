@@ -1843,6 +1843,13 @@ Finds model IDs in code, config files and exported n8n workflows that a provider
 
 ---
 
+### [Trodden](https://github.com/pzzaworks/trodden)
+`Rust` · `MIT` · CLI + agent hooks · 🟠 experimental
+
+Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session.
+
+- **Edge:** Works from what agents actually did: it collects reads and searches that found nothing in the logs of 17 agents, and works out which file those sessions ended up opening. The result is a short block of signs or a hook reply after a wrong guess, not a full index of the repository.
+
 ## Speech, Vision & Multimodal
 
 ### [Whisper](https://github.com/openai/whisper) / [faster-whisper](https://github.com/SYSTRAN/faster-whisper) / [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
