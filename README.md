@@ -1624,6 +1624,13 @@ Evaluate coding agents reconstructing full-stack websites through browser explor
 
 - **Edge:** Uses native Harbor task directories, an explicit candidate compile/runtime contract and a separate no-network verifier; complete task artifacts follow the linked HF access process.
 
+### [Byheart](https://github.com/pzzaworks/byheart)
+`Rust` · `MIT` · CLI + agent hooks · 🟠 experimental
+
+Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
+
+- **Edge:** Checks code against what the agent had read before writing it, so only code written from memory is questioned. Those imports are resolved against the packages on disk, down to the import path, with no model involved.
+
 ### [create-evals](https://github.com/AgnostAI/create-evals)
 `TypeScript` · `MIT` · CLI + coding-agent skill · 🟠 experimental
 
