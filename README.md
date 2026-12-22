@@ -1686,6 +1686,13 @@ Zero-dependency cognitive verification CLI and agent skill that enforces an 8-st
 - **Backends:** Claude Code, Cursor, Codex, OpenClaw, and any terminal-capable coding agent
 - **Edge:** Tracks explicit work units, predictions, adversarial lens evaluations (`skeptic`, `builder`, `dreamer`, `empath`), and per-pass deltas in `.ponder/sessions/`, requiring 100% unit coverage and bounded novelty and churn before `ponder verify` exits 0. It verifies coverage and convergence of the agent's deliberation state rather than executing application test suites.
 
+### [Unsaid](https://github.com/pzzaworks/unsaid)
+`Rust` · `MIT` · CLI + agent skill · 🟠 experimental
+
+Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
+
+- **Edge:** Compares results of the same prompt instead of scoring them against a known answer, so it needs no test set. `unsaid plan` asks only for the decisions, without having the code written.
+
 ### [EvalShift](https://github.com/evalshift/evalshift-cli)
 `Python` · `Apache-2.0` · CLI + GitHub Action · 🟢 stable
 
