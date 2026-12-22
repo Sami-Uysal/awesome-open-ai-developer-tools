@@ -863,6 +863,14 @@ Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness (
 - **Backends:** Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and GitHub Copilot.
 - **Edge:** Runs deterministic multi-angle Playwright renders of the live WebGL canvas (`inspect-threejs-canvas.mjs`) so the coding agent catches clipping, scale, lighting, and camera errors in the loop.
 
+### [orca-starter](https://github.com/Tains-Max/orca-starter)
+`Markdown` · `MIT` · Agent skills + plain-text starting manual · 🟡 active
+
+Plain-Markdown AI starting manual and two-skill pack (`orca-starter` and `orca-for-everyone`) that adds quota guardrails, six hard safety red lines, a scout-proven-skills-first habit, and persistent Never-Again memory across coding agents and web chats.
+
+- **Backends:** Orca, Claude Code, Codex, Cursor, Windsurf, Antigravity, ChatGPT, Claude, Gemini, and DeepSeek
+- **Edge:** Ships as pure Markdown (`SKILL.md` + on-demand references) with zero background daemon, zero telemetry, and a 1-sentence zero-terminal setup path alongside `npx skills add Tains-Max/orca-starter`. Separates shared vs. independent provider quota pools, pauses in three lines only on six high-risk red lines, and records rejected habits with their rationale so fresh sessions do not repeat them.
+
 ---
 
 ## Model Context Protocol (MCP)
