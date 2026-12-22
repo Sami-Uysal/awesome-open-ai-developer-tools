@@ -1841,6 +1841,14 @@ Finds model IDs in code, config files and exported n8n workflows that a provider
 - **Backends:** Model IDs from OpenAI, Anthropic, Google, Azure OpenAI and Microsoft Foundry, including OpenRouter, Bedrock and Vertex spellings
 - **Edge:** Reads files instead of traffic, so it also finds models that no request has hit yet, and it reports n8n nodes whose export leaves the default model out. `--fail-within 60` exits with code 1 in CI when something shuts down within 60 days. No dependencies, API keys or network requests; the dates come from a `registry.json` in the repo, so pull it again for new ones.
 
+### [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)
+`Rust` · `MIT` · CLI · 🟠 experimental
+
+Zero-dependency Rust CLI (binary `clsaver`, `cargo install claude-limit-saver`) that compresses prompts and context before they reach Claude — dedupes logs, compacts JSON, summarizes long chats — and estimates tokens and tracks a token budget so usage limits last longer. Fully local, no network calls.
+
+- **Replaces:** Manual prompt trimming and paid token-optimization / context-compression proxies
+- **Edge:** A single dependency-free binary that works offline on plain text, logs, JSON and chat transcripts, so nothing leaves the machine — unlike metering dashboards or proxies, it shrinks the input itself before you send it. Honest maturity: early and experimental, with a small community so far.
+
 ---
 
 ## Speech, Vision & Multimodal
