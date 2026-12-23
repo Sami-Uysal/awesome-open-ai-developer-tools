@@ -866,6 +866,7 @@ Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness (
 ---
 
 ## Model Context Protocol (MCP)
+- [BestMCPServers.ai](https://bestmcpservers.ai/) - Searchable directory of Model Context Protocol (MCP) servers categorized by use case and integration.
 
 The emerging standard for connecting models to tools and data.
 
