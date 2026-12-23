@@ -1166,6 +1166,15 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+### [Taskade CLI](https://github.com/taskade/cli)
+`JavaScript` · `MIT` · CLI · 🟡 active
+
+Connects coding clients to the hosted Taskade MCP server (`https://www.taskade.com/mcp`) with one command. The CLI is MIT. The server is a hosted Taskade service and is not open source. It uses OAuth sign-in and works on every Taskade plan, Free included.
+
+- **Replaces:** Manual edits of the MCP config in each client
+- **Backends:** Claude Code, Codex, Grok Build (formerly Cursor) and VS Code. For Claude Desktop it prints the steps
+- **Edge:** `npx @taskade/cli plug` lists the AI clients on the computer and the command to connect each one. `plug <client>` shows the change before it makes it. `npx @taskade/cli doctor` shows why a connection fails and changes nothing. No dependencies, Node.js 18 or later.
+
 ---
 
 ## Local Inference Engines
