@@ -926,6 +926,15 @@ Local-first neuro-symbolic AI platform and MCP client by iunera for running comp
 
 - **Edge:** `screenshot` is scaled to 1 px = 1 dp and `get_ui` returns a compact UI tree with refs (about 10× smaller than raw `uiautomator` XML), so positions match layout code and the agent can tap by ref. The same 18 tools switch dark mode, font scale, locale/RTL, TalkBack and network, and read logcat, SharedPreferences and SQLite, on emulators and USB or Wi-Fi phones; the server is one native binary with no runtime dependencies and no network access. **Known limit:** macOS 26+ on Apple silicon only.
 
+### [MartLLM](https://martllm.com/docs/mcp)
+`HTTP` · `Proprietary (paid, no free tier)` · Hosted MCP · 🟡 active
+
+Hosted MCP server and OpenAI-compatible HTTP API over a 340+ model media catalog, with `studio_import_brand` to read a product or store page into structured JSON as generation input.
+
+- **Replaces:** hand-scraping a listing before a shoot, and stitching a separate scraper to an image or video API.
+- **Edge:** Import and render are one endpoint, so an agent goes from a product URL to packshots, edits or ad video without glue code.
+- **Edge:** Cost is auditable per call: each call is quoted and a `max_cost` ceiling refuses one priced above it. Keyless `api.martllm.com/mcp/public` lists models and quotes without a key.
+
 ### [Screenpipe](https://github.com/screenpipe/screenpipe)
 `Rust + TypeScript` · `Screenpipe Commercial License` (source-available, not OSI) · Desktop + MCP + local API · 🟡 active
 
