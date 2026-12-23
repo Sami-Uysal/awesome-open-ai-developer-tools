@@ -2046,6 +2046,7 @@ Three rules that save the most time:
 
 - [Public Records MCP](https://github.com/GeminiGeorge22/publicrecords-mcp) - 18 Apify-hosted MCP servers for public data: SAM.gov, Grants.gov, USAspending, EU TED and UK tenders, city council meetings, Ashby/Greenhouse/Lever/SmartRecruiters jobs, company social links, Google Ads Transparency, Etsy sales, sports odds, Spotify play counts.
 - [AlphaOSINT MCP Servers](https://github.com/johnisanerd/alphaosint-mcp-servers) - 21 Apify-hosted remote MCP servers, one typed tool each, including YouTube transcripts, Google Jobs, Flights, Hotels, Scholar, Shopping, Local and AI Overviews, Baidu, Bing Copilot and Yandex reverse image search, Workday careers, LinkedIn people search and Learning, Crunchbase, startup investors and US Congress trades. The repo (configs and docs) is MIT; the Actors behind it are closed source and bill to your own Apify account.
+- [getascraper MCP Servers](https://apify.com/getascraper) - Apify-hosted remote MCP servers, one URL per topic: India, China, Israel, Europe and Canada/US jobs, company data, resale marketplaces, Russian marketplace data, property and vehicle listings, trade show exhibitors, Google Lens OCR and reverse image search, Moz Domain Authority and Amazon KDP niche research. The Actors are closed source and bill to your own Apify account, and there is no public repo.
 
 ## Contributing
 
