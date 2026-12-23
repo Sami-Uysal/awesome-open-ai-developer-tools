@@ -358,6 +358,15 @@ Local orchestrator that cuts a task into parts and runs each as a headless Claud
 - **Backends:** Claude Code only
 - **Edge:** A separate critic run reviews every part and its PASS counts only for the exact commit it judged, and by default nothing merges without that PASS and a human yes on the same commit. A fail-closed PreToolUse guard hook vets every tool call, so bad input, a crash or 20 seconds of silence mean no. Version 0.1.0; `start` is Windows only for now.
 
+### [Codelux](https://github.com/codelux-io/codelux)
+`Python` · `MIT` · CLI · 🟡 active
+
+Terminal-first provider manager CLI for Claude Code and OpenAI Codex that switches between official and custom API endpoints without hand-editing JSON or TOML configs.
+
+- **Replaces:** manual editing of Claude Code and Codex provider configs, or desktop-only switchers on headless/SSH machines
+- **Backends:** Claude Code and OpenAI Codex (official login/API configs and any compatible Anthropic or OpenAI-compatible provider endpoint)
+- **Edge:** Fail-closed config validation with automatic pre-switch snapshots (`~/.codelux/backups`) for clean rollback, explicit `sessions merge` to preserve Codex history across providers, and encrypted offline archive or OpenSSH environment sync with secret scrubbing.
+
 ## Prompt-to-App Builders
 
 Prompt in, deployed full-stack app out.
