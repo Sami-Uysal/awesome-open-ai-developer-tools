@@ -1757,6 +1757,14 @@ Checks where a new file belongs against category rules before a coding agent wri
 - **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
 - **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
 
+
+### [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)
+`JavaScript (Node.js)` · `MIT / CC0-1.0` · CLI + JSONL catalog + interactive explorer · 🟡 active
+
+Source-audited catalog and zero-dependency CLI mapping 16 open speech, dictation, real-time full-duplex, and desktop/browser computer-action voice-agent benchmarks.
+
+- **Replaces:** Picking ASR-only (WER) benchmarks for voice agents that need full-duplex interruption, tool calling, or computer-action evaluation
+- **Edge:** Every benchmark entry links to its primary GitHub, Hugging Face, or arXiv source and passes 27 automated schema and CLI checks (`node bin/voice-benchmarks.mjs --filter ... --format json|csv|markdown`). Includes a static interactive explorer (`https://sophon-llc.github.io/voice-agent-benchmark-landscape/`), Read the Docs choosing guide, Google Colab notebook, and permanent Zenodo archive (`10.5281/zenodo.22227265`).
 ---
 
 ## Observability & LLMOps
