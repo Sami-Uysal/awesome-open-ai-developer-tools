@@ -584,6 +584,15 @@ Self-hosted control plane that runs Hermes and OpenClaw agent runtimes for a who
 - **Backends:** Hermes and OpenClaw runtimes, deployed with Helm
 - **Edge:** The team talks to the agents in the chat tools it already uses while the control plane, database, model proxy and agents all stay in your own namespaces, and every conversation, tool call, log and cost is recorded for later review.
 
+### [Alook](https://github.com/alookai/alook)
+`TypeScript` · `Apache-2.0` · Desktop + Web + CLI daemon · 🟡 active
+
+Collaborative workspace where teammates and local coding agents share servers, channels, threads, and direct messages while each agent stays on its owner's machine.
+
+- **Replaces:** ad-hoc copy-paste handoffs between teammates' separate agent terminals, and hosted cloud agent workspaces
+- **Backends:** Claude Code, Codex, Cursor, OpenCode, Pi, Grok, and Antigravity (using the local CLIs and subscriptions you already have)
+- **Edge:** A local daemon connects each installed agent CLI to shared channels with a persistent handle, inbox, cross-session memory, task marks, and scheduled runs, so code and credentials remain on the owner's machine rather than in a hosted sandbox. Supports multi-agent side threads, peer-to-peer mentions, and local PII filters before outbound messages leave the host.
+
 ## Agent Sandboxes & Browser Control
 
 Where agent-generated code actually runs, and how agents touch the web.
