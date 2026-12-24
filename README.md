@@ -1841,6 +1841,13 @@ Finds model IDs in code, config files and exported n8n workflows that a provider
 - **Backends:** Model IDs from OpenAI, Anthropic, Google, Azure OpenAI and Microsoft Foundry, including OpenRouter, Bedrock and Vertex spellings
 - **Edge:** Reads files instead of traffic, so it also finds models that no request has hit yet, and it reports n8n nodes whose export leaves the default model out. `--fail-within 60` exits with code 1 in CI when something shuts down within 60 days. No dependencies, API keys or network requests; the dates come from a `registry.json` in the repo, so pull it again for new ones.
 
+### [traceroot](https://github.com/traceroot-ai/traceroot)
+`TypeScript + Python` · `Apache-2.0` (core) · Web app + SDKs · 🟢 stable
+
+Traces AI agent runs, checks production traces with LLM-judge detectors, and runs offline evals against your datasets.
+
+- **Edge:** Repeated failures are grouped into one signal, which reopens if the same problem comes back after you mark it fixed. Root cause analysis reads the trace together with the connected GitHub code and points to a code location. Self-hosts with Docker Compose; code in the `ee/` directories has a separate license.
+
 ---
 
 ## Speech, Vision & Multimodal
