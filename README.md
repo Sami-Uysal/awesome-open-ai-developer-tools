@@ -1757,6 +1757,15 @@ Checks where a new file belongs against category rules before a coding agent wri
 - **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
 - **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
 
+### [whatileaked](https://github.com/selan-ai/whatileaked)
+`TypeScript` · `MIT` · CLI + agent skill · 🟡 active
+
+Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies.
+
+- **Replaces:** Running a repository secret scanner by hand against agent session folders
+- **Backends:** Claude Code, Codex, Cursor, opencode, Kilo Code, Cline, Gemini CLI, Goose
+- **Edge:** Also scans instruction and memory files (`CLAUDE.md`, `AGENTS.md`, `GEMINI.md`) that the agent re-reads every session, so a credential there keeps being sent until the file is edited. Findings carry only a gitleaks rule name and a one-way fingerprint, never the value, and `wipe` redacts them in place after you type the word. **Known limits:** finds what was already sent rather than blocking it, and does not rewrite the SQLite session stores (opencode, Kilo Code, Goose) or scan Cursor's older Ask-mode chats.
+
 ---
 
 ## Observability & LLMOps
