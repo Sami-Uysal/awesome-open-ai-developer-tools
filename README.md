@@ -865,6 +865,15 @@ Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness (
 
 ---
 
+### [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins)
+`Go` · `Apache-2.0` · Agent skill + CLI · 🟡 active
+
+Agent-first Skill, plugin manifests, and zero-dependency Go 1.24 CLI (`jops`) for setting up, running, diagnosing, and verifying Jenkins CI/CD pipelines from coding agents.
+
+- **Replaces:** Ad-hoc Jenkins REST `curl` polling loops, heavy `jenkins-cli.jar` invocations, and raw `consoleText` log dumps in agent context
+- **Backends:** Claude Code, Codex, Cursor, Gemini CLI, OpenCode, and any `SKILL.md` or Agent Plugins 1.0 host
+- **Edge:** Pure Go 1.24 stdlib binary requires zero server-side Jenkins plugins, matches `queueId` to `Run.getQueueId()` so concurrent builds never mix up `lastBuild`, and emits state-change-only tracking (cutting build-follow stdout from 17,405 to 1,722 bytes, ~90.1%, in acceptance tests) plus byte-bounded failure logs and SHA-256 artifact checks.
+
 ## Model Context Protocol (MCP)
 
 The emerging standard for connecting models to tools and data.
