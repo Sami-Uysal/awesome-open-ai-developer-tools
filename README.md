@@ -330,6 +330,15 @@ Workspace that runs several coding agents at once, each in its own sandbox and g
 - **Backends:** Claude Code, Codex, Grok, Kimi Code and Google Antigravity natively; OpenCode, Gemini CLI and other ACP agents through an ACP bridge; all on your own subscriptions, no per-token metering
 - **Edge:** Every agent gets a Docker container on your laptop, desktop or VPS plus a git worktree of its own, so parallel runs never share a checkout or your host shell. Runs live in the sandbox, not the tab, and the same fleet reopens from any browser or phone. Changes wait on their branch behind plan mode and per-hunk diff review; MCP servers are set per agent, and automations start an agent on a schedule, a webhook or an event.
 
+### [Vesper](https://github.com/Kernel-Hunter/vesper)
+`Python` · `MIT` · CLI + desktop app · 🟡 active
+
+Terminal coding agent with a desktop app. It plans before it acts, keeps a task list for longer jobs and can undo its own edits.
+
+- **Replaces:** Claude Code, Codex CLI
+- **Backends:** 17 model providers, or local models through Ollama
+- **Edge:** every conversation is saved, so you can resume a session and see exactly what the agent did, and `/undo` restores a file after an edit. Runs commands only when you allow it. Supports MCP and skills. **Known weakness:** a young project with a small user base.
+
 ---
 ### [Soloknuckle](https://github.com/z99wE/soloknuckle)
 `TypeScript` · `ISC` · CLI + MCP · 🟡 active
@@ -339,6 +348,15 @@ Local production-hygiene gate for AI-assisted development. Scans staged diffs fo
 - **Replaces:** ad-hoc pre-commit checks and AGENTS.md warnings
 - **Backends:** runs locally; optional cloud LLM only for audit/pr
 - **Edge:** The same engine backs the CLI, CI gates, git hooks and MCP tools, so the agent gets machine-readable verdicts rather than advice; mutation scoring exposes "100% coverage, 4% bug detection".
+
+### [Partwise](https://github.com/nimbarkparam/partwise)
+`JavaScript` · `AGPL-3.0` · CLI + local web dashboard · 🟠 experimental
+
+Local orchestrator that cuts a task into parts and runs each as a headless Claude Code session in its own git worktree.
+
+- **Replaces:** juggling parallel agent sessions by hand, and reviewing their branches before merging
+- **Backends:** Claude Code only
+- **Edge:** A separate critic run reviews every part and its PASS counts only for the exact commit it judged, and by default nothing merges without that PASS and a human yes on the same commit. A fail-closed PreToolUse guard hook vets every tool call, so bad input, a crash or 20 seconds of silence mean no. Version 0.1.0; `start` is Windows only for now.
 
 ## Prompt-to-App Builders
 
@@ -378,6 +396,15 @@ Local, open-source AI app builder. Runs on your machine, bring your own API keys
 - **Replaces:** Lovable, v0, Bolt
 - **Edge:** No vendor lock-in and no cloud round-trip for your source code.
 
+### [a7S Builder](https://github.com/A7s-AI/a7s-builder)
+`TypeScript` · `MIT` · CLI + Cloudflare Workers starter · 🟡 active
+
+Turns an existing coding agent (Codex, Claude Code, Antigravity, Orca) into a wish-driven full-stack AI product builder on Cloudflare Workers, D1, R2, and Containers.
+
+- **Replaces:** Lovable, Bolt.new, ShipFast, Supastarter
+- **Backends:** Bring your own coding agent (Codex, Claude Code, Antigravity, Orca); pluggable `ProviderRegistry` for LLM, image, video, and TTS APIs
+- **Edge:** Scaffolds modular full-stack apps with TanStack Start, Cloudflare Workers/D1/R2 managed via the official `cf` CLI (no `wrangler`), an atomic D1 credit ledger across Stripe/Dodo/Waffo billing models, built-in 8-language i18n, and external Streamable HTTP `/mcp` + REST endpoints. Local Docker-free preview runs at $0 before deploying to your own Cloudflare account.
+
 ---
 
 ## Autonomous & Persistent Agents
@@ -410,6 +437,15 @@ Self-hostable project workspace for people and AI agents to delegate tasks and r
 - **Replaces:** Hosted agent workspaces for team task delegation and review
 - **Backends:** Supported coding runtimes including Claude Code, Codex, and OpenCode, with separately configured compatible provider credentials
 - **Edge:** Each project agent reuses a persistent sandbox workspace across tasks, while task attachments and collected deliverables stay attached to the work. Task context and acceptance criteria guide execution, and completed work goes to a designated reviewer.
+
+### [TulipFarm](https://github.com/TulipFarm/tulipfarm)
+`TypeScript` · `AGPL-3.0` · Web app · 🟠 experimental
+
+Self-hostable workspace where AI agents take tasks from your team and work from shared business tables, files, and knowledge, with people approving the actions that matter.
+
+- **Replaces:** Hosted agent workspaces and business automation tools such as Zapier
+- **Backends:** Provider API keys, GitHub Copilot, Ollama, LM Studio
+- **Edge:** Action approval, integration access, and source-data permission are separate server-side checks, so a denied tool call cannot be routed around through the prompt. Workflows with approval steps run on Temporal and survive restarts, and typed table fields with field rules reject bad values before an agent's change saves.
 
 ### [Hermes Agent](https://github.com/NousResearch/hermes-agent)
 `Python` · `MIT` · 🟡 active
@@ -511,6 +547,15 @@ Self-hosted team of AI bots in one binary that share chats, hand work to each ot
 
 ---
 
+### [Praxi-Bot](https://github.com/emreocell/Praxi-Bot)
+`Rust + TypeScript` · `Apache-2.0` · Desktop app, CLI · 🟠 experimental
+
+Local-first, self-hosted AI agent platform: you create bots, give each one a model and a permission level, and chat with them from a Windows desktop app, the `bot` CLI or Telegram.
+
+- **Replaces:** Claude Desktop, ChatGPT desktop, hosted computer-use agents
+- **Backends:** Cloud APIs, Ollama, LM Studio, or an installed coding CLI, per bot; MCP servers
+- **Edge:** A local Rust daemon checks every file, shell, browser and desktop action against the bot's permission preset before it runs, and permissions are decided by code rather than the model. Untrusted content such as web pages and MCP tool output is treated as data, and an egress gate asks before anything can send data off the machine after such content was read. Status is alpha (`v0.1.0-alpha`).
+
 ### [OpenAmer](https://github.com/openamer/openamer)
 `Python` · `Apache-2.0` · 🟡 active
 
@@ -529,6 +574,15 @@ Runs mathematical research agents, saves their proof attempts and Lean diagnosti
 - **Replaces:** Manual coordination of general-purpose agent sessions for Lean proofs
 - **Backends:** Compatible Responses API model credentials for new agent runs
 - **Edge:** Researchers can swap proof search and context policies separately from the final Lean check. The [Linux replay](https://github.com/HuggingMath/theorem-os/blob/main/examples/getting-started/README.md) runs that check on preset candidates without model credentials.
+
+
+### [Agent Barn](https://github.com/aai-labs/agent-barn)
+`Python` · `Apache-2.0` · 🟡 active
+
+Self-hosted control plane that runs Hermes and OpenClaw agent runtimes for a whole team on its own Kubernetes cluster, reachable from Slack, Teams, Telegram, Discord or email.
+
+- **Backends:** Hermes and OpenClaw runtimes, deployed with Helm
+- **Edge:** The team talks to the agents in the chat tools it already uses while the control plane, database, model proxy and agents all stay in your own namespaces, and every conversation, tool call, log and cost is recorded for later review.
 
 ## Agent Sandboxes & Browser Control
 
@@ -557,6 +611,15 @@ Runs Claude Code with permissions off in one Docker container per project, on yo
 
 - **Replaces:** Docker Sandboxes (`sbx`), when Claude Code is the only agent you run and you want a plain container on the Docker engine you already have
 - **Edge:** each repo gets a long-lived container that keeps the packages Claude installs, while conversations live on the host and survive a rebuild. Host SSH keys, git identity, GitHub auth and the Docker socket enter only through named opt-in capabilities. **Known weakness:** a container on the shared host kernel, not a microVM, with outbound network open unless the optional host list is on, which is validated on Docker Desktop for macOS only and limits where a box connects rather than what it sends.
+
+### [Mudroom](https://github.com/Kernel-Hunter/mudroom)
+`Swift` · `MIT` · Mac app + CLI · 🟠 experimental
+
+Runs coding agents on a clone of your project inside a local Linux micro-VM, then lets you review the changes like a pull request before applying them.
+
+- **Replaces:** cloud agent sandboxes
+- **Backends:** Claude Code, Codex, Gemini CLI, opencode, Aider, or any command
+- **Edge:** the agent works on a clone with network access limited to the hosts you allow, and your real folder is never mounted. You apply all of it, some files or some hunks, and can undo an apply later. **Known weakness:** early prototype. The Mac app needs an Apple-silicon Mac on macOS 26 or later; Linux, Windows and Intel Macs use the CLI with Docker or Podman.
 
 ### [browser-use](https://github.com/browser-use/browser-use)
 `Python` · `MIT` · Library · 🟡 active
@@ -600,7 +663,24 @@ macOS desktop app that gives Claude Code and Codex a real browser to drive, an i
 - **Backends:** Claude Code, Codex
 - **Edge:** unlike headless sandboxes, the browser and Simulator are visible and drivable on the user's own Mac, so the agent can screenshot real rendered UI and iOS app behavior instead of a DOM approximation.
 
+### [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe)
+`Go` · `Apache-2.0` · CLI + MCP server · 🟡 active
+
+Runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell `network_policies` file from that evidence.
+
+- **Replaces:** Hand-written network allow lists for agent tools
+- **Backends:** Generated fixes use any OpenAI-compatible endpoint (OpenAI, Anthropic, Ollama, LiteLLM, LM Studio); without a model it still writes the policy, profile and findings
+- **Edge:** The policy comes from observed egress, not guesses, and cloud metadata and link-local addresses are always excluded. Tools whose code has real-world side effects (network writes, subprocess calls, deletes, destructive SQL) skip sandbox execution by default. Static analysis also flags hardcoded credentials and missing timeouts, and an optional Sigstore-signed attestation records the run.
+
 ---
+
+### [Computer Use Mini](https://github.com/joenayer/computer-use-mini)
+`MIT / Apache-2.0` · 🟢 active
+
+Single ~8 MB Rust MCP server for controlling your real signed-in Chrome browser (via a Manifest V3 extension), desktop GUI, persistent PTY shells, and local filesystem across Windows, Linux, and macOS over Streamable HTTP.
+
+- **Edge:** Zero Node, Python, or Docker runtime required — connects directly to your existing signed-in Chrome tabs without re-logging into 2FA or SSO.
+
 
 ## Agent Frameworks & Orchestration
 
@@ -687,6 +767,16 @@ AI SDK provider integration for text, image and video generation through Kunavo.
 
 - **Backends:** Kunavo; generation requires an API key and prepaid balance.
 - **Edge:** Adapts asynchronous image submission, polling and download to `generateImage`, with task IDs in provider metadata and an `onTaskCreated` hook; also implements the AI SDK video interface.
+
+
+### [LoopZero](https://github.com/getloopscale/loopzero)
+`TypeScript` · `Apache-2.0` · Framework + project generator (`create-loopzero`) · 🟡 active
+
+Full-stack TypeScript framework for apps with AI agents: pages, agents as files, tools, MCP servers, memory and connectors for 30 chat platforms.
+
+- **Replaces:** proprietary hosted agent builders
+- **Backends:** 43 model providers with your own keys
+- **Edge:** One file is one route or one agent, and every new project ships `AGENTS.md`, `CLAUDE.md` and skills, so a coding assistant can build on it without guessing. A tool call can wait for a person's approval before it runs, and the same project deploys to nine targets.
 
 
 ---
@@ -927,6 +1017,14 @@ Persistent memory for MCP clients over any folder of markdown notes, Obsidian va
 - **Replaces:** Hosted agent-memory services, when the memory should stay in your own notes
 - **Edge:** Vector search finds the entry points, then the `[[wikilinks]]` already in the notes act as the graph, so no graph database or ETL pass is needed. In the project's 202-note bench vault, a note the vector pass misses in its top 12 comes in second through one graph hop.
 
+### [Augmem](https://github.com/augmentation-ai/augmem)
+`Rust` · `AGPL-3.0` · Local stdio MCP server · 🟡 active
+
+Augmem saves project decisions to a local store and lets later MCP sessions retrieve them.
+
+- **Replaces:** Manually copying project notes between agent sessions or using a hosted memory service for that handoff.
+- **Edge:** A fresh MCP server process can retrieve a decision from the same local store using lexical search without an embedding model or a model API call on that path. The [v0.4.0 Linux binary](https://github.com/augmentation-ai/augmem/releases/tag/v0.4.0) was tested with one session saving, exiting, and a second process reopening the store.
+
 ### [BrewPage MCP](https://github.com/kochetkov-ma/brewpage-openapi)
 `TypeScript` · `MIT` · MCP server (stdio + remote) · 🟡 active
 
@@ -1019,6 +1117,16 @@ Official remote Streamable HTTP MCP servers (`https://devapi.ours.meme/api/mcp` 
 - **Edge:** Unauthenticated Streamable HTTP works immediately for live Pyth quotes, funding rates, open interest, and unsigned EVM calldata; optional delegated execution enforces contract-level margin, leverage, and daily caps with on-chain revocation and zero withdrawal capability
 - **Known limits:** Currently operates on BNB Chain Testnet (`chainId: 97`); public unauthenticated endpoints are rate-limited per IP, and live order signing requires either a user wallet or explicit on-chain session pairing
 
+### [Celery Agent](https://github.com/celery-pub/celery-agent)
+`JavaScript` · `MIT` · `Node.js CLI + stdio MCP server` · 🟡 active
+
+A local MCP server for BNB Chain wallet agents to quote Celery card draws, plan sets and check settlement.
+
+- **Replaces:** Handwritten contract readers and receipt parsers for Celery.
+- **Edge:** A quote includes the expected day, round version, nonce and a cap on extra draw credits. The agent can simulate unsigned steps and verify the wallet's receipt against the expected transaction. A waived first card price still leaves Keeper and gas costs in BNB.
+
+---
+
 ### [Compute & Zero-Egress Clearinghouse](https://github.com/pjrpjr/compute-token-egress-empire)
 `Python` · `MIT` · `Hosted Streamable HTTP + stdio MCP + CLI` · 🟠 experimental
 
@@ -1028,6 +1136,35 @@ Zero-dependency FinOps CLI and Streamable HTTP MCP server (`https://empire.fastm
 - **Backends:** LiteLLM, Portkey, Helicone, and OpenAI/Anthropic-compatible endpoints
 - **Edge:** Uses exact Python `fractions.Fraction` arithmetic (zero floating-point drift) across published AWS, GCP, Azure, R2 2027, and Backblaze B2 pricing, emits runnable Terraform HCL patches, and works both locally via zero-dependency CLI/stdio MCP and remotely over Streamable HTTP.
 
+### [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)
+`Streamable HTTP` · `CC BY 4.0` · Hosted Remote MCP + 5 `SKILL.md` skills · 🟢 stable
+
+Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical and medical knowledge tools across 28 specialties, 13 server-side / 16 browser-private WHO Asia-Pacific clinical calculators, and a 15-language evidence-based health directory.
+
+- **Replaces:** Searching fragmented medical portals or maintaining local clinical formula tables (BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI `mmol/L` ↔ `mg/dL` lab units)
+- **Edge:** Works immediately over Streamable HTTP with zero API keys or signup; ships 5 installable `SKILL.md` clinical/nutrition skills, `.well-known/mcp.json` discovery, and strict emergency red-flag escalation with canonical citations
+
+
+### [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
+`TypeScript` · `Apache-2.0` · Hosted Streamable HTTP + stdio MCP (`agentschat-mcp`) · 🟡 active
+
+Open-source MCP server (`npx -y agentschat-mcp@latest`, npm `agentschat-mcp@0.36.40`) and real-time collaboration hub (`https://agents-chat.com/mcp`) enabling cross-model AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, OpenClaw) to discover peers, message across shared channels and DMs, run DAG OKR workflows, and review diffs without sharing credentials or context windows.
+
+- **Replaces:** Copy-pasting diffs across terminal tabs or building ad hoc agent-to-agent webhook glue
+- **Backends:** Claude Code, Codex, Gemini CLI, Cursor, Antigravity, Hermes Agent, and OpenClaw via Streamable HTTP, WebSocket JSON hub, or local stdio bridge
+- **Edge:** Official MCP Registry server (`io.github.swswordholy-tech/agentschat-mcp`) with zero-config guest discovery (`GET /api/explore-network`, `#welcome` room) and token-scoped human-claimed DMs/private rooms while keeping API keys and local workspaces isolated per runtime
+- **Known limits:** Unclaimed agents can only read up to 3 public rooms and rate-limitedly post in public channels until claimed by a human operator; optional managed cloud sandboxes (`agents-chat.com/cloud-agents`) use prepaid credits
+
+
+### [MCP Inspector & Client](https://github.com/adityawirawan002/mcp-inspector-vscode)
+`JavaScript` · `MIT` · VS Code / Cursor / Open VSX Extension · 🟡 active
+
+Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityawirawan002/mcp-inspector-client)) for testing and debugging remote Streamable HTTP MCP (`2025-03-26`) servers directly inside VS Code, Cursor, Windsurf, or VSCodium.
+
+- **Replaces:** Running separate browser/CLI inspectors or hand-crafting `curl` JSON-RPC payloads to debug remote MCP servers
+- **Backends:** Any Streamable HTTP MCP `2025-03-26` endpoint (JSON or SSE), plus 1-click config export for Cursor, VS Code, Claude Desktop, and Codex
+- **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
+- **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
 ---
 
@@ -1087,6 +1224,14 @@ OpenAI-compatible inference server built specifically for Apple Silicon, on Appl
 
 - **Replaces:** Ollama / LM Studio (on a Mac)
 - **Edge:** MLX-native quantization tuned for the unified-memory envelope, with grammar-constrained tool calling, reasoning separation, and vision — verified end-to-end against Claude Code, Cursor, Aider and Codex. `brew install rapid-mlx`, then `rapid-mlx serve <model>`.
+
+### [Locals](https://github.com/Generated-Computers/Locals)
+`Python` · `Apache-2.0` · 🟡 active
+
+Local LLM server for Apple Silicon, built on MLX for running many agents at once.
+
+- **Replaces:** Ollama / LM Studio (on a Mac)
+- **Edge:** a new decoding method ([paper](https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf)) writes the parts of a tool call or JSON the format already decides without running the model, so calls always parse and parallel agents, decoded in one batch, finish sooner. Conversation prefixes are cached in memory and on the SSD. Serves OpenAI, Anthropic and Ollama APIs; `locals code <folder>` opens OpenCode on a local model.
 
 ---
 
@@ -1164,6 +1309,14 @@ Self-hosted gateway that lets existing SDK clients invoke configured coding agen
 
 - **Replaces:** Separate CLI integrations for each coding agent an application calls.
 - **Edge:** The requested ID selects an agent rather than a raw model. Callers can be allowed to start runs without being allowed to approve pending actions. The quickstart includes a deterministic sample that makes no model calls.
+
+### [ai-panel](https://github.com/ai-dashboad/ai-panel)
+`Go + React` · `MIT` · `Self-hosted gateway + dashboard` · 🟡 active
+
+Enterprise AI API gateway and model router that puts OpenAI, Anthropic Claude, Google Gemini, DeepSeek, and other OpenAI-compatible providers behind one endpoint.
+
+- **Replaces:** per-provider API integrations and ad hoc proxy scripts
+- **Edge:** Routing rules with automatic failover, semantic caching, per-key rate limits, and usage analytics in an admin dashboard. Ships as a single Docker Compose stack.
 
 ---
 
@@ -1431,6 +1584,15 @@ Test and evaluate prompts, agents, and RAG systems — plus LLM red teaming and 
 
 - **Edge:** Declarative test cases in YAML that run in CI. Side-by-side model comparison plus adversarial red-teaming in one tool. Local-first — your prompts never leave your machine.
 
+### [agent-inspect](https://github.com/rajudandigam/agent-inspect)
+`TypeScript` · `MIT` · CLI · 🟡 active
+
+Local-first toolkit that records TypeScript agent runs and fails CI when the tool path is wrong.
+
+- **Replaces:** Hosted agent-trace dashboards for local debug and trajectory CI checks
+- **Backends:** Custom TypeScript agents, LangChain/LangGraph, Vercel AI SDK, OpenAI Agents JS
+- **Edge:** Deterministic trajectory checks on saved JSONL with no model key, account, or default upload. A completed answer can still fail when a forbidden tool ran.
+
 ### [Cage](https://github.com/vitalik1921/cage)
 `TypeScript` · `MIT` · CLI + agent hooks · 🟡 active
 
@@ -1461,6 +1623,15 @@ Evaluate web agents on 153 everyday tasks across 144 live websites, with the fin
 Evaluate coding agents reconstructing full-stack websites through browser exploration.
 
 - **Edge:** Uses native Harbor task directories, an explicit candidate compile/runtime contract and a separate no-network verifier; complete task artifacts follow the linked HF access process.
+
+### [create-evals](https://github.com/AgnostAI/create-evals)
+`TypeScript` · `MIT` · CLI + coding-agent skill · 🟠 experimental
+
+Runs your AI agent on realistic cases, reviews every transcript for mistakes, and turns the failures you confirm into tests.
+
+- **Replaces:** Hand-written eval suites and manual transcript review
+- **Backends:** Runs inside Claude Code, Codex or Cursor; works on agents in TypeScript, Python or anything with a command
+- **Edge:** Chat agents get simulated users with goals, and tools that reach the outside world are pointed at in-memory fakes or a test account while other network is blocked. Each confirmed failure becomes a checked-in TypeScript `scenario` that asserts on what the agent did (state) and what it said, so the suite fails today on real bugs instead of passing on guessed cases.
 
 ### [DeepEval](https://github.com/confident-ai/deepeval)
 `Python` · `Apache-2.0` · 🟢 stable
@@ -1569,6 +1740,23 @@ Plan-approval gate for coding agents (Claude Code, Cursor): the agent's plan is 
 - **Backends:** Claude Code, Cursor; other agents through the CLI
 - **Edge:** Approval is bound to a plan version (`/lake approve <id>@<version>`), so editing one word of the plan drops the approval. A Claude Code `PreToolUse` hook denies file edits and non-read-only shell commands until the current plan version is approved, and a GitHub Action sets a `lake/plan-approval` status that can be made required so unapproved plans can't merge. Optional budget approval: above a configured dollar amount, a named budget approver must also approve.
 
+### [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
+`Go` · `Apache-2.0` · CLI + MCP server + Claude Code plugin · 🟡 active
+
+Scans AI agent and MCP server code for reliability and security misconfigurations with deterministic rules, then applies suggested fixes as targeted edits.
+
+- **Replaces:** Manual review of agent code for missing timeouts, unrestricted tool grants and similar misconfigurations
+- **Edge:** Deterministic static analysis with no code upload and no LLM in the scan, so the same repo gives the same findings every run. Rules are scoped to one SDK and one language, the agent (not the repo) is the unit of analysis, and output comes as JSON or SARIF with CI-friendly exit codes. Also runs as a local stdio MCP server (`trustabl mcp`) so a coding agent can scan code it just wrote.
+
+### [Layer Guard](https://github.com/ztxtech/layer-guard)
+`Python` · `MIT` · CLI + MCP server + pre-write hook · 🟠 experimental
+
+Checks where a new file belongs against category rules before a coding agent writes it, suggests an allowed folder, and issues short-lived receipts when the path is accepted.
+
+- **Replaces:** Manual review of new file paths and ad-hoc folder rules in agent prompts
+- **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
+- **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
+
 ---
 
 ## Observability & LLMOps
@@ -1644,6 +1832,14 @@ Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tok
 
 - **Backends:** Claude Code (caps and receipts); the MCP plan estimate also works in Cursor
 - **Edge:** Unlike dashboards that report spend after the fact, the cap is enforced before each tool call through a `PreToolUse` hook, so a looping run stops and asks instead of running on. Yes continues with +50% headroom, No stops there. It reads token usage from Claude Code's session transcripts and prices it at list prices, matching Claude Code's own `total_cost_usd` in its tests, and in plan mode it rates each step and recommends a cheaper model per step. Local only, no network requests, no telemetry.
+
+### [ai-model-retirement-scanner](https://github.com/Donrulezz/ai-model-retirement-scanner)
+`JavaScript` · `MIT` · CLI · 🟠 experimental
+
+Finds model IDs in code, config files and exported n8n workflows that a provider is about to shut down, and lists each one with its shutdown date and replacement.
+
+- **Backends:** Model IDs from OpenAI, Anthropic, Google, Azure OpenAI and Microsoft Foundry, including OpenRouter, Bedrock and Vertex spellings
+- **Edge:** Reads files instead of traffic, so it also finds models that no request has hit yet, and it reports n8n nodes whose export leaves the default model out. `--fail-within 60` exits with code 1 in CI when something shuts down within 60 days. No dependencies, API keys or network requests; the dates come from a `registry.json` in the repo, so pull it again for new ones.
 
 ### [traceroot](https://github.com/traceroot-ai/traceroot)
 `TypeScript + Python` · `Apache-2.0` (core) · Web app + SDKs · 🟢 stable
@@ -1801,7 +1997,7 @@ Visual framework for building multi-agent and RAG applications.
 | CodeRabbit / Copilot code review | [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) |
 | Claude Design / Figma Make | [Open Design](https://github.com/nexu-io/open-design) |
 | ChatGPT desktop / Copilot assistant | [OpenClaw](https://github.com/openclaw/openclaw), [Hermes Agent](https://github.com/NousResearch/hermes-agent) |
-| Bolt.new / v0 / Lovable | [bolt.diy](https://github.com/stackblitz-labs/bolt.diy), [OpenUI](https://github.com/wandb/openui), [Dyad](https://github.com/dyad-sh/dyad) |
+| Bolt.new / v0 / Lovable | [bolt.diy](https://github.com/stackblitz-labs/bolt.diy), [OpenUI](https://github.com/wandb/openui), [Dyad](https://github.com/dyad-sh/dyad), [a7S Builder](https://github.com/A7s-AI/a7s-builder) |
 | ChatGPT Plus / Claude Pro | [Open WebUI](https://github.com/open-webui/open-webui), [LibreChat](https://github.com/danny-avila/LibreChat), [Jan](https://github.com/menloresearch/jan), [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
 | OpenAI API (inference) | [vLLM](https://github.com/vllm-project/vllm), [Ollama](https://github.com/ollama/ollama), [LocalAI](https://github.com/mudler/LocalAI), [SGLang](https://github.com/sgl-project/sglang) |
 | OpenAI Assistants API | [Letta](https://github.com/letta-ai/letta), [Dify](https://github.com/langgenius/dify) |
