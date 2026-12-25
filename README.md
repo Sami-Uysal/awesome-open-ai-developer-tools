@@ -933,6 +933,14 @@ Captures screen text and audio history so agents can retrieve context from past 
 
 - **Edge:** Searches captured activity across apps with time and app filters, rather than relying on manually pasted context. MCP requires a running Screenpipe recorder and local API key; desktop Settings > Connections configures the connection. Raw history stays local by default, while configured cloud AI, transcription, sync, and integrations can send context off-device.
 
+### [Superaligned](https://github.com/superaligned-to/superaligned)
+`Rust` · `MIT` · Local server + CLI + MCP · 🟡 active
+
+Memory server that gives Claude Code, Codex, Cursor and other AI tools the same memory, so you don't explain your project again in each one.
+
+- **Replaces:** the separate built-in memory of each coding tool, and copying notes between them
+- **Edge:** Correcting a memory replaces the old one and keeps it in the history, so the tools stop repeating what is no longer true. Memories carry the repository they belong to, and what gets added to a prompt has a token limit. Runs on your machine, over Streamable HTTP or stdio.
+
 ### [MCP Inspector](https://github.com/modelcontextprotocol/inspector)
 `TypeScript` · `MIT` · 🟡 active
 
