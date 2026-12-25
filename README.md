@@ -1166,6 +1166,15 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+### [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp)
+`Python 3.12` · `MIT` · Local stdio MCP / CLI (`pip install nyxsynth-mcp`) · 🟡 active
+
+Zero-dependency Python 3.12 MCP server (`v0.3.0`) and CLI exposing 7 tools for hard AI agent spend caps, fail-closed HTTP 402 payment reservations with persistent SQLite WAL (`--state-db`), and live post-quantum NYX testnet settlement.
+
+- **Replaces:** Ad-hoc in-memory agent spend counters or unguarded API payment loops that double-spend on timeout or worker crashes
+- **Backends:** Claude Desktop, Claude Code, Cursor, Cline, Windsurf, and any stdio MCP client via PyPI (`nyxsynth-mcp`), `uvx`, or Official MCP Registry (`io.github.NyxSynth/nyxsynth-mcp`)
+- **Edge:** Pure Python 3.12 standard library with zero third-party dependencies, thread-safe SQLite WAL `BEGIN IMMEDIATE` reservation ledgers (`--state-db` / `NYX_WALLET_DB`), an instant local `--demo` crash-recovery walkthrough, and a kill-switch tool (`nyx_trigger_kill_switch`)
+
 ---
 
 ## Local Inference Engines
