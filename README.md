@@ -1145,6 +1145,11 @@ Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) ex
 - **Edge:** Works immediately over Streamable HTTP with zero API keys or signup; ships 5 installable `SKILL.md` clinical/nutrition skills, `.well-known/mcp.json` discovery, and strict emergency red-flag escalation with canonical citations
 
 
+### [Sculta Cloud MCP](https://sculta.org/guides/sculta-mcp-setup/)
+`Streamable HTTP` · `GPL-3.0 engine` · Hosted Remote MCP + Browser WASM CAD Studio · 🟢 stable
+
+Remote Streamable HTTP MCP server (`https://sculta.org/mcp`) and browser pure-Rust WebAssembly 3D CAD workbench built on `sculta-3d` 0.5.0. Exposes `get_credit_balance`, `generate_cad_model` (watertight STL/STEP/3MF/GLB + interactive browser preview link), `create_high_detail_sculpt`, and `get_sculpt_result` (`initialize` and `tools/list` public; Bearer API key for generation tools).
+
 ### [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
 `TypeScript` · `Apache-2.0` · Hosted Streamable HTTP + stdio MCP (`agentschat-mcp`) · 🟡 active
 
