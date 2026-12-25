@@ -1318,6 +1318,15 @@ Enterprise AI API gateway and model router that puts OpenAI, Anthropic Claude, G
 - **Replaces:** per-provider API integrations and ad hoc proxy scripts
 - **Edge:** Routing rules with automatic failover, semantic caching, per-key rate limits, and usage analytics in an admin dashboard. Ships as a single Docker Compose stack.
 
+### [9RouterX](https://github.com/yanstd888/9routerx)
+`Go` · `MIT` · `Self-hosted gateway + dashboard + CLI` · 🟢 active
+
+Single-binary self-hosted LLM gateway and token saver with an embedded web dashboard, routing across 416 provider entries (including 248 free models) behind OpenAI- and Anthropic-compatible endpoints.
+
+- **Replaces:** provider-specific API glue, scattered keys, and manual fallback scripts across LLM coding agents
+- **Backends:** OpenAI-compatible providers, Anthropic-compatible endpoints, and local runtimes
+- **Edge:** Ships as a single Go binary with zero external database dependencies, an embedded dashboard, automatic failover, and built-in token-saving routing.
+
 ---
 
 ## Chat UIs & Frontends
