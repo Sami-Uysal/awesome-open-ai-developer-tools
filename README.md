@@ -1166,6 +1166,16 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+### [Nuttle](https://github.com/shiyue1250/nuttle)
+`Rust` · `AGPL-3.0` · Desktop app + local Streamable HTTP MCP · 🟡 active
+
+Desktop app for Windows and macOS that keeps the posts, reply threads, group chats, video transcripts and email you read in a library on your own computer, and lets coding agents search it over MCP.
+
+- **Replaces:** Copying threads and chat logs into a prompt by hand
+- **Backends:** Claude Code, Codex or any MCP client that speaks Streamable HTTP; Claude Desktop through the `nuttle-mcp` stdio bridge
+- **Edge:** It records what a page has already loaded while you browse, so there are no site API keys to set up and no scraper to maintain, and posts, comments and chat lines come back with a ref to the original. You can try the tools first on a public read-only demo server with fictional data (`https://nuttle.dev/mcp`).
+- **Known limits:** The MCP server runs only while the app is open; the macOS build needs Apple silicon; some desktop programs can only be captured through a local TLS proxy, after you install its certificate yourself
+
 ---
 
 ## Local Inference Engines
