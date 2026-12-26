@@ -865,6 +865,14 @@ Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness (
 
 ---
 
+### [veida-ai-agent-skills](https://github.com/Kirandai/veida-ai-agent-skills)
+`JavaScript` · `MIT` · 7 Agent Skills + CLI linter · 🟡 active
+
+Seven modular `SKILL.md` playbooks, an OpenAPI 3.1 schema, and a zero-dependency live MCP validator (`veida-skill-lint`) for Claude Code, Cursor, Codex, and OpenClaw agents connecting to Veida AI's [unlimited bulk AI image generator](https://veida.ai/image/bulk-image-generator) and 14-model remote MCP server (`https://veida.ai/api/mcp`). The skills, schemas, and validator CLI are MIT; the hosted inference backend requires a Veida AI account.
+
+- **Edge:** Ships a 4-layer JSON Schema + live Streamable HTTP MCP protocol handshake test (`--live-mcp`) so agents can verify tool definitions and model presets before running batch image jobs, instead of failing mid-workflow on stale schemas.
+
+
 ## Model Context Protocol (MCP)
 
 The emerging standard for connecting models to tools and data.
