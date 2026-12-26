@@ -584,6 +584,15 @@ Self-hosted control plane that runs Hermes and OpenClaw agent runtimes for a who
 - **Backends:** Hermes and OpenClaw runtimes, deployed with Helm
 - **Edge:** The team talks to the agents in the chat tools it already uses while the control plane, database, model proxy and agents all stay in your own namespaces, and every conversation, tool call, log and cost is recorded for later review.
 
+### [OmegaStar](https://github.com/itsfutsy/OmegaStar)
+`Rust` · `AGPL-3.0` · Desktop app · 🟠 experimental
+
+Desktop app for building AI agents by describing who you'd hire and teaching them in conversation.
+
+- **Replaces:** Hand-written prompts, scripts and cron jobs around a coding agent
+- **Backends:** Your installed Claude Code, which setup needs. After that, Codex too
+- **Edge:** Correct an agent in conversation and it updates its own Agent Skills files, with every edit versioned, diffable and undoable. New agents start supervised, and blocked actions wait for your approval. **Security note:** agents run under your login without a sandbox.
+
 ## Agent Sandboxes & Browser Control
 
 Where agent-generated code actually runs, and how agents touch the web.
