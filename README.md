@@ -1513,6 +1513,15 @@ Preprocessing library for ingesting unstructured documents into ML pipelines.
 
 - **Edge:** Broadest format coverage. The workhorse behind many production ingestion pipelines.
 
+### [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)
+`Python` · `Apache-2.0` · library + CLI + HTTP server + MCP · 🟡 active
+
+Parses PDFs, scans, photos and Office files into Markdown and typed blocks, or into the fields of a schema you define.
+
+- **Replaces:** Reducto
+- **Backends:** Claude on your own API key by default, OpenAI, or a local vision model through Ollama, vLLM or any OpenAI-compatible server
+- **Edge:** Most extracted values come back with the page and box they were read from, so a person can check them against the document. The server speaks Reducto's HTTP API, so existing Reducto client code works after changing the base URL. Reading with a vision model takes 20–50 seconds a page.
+
 ### [LLMSlim](https://github.com/Thanatos9404/llmslim)
 `Python` · `MIT` · library + CLI · 🟡 active
 
@@ -1994,6 +2003,7 @@ Visual framework for building multi-agent and RAG applications.
 | ChatGPT Plus / Claude Pro | [Open WebUI](https://github.com/open-webui/open-webui), [LibreChat](https://github.com/danny-avila/LibreChat), [Jan](https://github.com/menloresearch/jan), [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
 | OpenAI API (inference) | [vLLM](https://github.com/vllm-project/vllm), [Ollama](https://github.com/ollama/ollama), [LocalAI](https://github.com/mudler/LocalAI), [SGLang](https://github.com/sgl-project/sglang) |
 | OpenAI Assistants API | [Letta](https://github.com/letta-ai/letta), [Dify](https://github.com/langgenius/dify) |
+| Reducto | [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) |
 | Pinecone | [Qdrant](https://github.com/qdrant/qdrant), [pgvector](https://github.com/pgvector/pgvector), [Chroma](https://github.com/chroma-core/chroma), [MongrelDB](https://github.com/visorcraft/MongrelDB) |
 | LangSmith | [Langfuse](https://github.com/langfuse/langfuse), [Phoenix](https://github.com/Arize-ai/phoenix) |
 | OpenRouter | [LiteLLM](https://github.com/BerriAI/litellm) proxy |
