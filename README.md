@@ -800,6 +800,14 @@ Package manager and public registry for reusable AI skills, prompts, rules, MCP 
 - **Backends:** Claude Code, Codex, Copilot, Cursor, Windsurf, Cline, Aider and Continue
 - **Edge:** One shared config plus persistent cross-session memory, prompts and skills serve all of these assistants from a single directory, instead of maintaining each tool's setup separately.
 
+### [Agent Prompt Engineer](https://github.com/DattaDhebe/ape)
+`JavaScript` · `MIT` · CLI + agent skill · 🟡 active
+
+Installs project instructions for coding agents and turns rough requests into reusable prompt templates.
+
+- **Backends:** Codex and Claude Code
+- **Edge:** Preview changes to `AGENTS.md` and `CLAUDE.md` before writing them. A bundled bug-fix exercise lets you compare passing tests, retries and cost per correct result with and without the project rule.
+
 ### [aident-skill](https://github.com/Aident-AI/aident-skill)
 `Shell` · `MIT` · Agent skill + CLI · 🟡 active
 
