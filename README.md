@@ -1318,6 +1318,15 @@ Enterprise AI API gateway and model router that puts OpenAI, Anthropic Claude, G
 - **Replaces:** per-provider API integrations and ad hoc proxy scripts
 - **Edge:** Routing rules with automatic failover, semantic caching, per-key rate limits, and usage analytics in an admin dashboard. Ships as a single Docker Compose stack.
 
+### [MartLLM MCP](https://github.com/AL-Global-Org/martllm-mcp-local)
+`JavaScript` · `MIT` · stdio MCP server · 🟠 experimental
+
+Stdio MCP server over a media marketplace: lists the 287 image, 572 video, 74 music and 46 audio models with the cheapest offer on each, prices a request, then runs it inside the quoted ceiling.
+
+- **Replaces:** per-provider media SDKs, and finding out what a media bill was after the job finished
+- **Edge:** The price comes back before the call and the ceiling binds it, so an agent can budget a minute-long video instead of gambling on `max_tokens`. Browsing the catalogue and asking for a price need no key; only the calls that spend do.
+- **Limits:** inference is remote, not local, so this is not a self-hosted engine. A marketplace in front of third-party sellers, so a request reaches one of them. Prepaid, $5 minimum, no free credit.
+
 ---
 
 ## Chat UIs & Frontends
