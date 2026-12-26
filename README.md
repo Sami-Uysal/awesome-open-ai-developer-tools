@@ -591,7 +591,7 @@ Desktop app for building AI agents by describing who you'd hire and teaching the
 
 - **Replaces:** Hand-written prompts, scripts and cron jobs around a coding agent
 - **Backends:** Your installed Claude Code, which setup needs. After that, Codex too
-- **Edge:** Correct an agent in conversation and it updates its own Agent Skills files, with every edit versioned, diffable and undoable. You can note the people you work with and how to reach them, so an agent knows who to ask. They don't sign in to anything. **Security note:** agents run under your login without a sandbox. New ones start supervised, and blocked actions wait for your approval.
+- **Edge:** Correct an agent in conversation and it updates its own Agent Skills files, with every edit versioned, diffable and undoable. New agents start supervised, and blocked actions wait for your approval. **Security note:** agents run under your login without a sandbox.
 
 ## Agent Sandboxes & Browser Control
 
