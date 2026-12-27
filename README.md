@@ -153,6 +153,15 @@ Local-first desktop AI workforce where a Commander plans work and coordinates bu
 - **Backends:** Claude, OpenAI, Gemini, DeepSeek, Kimi, GLM, Qwen, MiniMax, Doubao, and compatible local model endpoints
 - **Edge:** Orkas runs the orchestration layer on the user's machine: conversations, files, agent configuration, and model keys stay local, while the Commander can dispatch Claude Code, Codex, OpenCode, OpenClaw, and Hermes as local subprocesses alongside built-in agents.
 
+### [Elpis](https://github.com/MasihMoafi/Elpis)
+`Rust / TypeScript` · `Apache-2.0` · Desktop / TUI · 🟠 experimental
+
+Linux fork of OpenAI Codex with a shared local conversation history across the terminal and desktop apps.
+
+- **Replaces:** Cursor agent mode for repository tasks on Linux
+- **Backends:** OpenAI, Claude through a local Claude Code installation, Gemini and OpenRouter
+- **Edge:** The Context Ledger shows which files will enter the next request and lets you exclude individual files. With worktree isolation enabled, each writer gets a Git worktree and a read-only verifier can check that same tree. Elpis tries the final merge in a scratch worktree before moving the original branch.
+
 ### [MulmoTerminal](https://github.com/receptron/mulmoterminal)
 `TypeScript` · `MIT` · Browser / CLI · 🟢 active
 
@@ -1985,7 +1994,7 @@ Visual framework for building multi-agent and RAG applications.
 | You're paying for | Use instead |
 |---|---|
 | GitHub Copilot | [Continue](https://github.com/continuedev/continue), [Tabby](https://github.com/TabbyML/tabby), [aider](https://github.com/Aider-AI/aider) |
-| Cursor / Windsurf | [Cline](https://github.com/cline/cline), [OpenCode](https://github.com/sst/opencode), [Continue](https://github.com/continuedev/continue), [BitFun](https://github.com/GCWing/BitFun), [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) |
+| Cursor / Windsurf | [Cline](https://github.com/cline/cline), [OpenCode](https://github.com/sst/opencode), [Continue](https://github.com/continuedev/continue), [BitFun](https://github.com/GCWing/BitFun), [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent), [Elpis](https://github.com/MasihMoafi/Elpis) |
 | Devin | [OpenHands](https://github.com/All-Hands-AI/OpenHands), [Goose](https://github.com/block/goose), [SWE-agent](https://github.com/SWE-agent/SWE-agent), [LoopTroop](https://github.com/looptroop-ai/LoopTroop), [5dive](https://github.com/5dive-ai/5dive), [ProPR](https://github.com/integry/propr) |
 | CodeRabbit / Copilot code review | [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) |
 | Claude Design / Figma Make | [Open Design](https://github.com/nexu-io/open-design) |
