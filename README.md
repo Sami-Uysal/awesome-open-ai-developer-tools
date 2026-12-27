@@ -778,6 +778,14 @@ Full-stack TypeScript framework for apps with AI agents: pages, agents as files,
 - **Backends:** 43 model providers with your own keys
 - **Edge:** One file is one route or one agent, and every new project ships `AGENTS.md`, `CLAUDE.md` and skills, so a coding assistant can build on it without guessing. A tool call can wait for a person's approval before it runs, and the same project deploys to nine targets.
 
+### [Plex AI](https://github.com/pnetcloud/plex-ai)
+`Python` · `MIT` · `CLI and agent plugins` · 🟡 active
+
+Configures specialist coding agents and validates task handoffs in Codex, Claude Code, and Antigravity.
+
+- **Edge:** Role definitions are shared across clients, while each client gets its own generated configuration. The coordinator can validate assignment and result formats before passing work between specialized agents.
+
+
 
 ---
 
