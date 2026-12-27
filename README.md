@@ -1757,6 +1757,15 @@ Checks where a new file belongs against category rules before a coding agent wri
 - **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
 - **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
 
+### [agentest](https://github.com/srpadmanabhuni/agentest)
+`Python` · `Apache-2.0` · pytest plugin + CLI + GitHub Action + MCP server · 🟢 stable
+
+Offline, deterministic checks on recorded AI agent runs (OpenTelemetry traces or framework logs) that flag what the agent actually did, such as a tool called with the wrong arguments, a skipped approval, or a reply claiming success after a failed call.
+
+- **Replaces:** Hand-written judge prompts and manual trace review for checking agent tool calls in CI
+- **Backends:** Framework-agnostic; reads OpenTelemetry GenAI traces and native logs from several agent frameworks
+- **Edge:** Verdicts come from fixed checks on the trace, with no LLM judge, API key or network, so the same trace always gets the same pass, fail or n/a result, and each failure names the evidence span.
+
 ---
 
 ## Observability & LLMOps
