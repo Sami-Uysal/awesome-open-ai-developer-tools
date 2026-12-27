@@ -1513,6 +1513,14 @@ Preprocessing library for ingesting unstructured documents into ML pipelines.
 
 - **Edge:** Broadest format coverage. The workhorse behind many production ingestion pipelines.
 
+### [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4)
+`Python · Rust` · `Apache-2.0` · `CLI / Library` · 🟠 experimental
+
+Run Paddle's 25-class document layout analysis model with four-point boxes and reading order on any CPU, GPU, or Intel NPU via ONNX Runtime, OpenVINO, PaddlePaddle, or Rust.
+
+- **Backends:** ONNX Runtime (CPU, CUDA, DirectML, ROCm/MIGraphX), OpenVINO (CPU, GPU, NPU), PaddlePaddle, and Rust
+- **Edge:** Produces official PaddleX-matching regions (checked bit-for-bit in FP32 across 32 pages on ORT CPU, OpenVINO CPU, and ORT CUDA) without needing the PaddlePaddle runtime; 1.32x on NVIDIA V100 and 1.42x / 1.36x on Intel Xeon CPU (ORT / OpenVINO), with PyPI and crates.io packages plus a companion benchmark ([OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench)).
+
 ### [LLMSlim](https://github.com/Thanatos9404/llmslim)
 `Python` · `MIT` · library + CLI · 🟡 active
 
