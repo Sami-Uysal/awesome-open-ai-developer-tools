@@ -1996,7 +1996,7 @@ Visual framework for building multi-agent and RAG applications.
 | OpenAI Assistants API | [Letta](https://github.com/letta-ai/letta), [Dify](https://github.com/langgenius/dify) |
 | Pinecone | [Qdrant](https://github.com/qdrant/qdrant), [pgvector](https://github.com/pgvector/pgvector), [Chroma](https://github.com/chroma-core/chroma), [MongrelDB](https://github.com/visorcraft/MongrelDB) |
 | LangSmith | [Langfuse](https://github.com/langfuse/langfuse), [Phoenix](https://github.com/Arize-ai/phoenix) |
-| OpenRouter | [LiteLLM](https://github.com/BerriAI/litellm) proxy |
+| OpenRouter | [LiteLLM](https://github.com/BerriAI/litellm) proxy, [Kaeso](https://github.com/logicplanes/kaeso) |
 | ElevenLabs | [Kokoro](https://github.com/hexgrad/kokoro), [Piper](https://github.com/OHF-Voice/piper1-gpl) |
 | AssemblyAI / Deepgram | [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [WhisperX](https://github.com/m-bain/whisperX) |
 | Midjourney / DALL·E | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) |
