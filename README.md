@@ -358,6 +358,15 @@ Local orchestrator that cuts a task into parts and runs each as a headless Claud
 - **Backends:** Claude Code only
 - **Edge:** A separate critic run reviews every part and its PASS counts only for the exact commit it judged, and by default nothing merges without that PASS and a human yes on the same commit. A fail-closed PreToolUse guard hook vets every tool call, so bad input, a crash or 20 seconds of silence mean no. Version 0.1.0; `start` is Windows only for now.
 
+### [Alook](https://github.com/alookai/alook)
+`TypeScript` · `Apache-2.0` · Desktop / Web / CLI · 🟢 active
+
+Local-first multiplayer team chat where humans and local coding agents (Claude Code, Codex, OpenCode, Cursor) collaborate in shared channels ([alook.ai](https://alook.ai)).
+
+- **Replaces:** Siloed solo agent terminals, per-seat AI workspace add-ons
+- **Backends:** Connects your existing local Claude Code, Codex, OpenCode, Cursor, Gemini CLI, or Pi sessions via daemon with zero token markup
+- **Edge:** Non-technical teammates join free in a browser without installing an agent; code, credentials, and local privacy filters stay on each person's machine.
+
 ## Prompt-to-App Builders
 
 Prompt in, deployed full-stack app out.
