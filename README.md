@@ -1166,6 +1166,16 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+
+### [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp)
+`Go` · `MIT` · Local stdio MCP server · 🟠 experimental
+
+Read-only Go stdio MCP server exposing a single tool (`find_vps_plans`) to query live KVM VPS plans and 1/3/6/12-month USD pricing from `https://motsell.com/catalog.json`.
+
+- **Replaces:** Manually browsing hosting pages or scraping plan tables when an agent sizes a deployment server
+- **Edge:** Zero external dependencies beyond Go stdlib (`go install github.com/motsell/vps-catalog-mcp@v0.1.0`), requires no API key or account, filters live plans by `min_cpu`, `min_ram_gb`, `min_disk_gb`, plan code, `locale`, and `term_months`, and returns integer USD cents with direct checkout links
+- **Known limits:** Does not check live host capacity or place orders automatically; returns published catalog pricing at `https://motsell.com/catalog.json` only
+
 ---
 
 ## Local Inference Engines
