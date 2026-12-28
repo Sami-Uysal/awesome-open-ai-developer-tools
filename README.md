@@ -358,6 +358,15 @@ Local orchestrator that cuts a task into parts and runs each as a headless Claud
 - **Backends:** Claude Code only
 - **Edge:** A separate critic run reviews every part and its PASS counts only for the exact commit it judged, and by default nothing merges without that PASS and a human yes on the same commit. A fail-closed PreToolUse guard hook vets every tool call, so bad input, a crash or 20 seconds of silence mean no. Version 0.1.0; `start` is Windows only for now.
 
+### [claude-kk](https://github.com/kk43994/claude-kk)
+`MIT` · Desktop client · 🟡 active
+
+One-click desktop setup client for Claude Code. Detects and installs prerequisites, writes a working configuration, and keeps the environment consistent across restarts and updates, with health checks and a quota HUD.
+
+- **Replaces:** Manual Claude Code installation and hand-edited config files
+- **Backends:** Claude Code, signed in with your own Claude account
+- **Edge:** Built for first-time users who get stuck on setup rather than on code: install, sign in, start building, without sorting out Node versions and environment variables by hand.
+
 ## Prompt-to-App Builders
 
 Prompt in, deployed full-stack app out.
