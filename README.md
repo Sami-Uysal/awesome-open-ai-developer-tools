@@ -1748,6 +1748,15 @@ Scans AI agent and MCP server code for reliability and security misconfiguration
 - **Replaces:** Manual review of agent code for missing timeouts, unrestricted tool grants and similar misconfigurations
 - **Edge:** Deterministic static analysis with no code upload and no LLM in the scan, so the same repo gives the same findings every run. Rules are scoped to one SDK and one language, the agent (not the repo) is the unit of analysis, and output comes as JSON or SARIF with CI-friendly exit codes. Also runs as a local stdio MCP server (`trustabl mcp`) so a coding agent can scan code it just wrote.
 
+### [LLM Skill Factory](https://github.com/Mine-FNL/LLM-Skill-Factory-Tool)
+`Python` · `MIT` · Studio + CLI · 🟡 active
+
+Authors SKILL.md agent-skill files and measures whether they help: its eval harness runs the base model with and without a skill on a held-out prompt set and reports a bootstrap 95% confidence interval.
+
+- **Replaces:** Hand-written skill files with no measurement of whether they change model behaviour
+- **Backends:** OpenRouter, MiniMax, Kimi/Moonshot, and custom OpenAI-compatible endpoints
+- **Edge:** The harness reports an interval rather than a single score, so a skill's lift is stated with its uncertainty. Real evals need a provider API key — only `make demo` runs offline, on synthetic data — and no skill in the repo has a published measured lift yet.
+
 ### [Layer Guard](https://github.com/ztxtech/layer-guard)
 `Python` · `MIT` · CLI + MCP server + pre-write hook · 🟠 experimental
 
