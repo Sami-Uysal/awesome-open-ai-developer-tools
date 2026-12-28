@@ -779,6 +779,14 @@ Full-stack TypeScript framework for apps with AI agents: pages, agents as files,
 - **Edge:** One file is one route or one agent, and every new project ships `AGENTS.md`, `CLAUDE.md` and skills, so a coding assistant can build on it without guessing. A tool call can wait for a person's approval before it runs, and the same project deploys to nine targets.
 
 
+### [ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)
+`Rust` · `BSL-1.1` (source-available, not OSI; converts to `Apache-2.0` after 4 years) · CLI + VM · 🟠 experimental
+
+Early-stage statically typed language and Rust VM for agent workflows with compile-time capability checks, nested budgets, and sealed secrets.
+
+- **Edge:** Enforces declared tool capabilities, effect annotations, nested cost/step budgets, and sealed `Secret<T>` handling at compile time before running on a Rust VM backed by an append-only JSONL `JournalStore`, rather than relying on prompt wrappers.
+
+
 ---
 
 ## Agent Skills & Package Management
