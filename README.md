@@ -785,6 +785,15 @@ Full-stack TypeScript framework for apps with AI agents: pages, agents as files,
 
 Tools for publishing, versioning, discovering, and installing reusable instructions and configuration across AI coding assistants.
 
+### [Stormbreaker](https://github.com/x64vbhv/stormbreaker)
+`Markdown + Python` · `MIT` · Agent skill · 🟠 experimental
+
+Anti-obfuscation agent skill that recovers real logic from protected code by execution, coverage and differential proof, for authorized artifacts only.
+
+- **Replaces:** Manual deobfuscation reading and unverified LLM guesses about obfuscated code
+- **Backends:** Claude Code, Codex, Cursor, OpenCode, other SKILL.md agents
+- **Edge:** Verification-first workflow: candidate logic is proven by running it and diffing behavior, so decoy code and plausible-but-wrong reconstructions are rejected instead of reported.
+
 ### [AIPM](https://github.com/abhisri2090/aipm)
 `TypeScript` · `Apache-2.0` · CLI + registry · 🟡 active
 
