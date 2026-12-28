@@ -1403,6 +1403,13 @@ Desktop workspace that keeps notes, PDFs, webpages and recordings in one local l
 - **Backends:** Ollama or any OpenAI-compatible endpoint, plus OpenAI, Anthropic, Gemini and others by choice; search, transcription and OCR need no model server
 - **Edge:** Retrieval is anchored to the source rather than to a chunk, so an answer carries the page, paragraph or timestamp it came from, and Knovum re-marks that citation as stale when the underlying note or PDF is edited instead of letting the quote drift. whisper.cpp transcription with speaker diarization and PaddleOCR for scanned pages run locally over a LanceDB index on disk. AI answers need a model you connect yourself, and a cloud call sends only the context that task needs.
 
+### [AIL (AI Link)](https://github.com/ail-spec/ail)
+`TypeScript` · `Apache-2.0` · `JSON format + reference library` · 🟠 experimental
+
+An open JSON format, with a reference library, for links and QR codes that open a person's own AI assistant with a predefined prompt.
+
+- **Backends:** Link adapters for hosted assistants, with device-test results for ChatGPT, Claude, Gemini, Perplexity and Mistral
+- **Edge:** The manifest never names an assistant, so one link can offer several instead of hard-coding one provider's undocumented prefill URL. The spec requires showing the full message before it opens and stripping hidden characters. The repo records what worked on iOS, Android and desktop, with test dates; Gemini still needs copy and paste.
 
 ---
 
