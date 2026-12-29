@@ -1759,6 +1759,15 @@ Checks where a new file belongs against category rules before a coding agent wri
 
 ---
 
+### [zhongzhuancha-relay-audit](https://github.com/abcabc354/zhongzhuancha-relay-audit)
+`Python` · `MIT` · CLI · 🟡 active
+
+Black-box CLI for auditing OpenAI-compatible AI API relay endpoints: checks protocol fidelity, streaming consistency, and 72-hour availability behavior.
+
+- **Replaces:** Ad-hoc curl scripts and manual spot-checks when validating third-party LLM API relays
+- **Backends:** OpenAI-compatible Chat/Responses APIs, Anthropic Messages endpoints, Gemini API relays
+- **Edge:** Runs locally with your own test key and produces reproducible JSON/Markdown audit snapshots without sending credentials to external servers.
+
 ## Observability & LLMOps
 
 ### [Langfuse](https://github.com/langfuse/langfuse)
