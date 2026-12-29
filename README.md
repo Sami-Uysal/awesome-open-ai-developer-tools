@@ -1577,6 +1577,13 @@ Builds, pre-trains, fine-tunes and serves LLMs in F#/.NET on TorchSharp, with no
 
 ## Evals, Testing & Guardrails
 
+### [MiniPerf](https://github.com/MaxoPerf/miniperf)
+`JavaScript/TypeScript` · `Apache-2.0` · CLI, MCP · 🟠 experimental
+
+Runs API, browser and load tests from YAML files, with browser steps written in plain English.
+
+- **Edge:** A model compiles each plain-English step once into a lock file that you review, and later runs replay those actions without a model. Optional runtime AI checks still call one. The same YAML also drives JMeter, k6, Gatling and Locust load tests.
+
 ### [promptfoo](https://github.com/promptfoo/promptfoo)
 `TypeScript` · `MIT` · 🟢 stable
 
