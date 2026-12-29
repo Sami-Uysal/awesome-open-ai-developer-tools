@@ -1318,6 +1318,15 @@ Enterprise AI API gateway and model router that puts OpenAI, Anthropic Claude, G
 - **Replaces:** per-provider API integrations and ad hoc proxy scripts
 - **Edge:** Routing rules with automatic failover, semantic caching, per-key rate limits, and usage analytics in an admin dashboard. Ships as a single Docker Compose stack.
 
+### [Trace Engine](https://github.com/YourTraceApps/trace-engine)
+`Go + Swift` · `Apache-2.0` · `Desktop app + local gateway` · 🟠 experimental
+
+Local AI gateway that links the Mac, Windows and Linux computers you own and sends each request to one that is free.
+
+- **Replaces:** Separate model servers on each computer, and hand-written routing between them
+- **Backends:** Ollama and llama.cpp; online providers with your own key, off by default
+- **Edge:** Serves the chat completions, messages and responses APIs. Each app requests access through an OAuth device flow and gets its own revocable key. Up to four computers can hold one model between them.
+
 ---
 
 ## Chat UIs & Frontends
