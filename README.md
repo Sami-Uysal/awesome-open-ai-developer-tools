@@ -1293,6 +1293,15 @@ OpenAI-compatible AI gateway for routing requests across multiple model provider
 - **Replaces:** provider-specific AI API integrations and proxy scripts
 - **Edge:** Go-native gateway with one OpenAI-compatible endpoint, automatic failover and load balancing, plus governance and telemetry controls for production traffic.
 
+### [AISIX](https://github.com/api7/aisix)
+`Rust` · `Apache-2.0` · `Self-hosted gateway` · 🟢 stable
+
+Routes model requests and controls which MCP tools each caller can discover and invoke.
+
+- **Replaces:** separate model-routing proxies and per-client MCP tool filters
+- **Backends:** OpenAI, Anthropic, Gemini, and OpenAI-compatible endpoints
+- **Edge:** A caller key can grant access to a single namespaced tool on one MCP server. The gateway filters tool discovery and checks the grant again at invocation, so knowing a hidden tool's name does not grant access.
+
 ### [Yabanin Core](https://github.com/yabaninai/yabanin-core)
 `Go` · `Apache-2.0` · `Self-hosted gateway + dashboard + CLI` · 🟠 experimental
 
