@@ -1757,6 +1757,15 @@ Checks where a new file belongs against category rules before a coding agent wri
 - **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
 - **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
 
+### [Evalkeeper](https://github.com/seanhudson/evalkeeper)
+`TypeScript` · `MIT` · Library + admin pages · 🟡 active
+
+Tests each AI feature in a TypeScript app against an answer key a person confirms, and compares models on accuracy, must-pass misses, speed and cost.
+
+- **Replaces:** Hosted eval dashboards and ad-hoc scripts for choosing a model per feature
+- **Backends:** Models the Vercel AI SDK supports
+- **Edge:** People confirm the answers, any score that uses unreviewed ones says so, and each check is marked must pass, should pass or nice to have, so a serious miss counts differently from a minor one. The model board compares each model with the live one using a bootstrap comparison, says "can't tell" when too few cases overlap, and a weekly check reruns a small set on the live model to catch drift.
+
 ---
 
 ## Observability & LLMOps
