@@ -1168,6 +1168,13 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 
 ---
 
+### [SpideyData MCP Server](https://github.com/spideydata/spideydata-mcp)
+`JavaScript` · `MIT` · Remote & Local MCP · 🟢 active
+
+Open-source MCP server and CLI wrapper ([docs](https://kieapi.com/api-docs/mcp), [overview](https://kieapi.com/mcp-server)) giving AI agents live Google SERP, structured web scraping, Reddit, and YouTube data.
+
+- **Edge:** Combines hosted remote MCP and `npx` local usage with 65+ companion agent skills and 82 free no-login web/SEO utilities.
+
 ## Local Inference Engines
 
 Run models on your own hardware.
