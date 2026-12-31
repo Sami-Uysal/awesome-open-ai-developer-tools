@@ -1166,6 +1166,16 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+### [Arcmira MCP & YouTube Transcript Lab](https://github.com/arcmira/mcp)
+`TypeScript` · `Apache-2.0` · Remote MCP + Agent Skills · 🟡 active · [YouTube MCP Lab](https://arcmira.com/speech-glossary/spoken-nlp/youtube-mcp)
+
+Apache-2.0 plugin (`plugin.json`, `SKILL.md`, `gemini-extension.json`) wired to Arcmira's hosted Streamable HTTP MCP server for YouTube and podcast transcript search, timestamped speaker clips, and mention alerts, paired with a free browser YouTube MCP quota and schema lab.
+
+- **Replaces:** Brittle `yt-dlp` caption scraping and 100-calls/day YouTube `search.list` quota pipelines
+- **Backends:** Claude Code, ChatGPT, Gemini CLI, Codex, Antigravity, and OpenCode via Streamable HTTP MCP (`mcp.arcmira.com`)
+- **Edge:** Exact spoken quote lookup with speaker attribution and timestamped clip retrieval across indexed YouTube and podcast corpora, plus interactive browser schema/quota reference
+- **Known limits:** Hosted transcript index requires an Arcmira account (600 free credits/mo, no card) while the plugin, skills, and MCP schema are Apache-2.0
+
 ---
 
 ## Local Inference Engines
