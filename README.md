@@ -863,6 +863,15 @@ Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness (
 - **Backends:** Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and GitHub Copilot.
 - **Edge:** Runs deterministic multi-angle Playwright renders of the live WebGL canvas (`inspect-threejs-canvas.mjs`) so the coding agent catches clipping, scale, lighting, and camera errors in the loop.
 
+
+### [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes)
+`Markdown + JSON` · `MIT` · Agent skill + Claude Code plugin · 🟡 active
+
+Release-by-release index and agent skill for checking verbatim breaking changes, changed defaults, and removals across Claude Code releases.
+
+- **Replaces:** Manually diffing release notes across multiple Claude Code versions before upgrading.
+- **Backends:** Claude Code (plugin or skill) and any Agent Skills-compatible CLI via `npx skills add whereisdw/claude-code-breaking-changes`.
+- **Edge:** Quotes official release notes verbatim in machine-readable `changes.json` and `latest.json` (checked every 6 hours) so `/breaking-changes-check` filters only changes since your installed version without scraping or summarizing away details.
 ---
 
 ## Model Context Protocol (MCP)
