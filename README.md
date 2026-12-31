@@ -1841,6 +1841,14 @@ Finds model IDs in code, config files and exported n8n workflows that a provider
 - **Backends:** Model IDs from OpenAI, Anthropic, Google, Azure OpenAI and Microsoft Foundry, including OpenRouter, Bedrock and Vertex spellings
 - **Edge:** Reads files instead of traffic, so it also finds models that no request has hit yet, and it reports n8n nodes whose export leaves the default model out. `--fail-within 60` exits with code 1 in CI when something shuts down within 60 days. No dependencies, API keys or network requests; the dates come from a `registry.json` in the repo, so pull it again for new ones.
 
+### [Agent Quota & Context-Bloat Doctor](https://github.com/Liebreich-Software/agent-quota-doctor)
+`JavaScript` · `Apache-2.0` · CLI + VS Code + JetBrains + GitHub Action · 🟡 active
+
+Scans AI coding agent instruction files for context bloat, tracks multi-provider JSONL quota/burn rates locally, and enforces context-budget CI gates (`SARIF 2.1.0` / `JUnit XML`).
+
+- **Replaces:** hosted token-tracking proxies and SaaS agent observability dashboards
+- **Edge:** Runs 100% offline with zero runtime npm dependencies and reads local JSONL session files directly without proxying API traffic or reading API keys. Never overrides `.md` or `SKILL.md` previews (`0` custom Markdown editors), and ships a zero-egress composite GitHub Action (`@v1`, free `mode: scan`) alongside CLI, VS Code, and JetBrains builds.
+
 ---
 
 ## Speech, Vision & Multimodal
