@@ -1757,6 +1757,15 @@ Checks where a new file belongs against category rules before a coding agent wri
 - **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
 - **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
 
+### [DrDebits](https://github.com/ryanduguid/DrDebits)
+`Rust + Markdown` · `Apache-2.0` · CLI + guardrail guide + eval dataset · 🟡 active
+
+Guardrails, refusal rules and deterministic draft checks for AI used in Australian tax, compliance and advisory work (APES 110, TPB Code and AML/CTF).
+
+- **Replaces:** Ad-hoc prompt instructions and manual checklists for enforcing professional-conduct boundaries, draft structure and source grounding in Australian accounting AI workflows
+- **Backends:** Model-agnostic; exports behaviour-evaluation cases as Inspect JSONL and checks drafts offline via the `drdebits_build` CLI
+- **Edge:** Separates policy from model judgment with a single standalone Rust binary (`gate`, `quote`, `audit-checklist`, `inspect-export`, `stage`/`grant`/`fence`/`settle`/`recover`) that enforces mandatory review banners, checks verbatim quote membership, reperforms draft arithmetic against supplied facts, emits deterministic SHA-256 integrity receipts and exports 153 behaviour-eval samples with no model calls.
+
 ---
 
 ## Observability & LLMOps
