@@ -1166,6 +1166,13 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+### [Socketlist MCP](https://github.com/socketlist/socketlist-mcp)
+`JavaScript` · `MIT` · 🟠 experimental
+
+MIT-licensed hosted MCP server for choosing MCP servers: search scored listings and get score breakdowns and setup snippets, which helps before adding a server to an agent.
+
+- **Edge:** Lets you search scored listings and get score breakdowns and setup snippets before adding a server to an agent.
+
 ---
 
 ## Local Inference Engines
