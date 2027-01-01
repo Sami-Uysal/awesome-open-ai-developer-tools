@@ -1084,6 +1084,15 @@ Open source (MIT + GPL-3.0 for the framework core) TypeScript framework where on
 - **Replaces:** maintaining separate REST API, React UI, CLI, AI tool schema and MCP server layers
 - **Edge:** `vibe mcp` starts a local stdio MCP server that exposes every endpoint on the instance via `tool-help` (on-demand schema lookup) and `execute-tool`, keeping context usage small while covering multi-model chat, media generation, search, memory and scheduled tasks.
 
+### [RemMap](https://github.com/remmapai/remmap)
+`Python` · `MIT` · CLI + local MCP server + GitHub Action · 🟡 active
+
+Audits MCP configurations, AI agent skills and ML models for security issues, and checks prompts and MCP tool schemas for optimization opportunities.
+
+- **Replaces:** Manual review of MCP configurations and AI agent skills
+- **Backends:** Any stdio MCP client, including Claude Code, Cursor, VS Code and Codex
+- **Edge:** Exposes security auditing and context optimization to a coding agent through one local stdio MCP server, and runs the same checks locally, through pre-commit, or in CI.
+
 ---
 
 ### [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)
