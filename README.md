@@ -1757,6 +1757,15 @@ Checks where a new file belongs against category rules before a coding agent wri
 - **Backends:** Claude Code, Codex, DeepSeek Harness, Magpie, Cursor, Cline, Pi, and other hosts through the stdio MCP server or a JSON pre-write hook adapter
 - **Edge:** TOML rules map each category to allowed paths, a preferred folder, and a severity, with merged global exclusions and per-category project overrides. On hosts that invoke the hook, a misplaced path such as `src/test_cart.py` is denied with the concrete suggestion `tests/test_cart.py`, and a 10-minute receipt lets the retry pass; the scope section states that direct shell redirections, hosts that ignore hooks, and non-macOS sandboxing remain outside enforcement.
 
+### [Treecreeper](https://github.com/treecreeper-dev/check)
+`Python` · `MIT` (client; hosted service is not open source) · CLI + GitHub Action + pre-commit hook + MCP server · 🟠 experimental
+
+Keeps a dated change history of public agent skills and MCP servers, with security reviews of changes, and reports when one you use has changed.
+
+- **Replaces:** Rereading installed skills and MCP servers by hand to see what changed
+- **Backends:** Claude Code and Codex plugins, a Gemini CLI extension, and other agents through the local MCP server
+- **Edge:** Compares the skills and MCP servers in a project with a dated history, so a change made after you installed one is reported. Listing them and searching skill files for risky patterns run locally with no account and send nothing; the comparison and the model review are hosted and need a free sign-in. It reports changes and does not prove that a component is safe.
+
 ---
 
 ## Observability & LLMOps
