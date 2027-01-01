@@ -863,6 +863,15 @@ Agent skills (`SKILL.md`) and a companion Playwright canvas inspection harness (
 - **Backends:** Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and GitHub Copilot.
 - **Edge:** Runs deterministic multi-angle Playwright renders of the live WebGL canvas (`inspect-threejs-canvas.mjs`) so the coding agent catches clipping, scale, lighting, and camera errors in the loop.
 
+### [Australian Accounting Skills](https://github.com/ryanduguid/australian-accounting-skills)
+`Markdown + Rust + Python` · `Apache-2.0` · Agent skills + Claude Code/Codex plugin + stdio MCP server · 🟡 active
+
+Pack of 130 agent skills for Australian accountants covering BAS, month-end close, payroll, STP, FBT, Division 7A, trusts and tax return workpapers.
+
+- **Replaces:** Unstructured accounting prompts and hand-assembled review checklists that lack primary-source references or tie-out steps
+- **Backends:** Claude Code (tested), Codex (plugin packaging), OpenCode (install/discovery check) and any MCP client via `accounting-skills serve-mcp`
+- **Edge:** Each skill lives in a readable Markdown and JSON folder with no self-executing scripts, links workpaper steps to primary Australian tax sources, pairs with reviewer checks and tie-outs, and publishes a versioned validation record (116 of 284 validation cards carrying human-confirmed model verdicts from earlier wording).
+
 ---
 
 ## Model Context Protocol (MCP)
