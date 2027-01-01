@@ -1776,6 +1776,14 @@ AI observability and evaluation, built on OpenTelemetry and OpenInference.
 
 - **Edge:** Runs in a notebook for local debugging or as a server for production. Strong embedding-drift and retrieval-quality visualizations.
 
+### [LangWatch](https://github.com/langwatch/langwatch)
+`TypeScript` · `Apache-2.0` (core) · 🟢 stable
+
+Open-source platform to trace, evaluate, and test LLM apps and agents.
+
+- **Replaces:** LangSmith
+- **Edge:** Simulated users talk to your agent over many turns and a judge scores the conversation, so tests cover whole tasks and not only single answers. Takes OpenTelemetry traces over HTTP. The core is Apache-2.0, the SDKs are MIT, and the `enterprise/` folder has a commercial license.
+
 ### [OpenLLMetry](https://github.com/traceloop/openllmetry)
 `Python + TypeScript` · `Apache-2.0` · 🟢 stable
 
@@ -1995,7 +2003,7 @@ Visual framework for building multi-agent and RAG applications.
 | OpenAI API (inference) | [vLLM](https://github.com/vllm-project/vllm), [Ollama](https://github.com/ollama/ollama), [LocalAI](https://github.com/mudler/LocalAI), [SGLang](https://github.com/sgl-project/sglang) |
 | OpenAI Assistants API | [Letta](https://github.com/letta-ai/letta), [Dify](https://github.com/langgenius/dify) |
 | Pinecone | [Qdrant](https://github.com/qdrant/qdrant), [pgvector](https://github.com/pgvector/pgvector), [Chroma](https://github.com/chroma-core/chroma), [MongrelDB](https://github.com/visorcraft/MongrelDB) |
-| LangSmith | [Langfuse](https://github.com/langfuse/langfuse), [Phoenix](https://github.com/Arize-ai/phoenix) |
+| LangSmith | [Langfuse](https://github.com/langfuse/langfuse), [Phoenix](https://github.com/Arize-ai/phoenix), [LangWatch](https://github.com/langwatch/langwatch) |
 | OpenRouter | [LiteLLM](https://github.com/BerriAI/litellm) proxy |
 | ElevenLabs | [Kokoro](https://github.com/hexgrad/kokoro), [Piper](https://github.com/OHF-Voice/piper1-gpl) |
 | AssemblyAI / Deepgram | [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [WhisperX](https://github.com/m-bain/whisperX) |
