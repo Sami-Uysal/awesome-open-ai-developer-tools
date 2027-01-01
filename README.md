@@ -1841,6 +1841,15 @@ Finds model IDs in code, config files and exported n8n workflows that a provider
 - **Backends:** Model IDs from OpenAI, Anthropic, Google, Azure OpenAI and Microsoft Foundry, including OpenRouter, Bedrock and Vertex spellings
 - **Edge:** Reads files instead of traffic, so it also finds models that no request has hit yet, and it reports n8n nodes whose export leaves the default model out. `--fail-within 60` exits with code 1 in CI when something shuts down within 60 days. No dependencies, API keys or network requests; the dates come from a `registry.json` in the repo, so pull it again for new ones.
 
+### [BigSister](https://github.com/yungSNAT/BigSister)
+`Rust` · `Apache-2.0` · CLI · 🟡 active
+
+Offline CLI that scans local AI coding-agent transcripts and OTLP/JSON GenAI traces to find wasted tokens, repeated commands, reread files and prompt-cache busts.
+
+- **Replaces:** Hosted LLM observability dashboards and background pricing daemons for local coding-agent waste forensics
+- **Backends:** Claude Code, Codex, Antigravity (desktop and CLI), Hermes Agent, Reformed Agent, OpenClaw, pi, OpenCode, Gemini CLI, Qwen Code, Cline, Cursor, GitHub Copilot and OTLP/JSON GenAI traces
+- **Edge:** Single statically linked binary with no daemon, account or network calls (except optional `--prices-update`); splits cache writes into new context versus rebuilds including sub-TTL (< 5 minute) cache busts, flags unedited command polls and compaction rereads, and exports allowlisted PII-free `--share` / `handoff` summaries.
+
 ---
 
 ## Speech, Vision & Multimodal
