@@ -1573,6 +1573,13 @@ Builds, pre-trains, fine-tunes and serves LLMs in F#/.NET on TorchSharp, with no
 
 - **Edge:** One typed .NET codebase covers the whole pipeline (BPE tokenizer, ingestion, pre-training, LoRA/QLoRA/DPO/GRPO, donor-weight import from Hugging Face safetensors and GGUF, RAG, GGUF export for llama.cpp/Ollama) on CPU or CUDA, so a .NET shop can train and run models offline without a Python stack.
 
+### [Neural NCE](https://github.com/parsa-p2p/neural-nce)
+`Python` · `Open Source` · 🟡 active
+
+Zero-touch local GGUF fine-tuning engine (CLI + local FastAPI Web Studio) built for 6 GB consumer GPUs.
+
+- **Edge:** Appends gated Shared-Expert FFN neurons directly into standalone `.gguf` files using runtime NVRTC IQ2/IQ3/IQ4 kernels with `0` original weight bytes modified (`Qwen4-35B-A3B` MoE at `47.7 tok/s` on 6 GB VRAM) plus Script-Matched Conditional Uncensored Mode and Single-Language Lock.
+
 ---
 
 ## Evals, Testing & Guardrails
