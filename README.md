@@ -1166,6 +1166,17 @@ Zero-dependency IDE extension ([Open VSX](https://open-vsx.org/extension/adityaw
 - **Edge:** Zero runtime dependencies, strict nonce CSP, interactive `tools/call` form & latency profiling, plus optional Cloudflare edge reachability & canonical SHA-256 `tools/list` schema-hash checking
 - **Known limits:** Targets remote Streamable HTTP MCP endpoints rather than spawning local stdio processes
 
+
+### [DevWebUI](https://github.com/LunarWerxs/DevWebUI)
+`TypeScript` · `Source-available` · Local Dashboard + stdio MCP · 🟡 active
+
+Local dev server dashboard and stdio MCP server exposing 45 tools to start, stop, restart, and monitor dev processes, logs, error logs, threshold alerts, and live browser tabs from one shared state.
+
+- **Replaces:** Scattering dev servers across terminal tabs and manually copy-pasting stack traces into coding agents
+- **Backends:** Claude Code, Cursor, and any MCP client via local stdio (`devwebui mcp`)
+- **Edge:** GUI, CLI, and AI agents share the exact same daemon state, with jump-to-source `open_in_editor` and an opt-in browser snippet for reading client-side errors
+- **Known limits:** Source-available binary releases (not OSI-licensed)
+
 ---
 
 ## Local Inference Engines
